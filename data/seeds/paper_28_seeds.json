@@ -1,0 +1,50 @@
+[
+  {
+    "seed_id": "paper_28_s3_q1",
+    "item_type": "seed",
+    "parent_seed_id": "paper_28_s3_q1",
+    "source_paper_id": "paper_28",
+    "source_paper_title": "三年级第一学期数学导学单 (3)-(4) —— 一位数乘两位数 / 一位数乘三位数①",
+    "source_image": "upright_images/31_media_1796977668866_394f51f0.jpg",
+    "unit_number": 2,
+    "unit_label": "第二单元",
+    "section_id": "s3",
+    "section_title": "导学单(4) ★ 根据乘法竖式的算理算法，填一填。",
+    "question_number": "1",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "题首一个△，右侧10×（ ）与百位乘法处各一个×；右侧重写10×（3）、（300）×（3）并有认可斜线。",
+    "printed_stem": "根据乘法竖式的算理算法填一填：□□□×3＝9□□。积的个位箭头对应2×3；十位箭头对应10×（ ）；百位箭头对应（ ）×（ ）。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "上方填312；积写9□6（十位字形模糊）；右侧10×括号内及百位乘法两空有铅笔填写，被红×覆盖，不能逐字确读。",
+      "pencil_correction": null,
+      "transcription_note": "红笔覆写遮住原数字，保留可辨312及个位6，不将教师补写当成学生原答。"
+    },
+    "verified_correct_answer": "312×3＝936；右侧填10×3、300×3（括号依次为3、300、3）。",
+    "solution_steps": [
+      "个位2×3＝6。",
+      "十位上的1表示10，10×3＝30，积的十位为3。",
+      "百位上的3表示300，300×3＝900。",
+      "900＋30＋6＝936。"
+    ],
+    "knowledge_point": "一位数乘三位数的位值与部分积",
+    "question_format_type": "vertical_arithmetic",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        580,
+        297,
+        966,
+        453
+      ],
+      "raw_error_marks": {
+        "red_cross": 2,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 1,
+        "red_circle_correction": 0
+      },
+      "review_note": "一道题含△和两个×，归wrong_count一次，triangle_warning_count不再增加；保留原始△计数。"
+    },
+    "diagram": null
+  }
+]

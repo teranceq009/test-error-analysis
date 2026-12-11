@@ -1,0 +1,186 @@
+[
+  {
+    "seed_id": "paper_26_s1_q1(1)",
+    "item_type": "seed",
+    "parent_seed_id": "paper_26_s1_q1(1)",
+    "source_paper_id": "paper_26",
+    "source_paper_title": "三年级第一学期第七单元课堂练习Ⅲ②",
+    "source_image": "upright_images/33_media_1796977671692_31e09d85.jpg",
+    "unit_number": 7,
+    "unit_label": "第七单元",
+    "section_id": "s1",
+    "section_title": "一、填空。",
+    "question_number": "1(1)",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "单位换算：3 km＋20 m＝（ ）m。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "320",
+      "pencil_correction": "上方另写3020。",
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "3020米",
+    "solution_steps": [
+      "3千米＝3000米。",
+      "3000＋20＝3020米。"
+    ],
+    "knowledge_point": "千米与米的换算",
+    "question_format_type": "fill_blanks",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        92,
+        198,
+        299,
+        253
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0,
+        "red_circle_correction": 0
+      },
+      "review_note": ""
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_26_s1_q1(2)",
+    "item_type": "seed",
+    "parent_seed_id": "paper_26_s1_q1(2)",
+    "source_paper_id": "paper_26",
+    "source_paper_title": "三年级第一学期第七单元课堂练习Ⅲ②",
+    "source_image": "upright_images/33_media_1796977671692_31e09d85.jpg",
+    "unit_number": 7,
+    "unit_label": "第七单元",
+    "section_id": "s1",
+    "section_title": "一、填空。",
+    "question_number": "1(2)",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "单位换算：203 m－200 dm＝（ ）m。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "187",
+      "pencil_correction": "右侧另写183。",
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "183米",
+    "solution_steps": [
+      "200分米＝20米。",
+      "203－20＝183米。"
+    ],
+    "knowledge_point": "分米与米的换算",
+    "question_format_type": "fill_blanks",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        285,
+        207,
+        473,
+        252
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0,
+        "red_circle_correction": 0
+      },
+      "review_note": ""
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_26_s1_q3",
+    "item_type": "seed",
+    "parent_seed_id": "paper_26_s1_q3",
+    "source_paper_id": "paper_26",
+    "source_paper_title": "三年级第一学期第七单元课堂练习Ⅲ②",
+    "source_image": "upright_images/33_media_1796977671692_31e09d85.jpg",
+    "unit_number": 7,
+    "unit_label": "第七单元",
+    "section_id": "s1",
+    "section_title": "一、填空。",
+    "question_number": "3",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "每个鱼缸最多养5条金鱼，32条金鱼至少要（ ）个鱼缸。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "5",
+      "pencil_correction": "空格旁有重写笔迹，似7；与原5及红×重叠。",
+      "transcription_note": "原5可辨；订正数字受覆盖，不作为完全清晰的读数。"
+    },
+    "verified_correct_answer": "7个",
+    "solution_steps": [
+      "32÷5＝6……2。",
+      "6个鱼缸装不下剩余2条，至少要6＋1＝7个。"
+    ],
+    "knowledge_point": "有余数除法中的进一法",
+    "question_format_type": "fill_blanks",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        95,
+        285,
+        466,
+        321
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0,
+        "red_circle_correction": 0
+      },
+      "review_note": ""
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_26_s1_q7",
+    "item_type": "seed",
+    "parent_seed_id": "paper_26_s1_q7",
+    "source_paper_id": "paper_26",
+    "source_paper_title": "三年级第一学期第七单元课堂练习Ⅲ②",
+    "source_image": "upright_images/33_media_1796977671692_31e09d85.jpg",
+    "unit_number": 7,
+    "unit_label": "第七单元",
+    "section_id": "s1",
+    "section_title": "一、填空。",
+    "question_number": "7",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "□÷△＝88……6，△最小是（ ），此时□是（ ）。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "△填7；□原答受红×遮挡，不能完整辨认。",
+      "pencil_correction": "右侧另写622。",
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "△＝7，□＝622",
+    "solution_steps": [
+      "除数必须大于余数6，最小除数为7。",
+      "被除数＝88×7＋6＝616＋6＝622。"
+    ],
+    "knowledge_point": "余数小于除数及被除数的求法",
+    "question_format_type": "fill_blanks",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        96,
+        435,
+        463,
+        477
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0,
+        "red_circle_correction": 0
+      },
+      "review_note": "第一空7被斜线认可；第二空被×并订正。整句两空按一题计，不虚构被遮挡的原答。"
+    },
+    "diagram": null
+  }
+]

@@ -1,0 +1,109 @@
+[
+  {
+    "seed_id": "paper_30_s4_q1",
+    "item_type": "seed",
+    "parent_seed_id": "paper_30_s4_q1",
+    "source_paper_id": "paper_30",
+    "source_paper_title": "三年级第一学期数学导学单 (7)-(8) —— 千米的认识 / 路线的长度",
+    "source_image": "upright_images/29_media_1796977665589_b786b163.jpg",
+    "unit_number": 3,
+    "unit_label": "第三单元",
+    "section_id": "s4",
+    "section_title": "导学单(8) ★ 画一画，填一填。",
+    "question_number": "1",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "往括号里填空：数轴从0向右依次标出1千米、2000米及下一等距点。在1千米上方填（ ）米，在2000米下方填（ ）千米，在下一点上、下分别填（ ）米、（ ）千米；从1千米到第三个标注点的括线长（ ）千米。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "五空依次填1000、2、3000、3、1（最后一空被红叉覆盖，较淡）。",
+      "pencil_correction": null,
+      "transcription_note": "最后一空受叉遮挡，按可辨的竖笔记为1；其余四空有认可斜线。"
+    },
+    "verified_correct_answer": "依次填1000、2、3000、3、2；括线长2千米。",
+    "solution_steps": [
+      "1千米＝1000米，2000米＝2千米。",
+      "相邻标注点相隔1千米，第三点为3千米＝3000米。",
+      "括线起点为1千米，终点为3千米，长度3－1＝2千米。"
+    ],
+    "knowledge_point": "千米与米的换算及数轴上两点间距离",
+    "question_format_type": "geometry",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        546,
+        350,
+        975,
+        506
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0,
+        "red_circle_correction": 0
+      },
+      "review_note": "整幅数轴的五空为一道关联作答题，最后一空的红叉使整题入Seed；不拆建四道正确题。"
+    },
+    "diagram": {
+      "kind": "number_line",
+      "vertices": [
+        [
+          0.1,
+          0.55
+        ],
+        [
+          0.9,
+          0.55
+        ]
+      ],
+      "description": "水平数轴从左至右有0、1千米、2000米及第三个等距标注点；1千米至第三点下方有括线。各标注点相邻距离均为1千米。"
+    }
+  },
+  {
+    "seed_id": "paper_30_s5_q1",
+    "item_type": "seed",
+    "parent_seed_id": "paper_30_s5_q1",
+    "source_paper_id": "paper_30",
+    "source_paper_title": "三年级第一学期数学导学单 (7)-(8) —— 千米的认识 / 路线的长度",
+    "source_image": "upright_images/29_media_1796977665589_b786b163.jpg",
+    "unit_number": 3,
+    "unit_label": "第三单元",
+    "section_id": "s5",
+    "section_title": "导学单(8) ★★ 综合应用。",
+    "question_number": "1",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "原式中的2被红圈强调，原式右侧有一个大×；右侧补列步骤有认可斜线。",
+    "printed_stem": "如果出租车的收费标准如下：3公里以内12元，超过3公里部分，每公里3元（不足1公里按1公里计算），每次还要加收2元燃油费。那么乐乐周末打算乘坐出租车去离家5公里远的图书馆，至少需要花费多少钱？",
+    "pencil_student_answer": {
+      "original_wrong_answer": "12＋2×3＋2＝12＋6＋2＝20（元）；答句写至少需要花费20元。",
+      "pencil_correction": "右侧另写5－3＝2（km）、2×3＝6（元）、12＋6＋2＝20（元），并补答句（底部部分被照片裁切）。",
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "20元",
+    "solution_steps": [
+      "超过起步里程的部分为5－3＝2公里。",
+      "超出部分收费2×3＝6元。",
+      "总费用12＋6＋2＝20元。"
+    ],
+    "knowledge_point": "分段计费与列式说明超出里程",
+    "question_format_type": "word_problem",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        549,
+        528,
+        1024,
+        768
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0,
+        "red_circle_correction": 0
+      },
+      "review_note": "原式与金额20在数学上成立，仍按明确红叉保留教师批改记录；疑点可能与未先列出超出里程有关，但不把猜测当成教师文字或算术错误。圈2是同一叉题的定位强调，不另计圈改。"
+    },
+    "diagram": null
+  }
+]

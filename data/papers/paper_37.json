@@ -1,0 +1,191 @@
+{
+  "paper_id": "paper_37",
+  "paper_title": "三年级第一学期数学导学单 (21)-(22) —— 制作作息时间表 / 制作月历牌①",
+  "source_image": "upright_images/35_media_1796977674511_83a75618.jpg",
+  "unit_number": 5,
+  "unit_label": "第五单元",
+  "counting_policy": "numbered_leaf_tasks_v1",
+  "sections": [
+    {
+      "section_id": "s1",
+      "section_title": "导学单(21) ★ 填一填，用24时记时法表示。",
+      "question_count": 4,
+      "correct_count": 3,
+      "wrong_count": 1,
+      "triangle_warning_count": 0,
+      "answer_slot_count": 4,
+      "raw_mark_counts": {
+        "red_slash": 3,
+        "red_check": 0,
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0,
+        "red_circle_correction": 0
+      }
+    },
+    {
+      "section_id": "s2",
+      "section_title": "导学单(21) ★★ 用24时记时法表示钟面上的时刻。",
+      "question_count": 3,
+      "correct_count": 3,
+      "wrong_count": 0,
+      "triangle_warning_count": 0,
+      "answer_slot_count": 3,
+      "raw_mark_counts": {
+        "red_slash": 3,
+        "red_check": 0,
+        "red_cross": 0,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0,
+        "red_circle_correction": 0
+      }
+    },
+    {
+      "section_id": "s3",
+      "section_title": "导学单(21) ★★★ 看图填一填。",
+      "question_count": 2,
+      "correct_count": 1,
+      "wrong_count": 1,
+      "triangle_warning_count": 0,
+      "answer_slot_count": 3,
+      "raw_mark_counts": {
+        "red_slash": 2,
+        "red_check": 0,
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 1,
+        "red_circle_correction": 0
+      }
+    },
+    {
+      "section_id": "s4",
+      "section_title": "导学单(22) ★ 查找以下3年的每个月的天数，并完成下列表格。",
+      "question_count": 1,
+      "correct_count": 1,
+      "wrong_count": 0,
+      "triangle_warning_count": 0,
+      "answer_slot_count": 36,
+      "raw_mark_counts": {
+        "red_slash": 1,
+        "red_check": 0,
+        "red_cross": 0,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0,
+        "red_circle_correction": 0
+      }
+    },
+    {
+      "section_id": "s5",
+      "section_title": "导学单(22) ★★ 根据上面的表格信息填空。",
+      "question_count": 3,
+      "correct_count": 1,
+      "wrong_count": 2,
+      "triangle_warning_count": 0,
+      "answer_slot_count": 7,
+      "raw_mark_counts": {
+        "red_slash": 4,
+        "red_check": 0,
+        "red_cross": 2,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0,
+        "red_circle_correction": 0
+      }
+    },
+    {
+      "section_id": "s6",
+      "section_title": "导学单(22) ★★★ 请你分别计算2024年和2025年的天数。",
+      "question_count": 2,
+      "correct_count": 2,
+      "wrong_count": 0,
+      "triangle_warning_count": 0,
+      "answer_slot_count": 4,
+      "raw_mark_counts": {
+        "red_slash": 4,
+        "red_check": 0,
+        "red_cross": 0,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0,
+        "red_circle_correction": 0
+      }
+    }
+  ],
+  "layout_format": {
+    "page_mode": "two_page_spread",
+    "page_size": "A4 portrait",
+    "page_count": 2,
+    "header": {
+      "title": "三年级第一学期数学导学单 (21)-(22) —— 制作作息时间表 / 制作月历牌①",
+      "completion_time_minutes": null,
+      "identity_fields": [
+        "班级",
+        "姓名",
+        "学号"
+      ],
+      "title_alignment": "center"
+    },
+    "footer": [],
+    "sections": [
+      {
+        "section_id": "s1",
+        "page": 1,
+        "continuation_page": null,
+        "columns": 2,
+        "presentation": "fill_blanks",
+        "features": []
+      },
+      {
+        "section_id": "s2",
+        "page": 1,
+        "continuation_page": null,
+        "columns": 3,
+        "presentation": "fill_blanks",
+        "features": [
+          "geometry_diagrams"
+        ]
+      },
+      {
+        "section_id": "s3",
+        "page": 1,
+        "continuation_page": null,
+        "columns": 1,
+        "presentation": "fill_blanks",
+        "features": [
+          "table_callout"
+        ]
+      },
+      {
+        "section_id": "s4",
+        "page": 2,
+        "continuation_page": null,
+        "columns": 1,
+        "presentation": "fill_blanks",
+        "features": [
+          "table_callout"
+        ]
+      },
+      {
+        "section_id": "s5",
+        "page": 2,
+        "continuation_page": null,
+        "columns": 1,
+        "presentation": "fill_blanks",
+        "features": []
+      },
+      {
+        "section_id": "s6",
+        "page": 2,
+        "continuation_page": null,
+        "columns": 2,
+        "presentation": "calculation",
+        "features": []
+      }
+    ],
+    "document_type": "guide_sheet"
+  }
+}

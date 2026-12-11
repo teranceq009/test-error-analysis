@@ -1,0 +1,161 @@
+{
+  "paper_id": "paper_19",
+  "paper_title": "三年级第一学期第五单元课堂练习Ⅰ②",
+  "source_image": "upright_images/19_media_1796973245205_90636e93.jpg",
+  "unit_number": 5,
+  "unit_label": "第五单元",
+  "counting_policy": "numbered_leaf_tasks_v1",
+  "sections": [
+    {
+      "section_id": "s1",
+      "section_title": "一、直接写出得数。",
+      "question_count": 11,
+      "correct_count": 11,
+      "wrong_count": 0,
+      "triangle_warning_count": 0,
+      "answer_slot_count": 11,
+      "raw_mark_counts": {
+        "red_circle_correction": 0,
+        "red_slash": 11,
+        "red_check": 0,
+        "red_cross": 0,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      }
+    },
+    {
+      "section_id": "s2",
+      "section_title": "二、递等式计算。",
+      "question_count": 3,
+      "correct_count": 2,
+      "wrong_count": 1,
+      "triangle_warning_count": 0,
+      "answer_slot_count": 3,
+      "raw_mark_counts": {
+        "red_circle_correction": 0,
+        "red_slash": 3,
+        "red_check": 0,
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      }
+    },
+    {
+      "section_id": "s3",
+      "section_title": "三、填空。",
+      "question_count": 5,
+      "correct_count": 3,
+      "wrong_count": 2,
+      "triangle_warning_count": 0,
+      "answer_slot_count": 8,
+      "raw_mark_counts": {
+        "red_circle_correction": 0,
+        "red_slash": 3,
+        "red_check": 4,
+        "red_cross": 4,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 1
+      }
+    },
+    {
+      "section_id": "s4",
+      "section_title": "四、判断。（对的打‘√’，错的打‘×’）",
+      "question_count": 3,
+      "correct_count": 3,
+      "wrong_count": 0,
+      "triangle_warning_count": 0,
+      "answer_slot_count": 3,
+      "raw_mark_counts": {
+        "red_circle_correction": 0,
+        "red_slash": 3,
+        "red_check": 0,
+        "red_cross": 0,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      }
+    },
+    {
+      "section_id": "s5",
+      "section_title": "五、解决问题。（列综合算式，并用递等式计算）",
+      "question_count": 3,
+      "correct_count": 2,
+      "wrong_count": 1,
+      "triangle_warning_count": 0,
+      "answer_slot_count": 3,
+      "raw_mark_counts": {
+        "red_circle_correction": 0,
+        "red_slash": 4,
+        "red_check": 0,
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      }
+    }
+  ],
+  "layout_format": {
+    "page_mode": "two_page_spread",
+    "page_size": "A4 portrait",
+    "page_count": 2,
+    "header": {
+      "title": "三年级第一学期第五单元课堂练习Ⅰ②",
+      "completion_time_minutes": null,
+      "identity_fields": [
+        "班级",
+        "姓名",
+        "学号"
+      ],
+      "title_alignment": "center"
+    },
+    "footer": [
+      "第1页",
+      "第2页"
+    ],
+    "sections": [
+      {
+        "section_id": "s1",
+        "page": 1,
+        "continuation_page": null,
+        "columns": 4,
+        "presentation": "arithmetic",
+        "features": []
+      },
+      {
+        "section_id": "s2",
+        "page": 1,
+        "continuation_page": null,
+        "columns": 3,
+        "presentation": "calculation",
+        "features": []
+      },
+      {
+        "section_id": "s3",
+        "page": 1,
+        "continuation_page": 2,
+        "columns": 1,
+        "presentation": "fill_blanks",
+        "features": []
+      },
+      {
+        "section_id": "s4",
+        "page": 2,
+        "continuation_page": null,
+        "columns": 1,
+        "presentation": "true_false",
+        "features": []
+      },
+      {
+        "section_id": "s5",
+        "page": 2,
+        "continuation_page": null,
+        "columns": 1,
+        "presentation": "word_problem",
+        "features": []
+      }
+    ]
+  }
+}

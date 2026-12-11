@@ -1,0 +1,186 @@
+[
+  {
+    "seed_id": "paper_37_s1_q4",
+    "item_type": "seed",
+    "parent_seed_id": "paper_37_s1_q4",
+    "source_paper_id": "paper_37",
+    "source_paper_title": "三年级第一学期数学导学单 (21)-(22) —— 制作作息时间表 / 制作月历牌①",
+    "source_image": "upright_images/35_media_1796977674511_83a75618.jpg",
+    "unit_number": 5,
+    "unit_label": "第五单元",
+    "section_id": "s1",
+    "section_title": "导学单(21) ★ 填一填，用24时记时法表示。",
+    "question_number": "4",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "填一填，用24时记时法表示：晚上11时半（ ）。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "22:30",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "23:30",
+    "solution_steps": [
+      "晚上11时的24时记时法为11＋12＝23时。",
+      "保留30分，得23:30。"
+    ],
+    "knowledge_point": "普通记时法转换为24时记时法",
+    "question_format_type": "fill_blanks",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        302,
+        375,
+        452,
+        422
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0,
+        "red_circle_correction": 0
+      },
+      "review_note": ""
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_37_s3_q1",
+    "item_type": "seed",
+    "parent_seed_id": "paper_37_s3_q1",
+    "source_paper_id": "paper_37",
+    "source_paper_title": "三年级第一学期数学导学单 (21)-(22) —— 制作作息时间表 / 制作月历牌①",
+    "source_image": "upright_images/35_media_1796977674511_83a75618.jpg",
+    "unit_number": 5,
+    "unit_label": "第五单元",
+    "section_id": "s3",
+    "section_title": "导学单(21) ★★★ 看图填一填。",
+    "question_number": "1",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "晚上21:00处红叉；下方△旁写9:00，保留同题警示。",
+    "printed_stem": "图示文具店营业时间为9:00—21:00。文具店的营业时间是上午（ ）到晚上（ ）。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "上午填9:00，晚上填21:00。",
+      "pencil_correction": "下方补写9:00，前有△形提醒。",
+      "transcription_note": "△及9:00颜色较淡；9:00按下方补写保留，不与原空21:00混淆。"
+    },
+    "verified_correct_answer": "上午9时到晚上9时。",
+    "solution_steps": [
+      "9:00是上午9时。",
+      "21:00转成普通记时法：21－12＝9，即晚上9时。"
+    ],
+    "knowledge_point": "营业时间与两种记时法的表达对应",
+    "question_format_type": "fill_blanks",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        187,
+        585,
+        456,
+        661
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 1,
+        "red_circle_correction": 0
+      },
+      "review_note": "一题有×和△，按一个错误Seed计题，原始符号分别记录；△不另增加triangle_warning_count。时间牌已完整转入题干，无需另造钟面。"
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_37_s5_q1",
+    "item_type": "seed",
+    "parent_seed_id": "paper_37_s5_q1",
+    "source_paper_id": "paper_37",
+    "source_paper_title": "三年级第一学期数学导学单 (21)-(22) —— 制作作息时间表 / 制作月历牌①",
+    "source_image": "upright_images/35_media_1796977674511_83a75618.jpg",
+    "unit_number": 5,
+    "unit_label": "第五单元",
+    "section_id": "s5",
+    "section_title": "导学单(22) ★★ 根据上面的表格信息填空。",
+    "question_number": "1",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "原月份列表后部有红叉；大月名称有认可斜线，上方另写更正后的月份。",
+    "printed_stem": "有31天的月份分别是（ ）月，称为（ ）月。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "月份列表可辨1、3、5、7、8、9、11（后部受叉覆盖）；名称填大月。",
+      "pencil_correction": "上方补写1、3、5、7、8、10、12。",
+      "transcription_note": "原列表末尾被红笔覆盖，按可辨笔迹记录，不把上方完整列表当作原答。"
+    },
+    "verified_correct_answer": "1、3、5、7、8、10、12月；大月。",
+    "solution_steps": [
+      "1、3、5、7、8、10、12月各有31天。",
+      "这些月份叫大月，注意8月以后为10月、12月。"
+    ],
+    "knowledge_point": "大月的月份及天数",
+    "question_format_type": "fill_blanks",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        550,
+        398,
+        967,
+        460
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0,
+        "red_circle_correction": 0
+      },
+      "review_note": ""
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_37_s5_q2",
+    "item_type": "seed",
+    "parent_seed_id": "paper_37_s5_q2",
+    "source_paper_id": "paper_37",
+    "source_paper_title": "三年级第一学期数学导学单 (21)-(22) —— 制作作息时间表 / 制作月历牌①",
+    "source_image": "upright_images/35_media_1796977674511_83a75618.jpg",
+    "unit_number": 5,
+    "unit_label": "第五单元",
+    "section_id": "s5",
+    "section_title": "导学单(22) ★★ 根据上面的表格信息填空。",
+    "question_number": "2",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "月份后半部有明确红叉，左端补红括号；小月名称有认可斜线。",
+    "printed_stem": "有30天的月份分别是（ ）月，称为（ ）月。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "月份列表写4、6、9、11，9、11附近被红叉覆盖；名称填小月。",
+      "pencil_correction": null,
+      "transcription_note": "4、6清晰，后半部受叉覆盖，形似9、11，无法仅凭此照片判定数字本身是否写错。"
+    },
+    "verified_correct_answer": "4、6、9、11月；小月。",
+    "solution_steps": [
+      "4、6、9、11月各有30天。",
+      "这些月份叫小月；逐项写清9、11，避免连写造成误读。"
+    ],
+    "knowledge_point": "小月的月份及清楚列举",
+    "question_format_type": "fill_blanks",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        550,
+        446,
+        965,
+        491
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0,
+        "red_circle_correction": 0
+      },
+      "review_note": "按明确红叉保留，即使可辨月份与标准答案相符，也不推断教师因何判错；红括号与同一次列表批改关联，不另算圈改。"
+    },
+    "diagram": null
+  }
+]

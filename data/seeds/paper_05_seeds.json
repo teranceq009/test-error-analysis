@@ -1,0 +1,92 @@
+[
+  {
+    "seed_id": "paper_05_s3_q1_1",
+    "item_type": "seed",
+    "parent_seed_id": "paper_05_s3_q1_1",
+    "source_paper_id": "paper_05",
+    "source_paper_title": "三年级第一学期第三单元课堂练习Ⅰ②",
+    "source_image": "upright_images/05_media_1796971228640_16417bbe.jpg",
+    "unit_number": 3,
+    "unit_label": "第三单元",
+    "section_id": "s3",
+    "section_title": "三、填空。",
+    "question_number": "1(1)",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "80 dm＝（ ）m",
+    "pencil_student_answer": {
+      "original_wrong_answer": "800",
+      "pencil_correction": "8",
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "8",
+    "solution_steps": [
+      "10 dm＝1 m",
+      "80÷10＝8（m）"
+    ],
+    "knowledge_point": "分米换算米",
+    "question_format_type": "unit_conversion",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        75,
+        395,
+        303,
+        440
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": ""
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_05_s3_q2",
+    "item_type": "seed",
+    "parent_seed_id": "paper_05_s3_q2",
+    "source_paper_id": "paper_05",
+    "source_paper_title": "三年级第一学期第三单元课堂练习Ⅰ②",
+    "source_image": "upright_images/05_media_1796971228640_16417bbe.jpg",
+    "unit_number": 3,
+    "unit_label": "第三单元",
+    "section_id": "s3",
+    "section_title": "三、填空。",
+    "question_number": "2",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "走一步长约50厘米，走100步大约走（ ）米，走100米大约需要（ ）步。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "第一空50；第二空原答疑为50",
+      "pencil_correction": "第二空200",
+      "transcription_note": "错标位于第二空，原数被红叉叠盖。"
+    },
+    "verified_correct_answer": "50米；200步",
+    "solution_steps": [
+      "50厘米＝0.5米，100步走50米。",
+      "100米＝10000厘米，10000÷50＝200（步）。"
+    ],
+    "knowledge_point": "步长、步数与长度换算",
+    "question_format_type": "fill_blanks",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        76,
+        475,
+        476,
+        546
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": ""
+    },
+    "diagram": null
+  }
+]

@@ -1,0 +1,24 @@
+# Private worksheet photographs and local visual audits.
+raw_images/
+upright_images/
+outputs/red_masks/
+outputs/crops/
+outputs/review_3c/
+outputs/word_preview/
+outputs/word_preview_21_24/
+outputs/batch_10_14_audit.*
+# Only reviewed, public deliverables belong in outputs/.
+outputs/*
+!outputs/summary_report.json
+!outputs/summary_report.md
+!outputs/sample_mistake_sheet.docx
+.user_uploaded/
+
+# Python environments and generated artifacts.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.venv/

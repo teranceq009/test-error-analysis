@@ -1,0 +1,233 @@
+[
+  {
+    "seed_id": "paper_22_s1_q3",
+    "item_type": "seed",
+    "parent_seed_id": "paper_22_s1_q3",
+    "source_paper_id": "paper_22",
+    "source_paper_title": "三年级第一学期第六单元课堂练习Ⅰ①",
+    "source_image": "upright_images/22_media_1796973248950_2cc8455c.jpg",
+    "unit_number": 6,
+    "unit_label": "第六单元",
+    "section_id": "s1",
+    "section_title": "一、竖式计算。",
+    "question_number": "3",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "圈出竖式右侧的0及其所在列，旁打×。",
+    "printed_stem": "用竖式计算：9×240＝",
+    "pencil_student_answer": {
+      "original_wrong_answer": "横式2160；竖式中240、×9及积的末尾0未按位对齐。",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "2160",
+    "solution_steps": [
+      "先算24×9＝216。",
+      "240末尾有一个0，在216后补一个0得2160；竖式保持数位对齐。"
+    ],
+    "knowledge_point": "整十数乘一位数与竖式对位",
+    "question_format_type": "vertical_arithmetic",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        268,
+        149,
+        386,
+        242
+      ],
+      "raw_error_marks": {
+        "red_circle_correction": 0,
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "audit_22_0.png；横式正确仍须提取被批改的竖式，同一处红圈不另计圈改。"
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_22_s2_q2",
+    "item_type": "seed",
+    "parent_seed_id": "paper_22_s2_q2",
+    "source_paper_id": "paper_22",
+    "source_paper_title": "三年级第一学期第六单元课堂练习Ⅰ①",
+    "source_image": "upright_images/22_media_1796973248950_2cc8455c.jpg",
+    "unit_number": 6,
+    "unit_label": "第六单元",
+    "section_id": "s2",
+    "section_title": "二、递等式计算（能巧算的要巧算）。",
+    "question_number": "2",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "用递等式计算：68＋32÷4。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "（68＋32）÷4＝100÷4＝25",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "76",
+    "solution_steps": [
+      "先算除法：32÷4＝8。",
+      "68＋8＝76。"
+    ],
+    "knowledge_point": "混合运算顺序",
+    "question_format_type": "calculation",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        182,
+        250,
+        304,
+        337
+      ],
+      "raw_error_marks": {
+        "red_circle_correction": 0,
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "圈第一步并打一个×，不能把叉的长斜臂当认可符号。"
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_22_s2_q3",
+    "item_type": "seed",
+    "parent_seed_id": "paper_22_s2_q3",
+    "source_paper_id": "paper_22",
+    "source_paper_title": "三年级第一学期第六单元课堂练习Ⅰ①",
+    "source_image": "upright_images/22_media_1796973248950_2cc8455c.jpg",
+    "unit_number": 6,
+    "unit_label": "第六单元",
+    "section_id": "s2",
+    "section_title": "二、递等式计算（能巧算的要巧算）。",
+    "question_number": "3",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "用递等式计算（能巧算的要巧算）：360－175＋240－85。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "360＋240－（175＋85）＝360＋240－260＝600－260＝440",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "340",
+    "solution_steps": [
+      "360＋240＝600。",
+      "175＋85＝260。",
+      "600－260＝340。"
+    ],
+    "knowledge_point": "加减法简便运算与退位减法",
+    "question_format_type": "calculation",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        303,
+        250,
+        484,
+        341
+      ],
+      "raw_error_marks": {
+        "red_circle_correction": 0,
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "结果440被圈，旁一个×；圈是叉的强调。"
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_22_s5_q2",
+    "item_type": "seed",
+    "parent_seed_id": "paper_22_s5_q2",
+    "source_paper_id": "paper_22",
+    "source_paper_title": "三年级第一学期第六单元课堂练习Ⅰ①",
+    "source_image": "upright_images/22_media_1796973248950_2cc8455c.jpg",
+    "unit_number": 6,
+    "unit_label": "第六单元",
+    "section_id": "s5",
+    "section_title": "五、应用题（两步式题须综合算式，并用递等式计算）。",
+    "question_number": "2",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "超市运来125箱苹果，每箱8千克，卖出168千克后，还剩多少千克？",
+    "pencil_student_answer": {
+      "original_wrong_answer": "125－168÷8＝125－21＝104（kg）；答：还剩104千克。",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "832千克",
+    "solution_steps": [
+      "先求总质量：125×8＝1000千克。",
+      "再减去售出质量：1000－168＝832千克。"
+    ],
+    "knowledge_point": "箱数与质量的单位对应、两步应用题",
+    "question_format_type": "word_problem",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        548,
+        72,
+        993,
+        192
+      ],
+      "raw_error_marks": {
+        "red_circle_correction": 0,
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "audit_22_2.png；104是剩余箱数，被当成千克数回答。"
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_22_s6_q1",
+    "item_type": "seed",
+    "parent_seed_id": "paper_22_s6_q1",
+    "source_paper_id": "paper_22",
+    "source_paper_title": "三年级第一学期第六单元课堂练习Ⅰ①",
+    "source_image": "upright_images/22_media_1796973248950_2cc8455c.jpg",
+    "unit_number": 6,
+    "unit_label": "第六单元",
+    "section_id": "s6",
+    "section_title": "六、思维广场。",
+    "question_number": "1",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "一根长1米的木头，锯成同样长的小段，锯了4次正好锯完。每段长（ ）厘米。可以先画一画，再算一算，把你的想法写下来。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "填25；100÷4＝25（cm）；画了木头及锯痕。",
+      "pencil_correction": "题末旁20；右下另画四条切线并写100÷（4＋1）＝20。",
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "20厘米",
+    "solution_steps": [
+      "锯4次得到4＋1＝5段。",
+      "1米＝100厘米，100÷5＝20厘米。"
+    ],
+    "knowledge_point": "锯木头的次数与段数",
+    "question_format_type": "thinking",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        553,
+        376,
+        994,
+        538
+      ],
+      "raw_error_marks": {
+        "red_circle_correction": 0,
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "作答框内木头为学生铅笔草图，印刷框内原本空白，因此diagram为null，不把学生作图当印刷条件。"
+    },
+    "diagram": null
+  }
+]

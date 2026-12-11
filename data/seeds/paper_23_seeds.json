@@ -1,0 +1,233 @@
+[
+  {
+    "seed_id": "paper_23_s1_q3(1)",
+    "item_type": "seed",
+    "parent_seed_id": "paper_23_s1_q3(1)",
+    "source_paper_id": "paper_23",
+    "source_paper_title": "三年级第一学期第七单元课堂练习Ⅰ①",
+    "source_image": "upright_images/23_media_1796973250191_fa172bef.jpg",
+    "unit_number": 7,
+    "unit_label": "第七单元",
+    "section_id": "s1",
+    "section_title": "一、计算。",
+    "question_number": "3(1)",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "用递等式计算（能简便计算的要简便计算）：345－120＋64。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "345＋64－120＝410－120＝290",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "289",
+    "solution_steps": [
+      "345－120＝225。",
+      "225＋64＝289。"
+    ],
+    "knowledge_point": "加减混合计算与进位加法",
+    "question_format_type": "calculation",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        70,
+        308,
+        235,
+        400
+      ],
+      "raw_error_marks": {
+        "red_circle_correction": 0,
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "audit_23_0.png；410被圈并打一个×。"
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_23_s2_q4",
+    "item_type": "seed",
+    "parent_seed_id": "paper_23_s2_q4",
+    "source_paper_id": "paper_23",
+    "source_paper_title": "三年级第一学期第七单元课堂练习Ⅰ①",
+    "source_image": "upright_images/23_media_1796973250191_fa172bef.jpg",
+    "unit_number": 7,
+    "unit_label": "第七单元",
+    "section_id": "s2",
+    "section_title": "二、填空。",
+    "question_number": "4",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "小明一步长约5分米，走20步大约是（ ）米。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "100",
+      "pencil_correction": "10（右侧）",
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "10",
+    "solution_steps": [
+      "5×20＝100分米。",
+      "10分米＝1米，100分米＝10米。"
+    ],
+    "knowledge_point": "步长与长度单位转换",
+    "question_format_type": "unit_conversion",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        76,
+        623,
+        453,
+        679
+      ],
+      "raw_error_marks": {
+        "red_circle_correction": 0,
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "原空×与订正旁斜线分别保留。"
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_23_s4_q1",
+    "item_type": "seed",
+    "parent_seed_id": "paper_23_s4_q1",
+    "source_paper_id": "paper_23",
+    "source_paper_title": "三年级第一学期第七单元课堂练习Ⅰ①",
+    "source_image": "upright_images/23_media_1796973250191_fa172bef.jpg",
+    "unit_number": 7,
+    "unit_label": "第七单元",
+    "section_id": "s4",
+    "section_title": "四、应用题。",
+    "question_number": "1",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "图书室有故事书236本，借出87本，还回45本，现在有多少本？",
+    "pencil_student_answer": {
+      "original_wrong_answer": "236－87＋45＝194＋45＝239（本）；答：现在有239本。",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "194本",
+    "solution_steps": [
+      "借出后剩236－87＝149本。",
+      "还回后有149＋45＝194本。"
+    ],
+    "knowledge_point": "借还问题与退位减法",
+    "question_format_type": "word_problem",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        552,
+        305,
+        986,
+        389
+      ],
+      "raw_error_marks": {
+        "red_circle_correction": 0,
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "audit_23_2.png；错误在第一步236－87，不将中间数194当原最终答案。"
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_23_s4_q2",
+    "item_type": "seed",
+    "parent_seed_id": "paper_23_s4_q2",
+    "source_paper_id": "paper_23",
+    "source_paper_title": "三年级第一学期第七单元课堂练习Ⅰ①",
+    "source_image": "upright_images/23_media_1796973250191_fa172bef.jpg",
+    "unit_number": 7,
+    "unit_label": "第七单元",
+    "section_id": "s4",
+    "section_title": "四、应用题。",
+    "question_number": "2",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "一套《数学故事》128元，买4套，付600元，应找回多少元？",
+    "pencil_student_answer": {
+      "original_wrong_answer": "128×4＝512（元）；600－512＝188（元）；答：应找回188元。",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "88元",
+    "solution_steps": [
+      "4套总价128×4＝512元。",
+      "600－512＝88元。"
+    ],
+    "knowledge_point": "购物找零与连续退位减法",
+    "question_format_type": "word_problem",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        553,
+        386,
+        995,
+        476
+      ],
+      "raw_error_marks": {
+        "red_circle_correction": 0,
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "188被红圈，旁×，不额外计圈改。"
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_23_s4_q3",
+    "item_type": "seed",
+    "parent_seed_id": "paper_23_s4_q3",
+    "source_paper_id": "paper_23",
+    "source_paper_title": "三年级第一学期第七单元课堂练习Ⅰ①",
+    "source_image": "upright_images/23_media_1796973250191_fa172bef.jpg",
+    "unit_number": 7,
+    "unit_label": "第七单元",
+    "section_id": "s4",
+    "section_title": "四、应用题。",
+    "question_number": "3",
+    "error_mark_type": "red_circle_correction",
+    "red_teacher_note": "红笔在第一问下划线，旁写‘答：’，并在补答下划线。",
+    "printed_stem": "欢欢骑车每分钟行200米，8分钟行了多少米？合多少千米多少米？",
+    "pencil_student_answer": {
+      "original_wrong_answer": "200×8＝1600（米）；1600m＝1km600m；只写‘答：合1千米600米’，漏答第一个问句。",
+      "pencil_correction": "右侧补写‘8分钟行了1600米’。",
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "1600米；1千米600米",
+    "solution_steps": [
+      "200×8＝1600米。",
+      "1600米＝1000米＋600米＝1千米600米。",
+      "分别回答两个问句。"
+    ],
+    "knowledge_point": "路程计算、复名数换算与完整作答",
+    "question_format_type": "word_problem",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        553,
+        473,
+        1002,
+        558
+      ],
+      "raw_error_marks": {
+        "red_circle_correction": 1,
+        "red_cross": 0,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "audit_23_3.png；红色答题提示与两条对应下划线是一次漏答订正。算式及第二问被认可仍保留本Seed。"
+    },
+    "diagram": null
+  }
+]

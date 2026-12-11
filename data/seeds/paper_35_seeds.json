@@ -1,0 +1,153 @@
+[
+  {
+    "seed_id": "paper_35_s2_q1",
+    "item_type": "seed",
+    "parent_seed_id": "paper_35_s2_q1",
+    "source_paper_id": "paper_35",
+    "source_paper_title": "三年级第一学期数学导学单 (17)-(18) —— 用一位数除三位数① / 用一位数除三位数②",
+    "source_image": "upright_images/36_media_1796977675930_0e9bfdfb.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s2",
+    "section_title": "导学单(17) 记录总算式。",
+    "question_number": "1",
+    "error_mark_type": "red_question",
+    "red_teacher_note": "总算式47右侧有红色?；下方横式、竖式中的正确分步另有认可斜线。",
+    "printed_stem": "欢欢和乐乐在分手工纸，平均每人能分到几张？图中有2个百、3个十和4个一。通过上面的分一分，你能将每一步分的过程，对应用算式记录下来吗？总算式：____÷____＝____。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "234÷2＝47。",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "234÷2＝117，每人117张。",
+    "solution_steps": [
+      "2个百平均分给2人，每人100张。",
+      "3个十平均分，每人先分10张，余1个十。",
+      "余下的1个十与4个一合为14，14÷2＝7。",
+      "100＋10＋7＝117，所以234÷2＝117。"
+    ],
+    "knowledge_point": "三位数除以一位数的位值与分步分配",
+    "question_format_type": "calculation",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        75,
+        312,
+        452,
+        516
+      ],
+      "raw_error_marks": {
+        "red_cross": 0,
+        "red_you_like": 0,
+        "red_question": 1,
+        "red_triangle_warning": 0,
+        "red_circle_correction": 0
+      },
+      "review_note": "红问号虽小仍单独保留；不因邻近的正确竖式117而覆盖原总式47。"
+    },
+    "diagram": {
+      "kind": "place_value_blocks",
+      "vertices": [],
+      "hundreds": 2,
+      "tens": 3,
+      "ones": 4,
+      "recipients": 2,
+      "description": "原图用两个方框表示2个百、三根短线表示3个十、四个点表示4个一；右边有欢欢、乐乐两个分配栏。图中不预填每人的分配结果。"
+    }
+  },
+  {
+    "seed_id": "paper_35_s7_q1",
+    "item_type": "seed",
+    "parent_seed_id": "paper_35_s7_q1",
+    "source_paper_id": "paper_35",
+    "source_paper_title": "三年级第一学期数学导学单 (17)-(18) —— 用一位数除三位数① / 用一位数除三位数②",
+    "source_image": "upright_images/36_media_1796977675930_0e9bfdfb.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s7",
+    "section_title": "导学单(18) ★★★ 根据6□2÷3填空，再写出相应竖式。",
+    "question_number": "1",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "根据6□2÷3填空，再在下方空白处写出相应竖式。要使商中间有0，□里可以填（ ）。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "括号可辨为0、1，末尾受红叉覆盖；未见完整的相应竖式。",
+      "pencil_correction": "下方另补1、2（字迹较淡），未补完整竖式。",
+      "transcription_note": "原括号末尾不可完全确读，不把可见的0、1认作完整答案。"
+    },
+    "verified_correct_answer": "0、1、2；602÷3＝200……2，612÷3＝204，622÷3＝207……1。",
+    "solution_steps": [
+      "6÷3＝2，百位除尽，十位不够商1时商0。",
+      "十位数字须小于3，所以可以填0、1、2。",
+      "相应竖式分别计算602、612、622除以3，保留余数2、0、1。"
+    ],
+    "knowledge_point": "商中间有0的条件及有余数除法",
+    "question_format_type": "vertical_arithmetic",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        554,
+        555,
+        765,
+        709
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0,
+        "red_circle_correction": 0
+      },
+      "review_note": ""
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_35_s7_q2",
+    "item_type": "seed",
+    "parent_seed_id": "paper_35_s7_q2",
+    "source_paper_id": "paper_35",
+    "source_paper_title": "三年级第一学期数学导学单 (17)-(18) —— 用一位数除三位数① / 用一位数除三位数②",
+    "source_image": "upright_images/36_media_1796977675930_0e9bfdfb.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s7",
+    "section_title": "导学单(18) ★★★ 根据6□2÷3填空，再写出相应竖式。",
+    "question_number": "2",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "根据6□2÷3填空，再在下方空白处写出相应竖式。要使商末尾只有一个0，□里可以填（ ）。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "括号写0、3、6、9（中间部分受叉覆盖）；未见完整的相应竖式。",
+      "pencil_correction": "下方补写3、6、9。",
+      "transcription_note": "原填0清晰，后续数字被红叉部分覆盖，结合残笔记录并保留不确定性。"
+    },
+    "verified_correct_answer": "3、6、9；632÷3＝210……2，662÷3＝220……2，692÷3＝230……2。",
+    "solution_steps": [
+      "商末位为0，需要除到个位时不够商1。",
+      "个位2小于3，且十位必须除尽，所以十位可填0、3、6、9。",
+      "填0得到200，末尾有两个0，不符合‘只有一个0’。",
+      "排除0，留下3、6、9，逐一写竖式并保留余数2。"
+    ],
+    "knowledge_point": "商末尾只有一个0与余数的位值分析",
+    "question_format_type": "vertical_arithmetic",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        766,
+        563,
+        981,
+        723
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0,
+        "red_circle_correction": 0
+      },
+      "review_note": ""
+    },
+    "diagram": null
+  }
+]

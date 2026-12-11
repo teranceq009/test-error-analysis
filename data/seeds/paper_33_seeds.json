@@ -1,0 +1,50 @@
+[
+  {
+    "seed_id": "paper_33_s4_q1",
+    "item_type": "seed",
+    "parent_seed_id": "paper_33_s4_q1",
+    "source_paper_id": "paper_33",
+    "source_paper_title": "三年级第一学期数学导学单 (13)-(14) —— 用一位数除① / 用一位数除②",
+    "source_image": "upright_images/38_media_1796977678500_f4a21b6a.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s4",
+    "section_title": "导学单(14) ★ 圈一圈，填一填。",
+    "question_number": "1",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "教师红圈‘圈一圈’以提醒漏圈；‘每人分到’的整捆数处有叉状订正，右侧另写1；其余三处有认可斜线。",
+    "printed_stem": "圈一圈，填一填。图中有5捆铅笔（每捆10支）和2支单支铅笔。52支铅笔4人平分。先分整捆：40÷4＝（ ），每人分到（ ）捆。再分单支：12÷4＝（ ），每人分到（ ）支。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "图中未见分组圈线；40÷4填10，每人分到填10捆（末位受红笔覆盖）；12÷4填3，每人分到填3支。",
+      "pencil_correction": "‘每人分到（ ）捆’右侧另写1，旁有红色括弧状笔迹。",
+      "transcription_note": "单独的1颜色偏灰，按铅笔补写保留；旁边红笔像括弧或短斜笔，不作为另一个错误标记或认可斜线。"
+    },
+    "verified_correct_answer": "先圈出4捆用于整捆分配，每人1捆；剩下1捆拆为10支，与2支合为12支。四空依次为10、1、3、3，每人共13支。",
+    "solution_steps": [
+      "先把4个整捆平均分给4人，每人1捆，也就是10支，所以40÷4＝10。",
+      "余下1捆拆开，加上原有2支，共12支。",
+      "12÷4＝3，每人再得3支；合计10＋3＝13支。",
+      "按指令在图中圈出用于先分整捆的4捆，并区分剩余待拆的一捆和2支。"
+    ],
+    "knowledge_point": "两位数除以一位数的分步分配、捆与支的单位对应",
+    "question_format_type": "fill_blanks",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        563,
+        245,
+        978,
+        409
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0,
+        "red_circle_correction": 1
+      },
+      "review_note": "同一题同时有漏圈指令的红圈和整捆数量的红叉，合并为一个错误Seed；raw_error_marks分别保留1个×与1处圈改。图上未见学生圈组，不把红圈指令误当作已经完成圈图。"
+    },
+    "diagram": null
+  }
+]

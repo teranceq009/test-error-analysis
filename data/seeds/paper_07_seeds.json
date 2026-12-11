@@ -1,0 +1,47 @@
+[
+  {
+    "seed_id": "paper_07_s2_q2",
+    "item_type": "seed",
+    "parent_seed_id": "paper_07_s2_q2",
+    "source_paper_id": "paper_07",
+    "source_paper_title": "三年级数学第一学期第二单元课堂练习Ⅰ①",
+    "source_image": "upright_images/07_media_1796971234846_5001ba57.jpg",
+    "unit_number": 2,
+    "unit_label": "第二单元",
+    "section_id": "s2",
+    "section_title": "二、递等式计算（能巧算的要巧算）。",
+    "question_number": "2",
+    "error_mark_type": "red_you_like",
+    "red_teacher_note": "",
+    "printed_stem": "654＋438－176",
+    "pencil_student_answer": {
+      "original_wrong_answer": "654＋438－176＝1992－176＝1636",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "916",
+    "solution_steps": [
+      "654＋438＝1092",
+      "1092－176＝916"
+    ],
+    "knowledge_point": "加减混合与进退位",
+    "question_format_type": "calculation",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        297,
+        186,
+        483,
+        282
+      ],
+      "raw_error_marks": {
+        "red_cross": 0,
+        "red_you_like": 1,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "末答旁为连笔又形叉，不是认可斜线。"
+    },
+    "diagram": null
+  }
+]

@@ -1,0 +1,218 @@
+{
+  "paper_id": "paper_35",
+  "paper_title": "三年级第一学期数学导学单 (17)-(18) —— 用一位数除三位数① / 用一位数除三位数②",
+  "source_image": "upright_images/36_media_1796977675930_0e9bfdfb.jpg",
+  "unit_number": 4,
+  "unit_label": "第四单元",
+  "counting_policy": "numbered_leaf_tasks_v1",
+  "sections": [
+    {
+      "section_id": "s1",
+      "section_title": "导学单(17) ★ 想一想，画一画。",
+      "question_count": 1,
+      "correct_count": 1,
+      "wrong_count": 0,
+      "triangle_warning_count": 0,
+      "answer_slot_count": 2,
+      "raw_mark_counts": {
+        "red_slash": 1,
+        "red_check": 0,
+        "red_cross": 0,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0,
+        "red_circle_correction": 0
+      }
+    },
+    {
+      "section_id": "s2",
+      "section_title": "导学单(17) 记录总算式。",
+      "question_count": 1,
+      "correct_count": 0,
+      "wrong_count": 1,
+      "triangle_warning_count": 0,
+      "answer_slot_count": 3,
+      "raw_mark_counts": {
+        "red_slash": 0,
+        "red_check": 0,
+        "red_cross": 0,
+        "red_you_like": 0,
+        "red_question": 1,
+        "red_triangle_warning": 0,
+        "red_circle_correction": 0
+      }
+    },
+    {
+      "section_id": "s3",
+      "section_title": "导学单(17) ★★ 横式计算。",
+      "question_count": 3,
+      "correct_count": 3,
+      "wrong_count": 0,
+      "triangle_warning_count": 0,
+      "answer_slot_count": 6,
+      "raw_mark_counts": {
+        "red_slash": 3,
+        "red_check": 0,
+        "red_cross": 0,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0,
+        "red_circle_correction": 0
+      }
+    },
+    {
+      "section_id": "s4",
+      "section_title": "导学单(17) ★★★ 竖式计算。",
+      "question_count": 1,
+      "correct_count": 1,
+      "wrong_count": 0,
+      "triangle_warning_count": 0,
+      "answer_slot_count": 21,
+      "raw_mark_counts": {
+        "red_slash": 4,
+        "red_check": 0,
+        "red_cross": 0,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0,
+        "red_circle_correction": 0
+      }
+    },
+    {
+      "section_id": "s5",
+      "section_title": "导学单(18) ★ 填一填。",
+      "question_count": 2,
+      "correct_count": 2,
+      "wrong_count": 0,
+      "triangle_warning_count": 0,
+      "answer_slot_count": 2,
+      "raw_mark_counts": {
+        "red_slash": 2,
+        "red_check": 0,
+        "red_cross": 0,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0,
+        "red_circle_correction": 0
+      }
+    },
+    {
+      "section_id": "s6",
+      "section_title": "导学单(18) ★★ 以下计算，正确的打‘✓’，错误的打‘×’，并改正。",
+      "question_count": 2,
+      "correct_count": 2,
+      "wrong_count": 0,
+      "triangle_warning_count": 0,
+      "answer_slot_count": 4,
+      "raw_mark_counts": {
+        "red_slash": 4,
+        "red_check": 0,
+        "red_cross": 0,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0,
+        "red_circle_correction": 0
+      }
+    },
+    {
+      "section_id": "s7",
+      "section_title": "导学单(18) ★★★ 根据6□2÷3填空，再写出相应竖式。",
+      "question_count": 2,
+      "correct_count": 0,
+      "wrong_count": 2,
+      "triangle_warning_count": 0,
+      "answer_slot_count": 4,
+      "raw_mark_counts": {
+        "red_slash": 0,
+        "red_check": 0,
+        "red_cross": 2,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0,
+        "red_circle_correction": 0
+      }
+    }
+  ],
+  "layout_format": {
+    "page_mode": "two_page_spread",
+    "page_size": "A4 portrait",
+    "page_count": 2,
+    "header": {
+      "title": "三年级第一学期数学导学单 (17)-(18) —— 用一位数除三位数① / 用一位数除三位数②",
+      "completion_time_minutes": null,
+      "identity_fields": [
+        "班级",
+        "姓名",
+        "学号"
+      ],
+      "title_alignment": "center"
+    },
+    "footer": [],
+    "sections": [
+      {
+        "section_id": "s1",
+        "page": 1,
+        "continuation_page": null,
+        "columns": 1,
+        "presentation": "fill_blanks",
+        "features": [
+          "geometry_diagrams"
+        ]
+      },
+      {
+        "section_id": "s2",
+        "page": 1,
+        "continuation_page": null,
+        "columns": 1,
+        "presentation": "calculation",
+        "features": []
+      },
+      {
+        "section_id": "s3",
+        "page": 1,
+        "continuation_page": null,
+        "columns": 1,
+        "presentation": "fill_blanks",
+        "features": []
+      },
+      {
+        "section_id": "s4",
+        "page": 1,
+        "continuation_page": null,
+        "columns": 1,
+        "presentation": "vertical_arithmetic",
+        "features": [
+          "vertical_templates",
+          "inline_boxes"
+        ]
+      },
+      {
+        "section_id": "s5",
+        "page": 2,
+        "continuation_page": null,
+        "columns": 1,
+        "presentation": "fill_blanks",
+        "features": []
+      },
+      {
+        "section_id": "s6",
+        "page": 2,
+        "continuation_page": null,
+        "columns": 2,
+        "presentation": "vertical_arithmetic",
+        "features": [
+          "dashed_box"
+        ]
+      },
+      {
+        "section_id": "s7",
+        "page": 2,
+        "continuation_page": null,
+        "columns": 2,
+        "presentation": "vertical_arithmetic",
+        "features": []
+      }
+    ],
+    "document_type": "guide_sheet"
+  }
+}

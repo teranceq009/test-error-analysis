@@ -1,0 +1,207 @@
+[
+  {
+    "seed_id": "paper_24_s1_q4",
+    "item_type": "seed",
+    "parent_seed_id": "paper_24_s1_q4",
+    "source_paper_id": "paper_24",
+    "source_paper_title": "三年级第一学期第七单元课堂练习Ⅲ①",
+    "source_image": "upright_images/24_media_1796973251286_0bad225d.jpg",
+    "unit_number": 7,
+    "unit_label": "第七单元",
+    "section_id": "s1",
+    "section_title": "一、填空。",
+    "question_number": "4",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "把下面长度按从短到长的顺序排列，在下面的横线上填编号。①3 dm 5 cm　②5 mm　③2 m 10 cm　④4 cm。____＜____＜____＜____。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "③＜①＜④＜②",
+      "pencil_correction": "右侧写②＜④＜①＜③。",
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "②＜④＜①＜③",
+    "solution_steps": [
+      "换成厘米：①35厘米，②0.5厘米，③210厘米，④4厘米。",
+      "0.5＜4＜35＜210，故②＜④＜①＜③。"
+    ],
+    "knowledge_point": "统一单位后比较长度大小",
+    "question_format_type": "ordering",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        79,
+        394,
+        495,
+        477
+      ],
+      "raw_error_marks": {
+        "red_circle_correction": 0,
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "audit_24_0.png；比较链整体一个×，不拆四个Seed。"
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_24_s3_q2",
+    "item_type": "seed",
+    "parent_seed_id": "paper_24_s3_q2",
+    "source_paper_id": "paper_24",
+    "source_paper_title": "三年级第一学期第七单元课堂练习Ⅲ①",
+    "source_image": "upright_images/24_media_1796973251286_0bad225d.jpg",
+    "unit_number": 7,
+    "unit_label": "第七单元",
+    "section_id": "s3",
+    "section_title": "三、应用题。",
+    "question_number": "2",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "跑道一圈长400米，欢欢已经跑了3圈，再跑多少米正好是2千米？",
+    "pencil_student_answer": {
+      "original_wrong_answer": "400×3＝1200（m）；2km＝2000m；2000－1200＝1800（m）；答：再跑1800米。",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "800米",
+    "solution_steps": [
+      "已跑400×3＝1200米。",
+      "2千米＝2000米。",
+      "2000－1200＝800米。"
+    ],
+    "knowledge_point": "长度单位统一与退位减法",
+    "question_format_type": "word_problem",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        550,
+        365,
+        991,
+        507
+      ],
+      "raw_error_marks": {
+        "red_circle_correction": 0,
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "audit_24_2.png；1800被圈且有×，圈仅强调该错误。"
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_24_s3_q3",
+    "item_type": "seed",
+    "parent_seed_id": "paper_24_s3_q3",
+    "source_paper_id": "paper_24",
+    "source_paper_title": "三年级第一学期第七单元课堂练习Ⅲ①",
+    "source_image": "upright_images/24_media_1796973251286_0bad225d.jpg",
+    "unit_number": 7,
+    "unit_label": "第七单元",
+    "section_id": "s3",
+    "section_title": "三、应用题。",
+    "question_number": "3",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "欢欢家、小明家和学校在一条直线上。欢欢家距离学校3千米，小明家距离学校1000米。画出欢欢家所有可能的位置，并计算欢欢家和小明家之间的距离。（图中小明家在学校左侧，两点相距1000米。）",
+    "pencil_student_answer": {
+      "original_wrong_answer": "在直线两侧各标‘欢欢家’；写第一种3＋1＝4（km），第二种3km。",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "两种位置；与小明家相距4千米或2千米。",
+    "solution_steps": [
+      "1000米＝1千米。",
+      "欢欢家在学校右侧时，与小明家相距3＋1＝4千米。",
+      "欢欢家在学校左侧时，在小明家左侧，相距3－1＝2千米。",
+      "在学校左右两侧各距学校3千米处标出欢欢家。"
+    ],
+    "knowledge_point": "同一直线上同侧与异侧两点间距离",
+    "question_format_type": "word_problem",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        551,
+        493,
+        998,
+        718
+      ],
+      "raw_error_marks": {
+        "red_circle_correction": 0,
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "两处欢欢家与解答均为铅笔，图中的固定印刷标记只有小明家、学校和1000米。第二种3km被圈打×；第一种认可斜线保留。"
+    },
+    "diagram": {
+      "kind": "number_line",
+      "vertices": [
+        [
+          0.4,
+          0.5
+        ],
+        [
+          0.6,
+          0.5
+        ]
+      ],
+      "description": "一条水平直线；小明家在左、学校在右，两固定点下用括线标1000米。欢欢家的位置留给学生画。"
+    }
+  },
+  {
+    "seed_id": "paper_24_s4_q1",
+    "item_type": "seed",
+    "parent_seed_id": "paper_24_s4_q1",
+    "source_paper_id": "paper_24",
+    "source_paper_title": "三年级第一学期第七单元课堂练习Ⅲ①",
+    "source_image": "upright_images/25_media_1796977655599_14beb9be.jpg",
+    "unit_number": 7,
+    "unit_label": "第七单元",
+    "section_id": "s4",
+    "section_title": "四、思维广场。",
+    "question_number": "1",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "空格附近及框内计算处各一个×；批改旁写19。",
+    "printed_stem": "为使学生的校园生活更有趣，学校开设了手工课程。欢欢要把四张1分米长的纸条粘在一起，黏合的部分长1厘米（如下图）。粘好后纸条长（ ）厘米。先看看图想一想，再算一算，把你的想法写下来。（印刷图仅画两张纸条，每张标1分米，重叠处标1厘米。）",
+    "pencil_student_answer": {
+      "original_wrong_answer": "空内填34；框内写1dm＝10cm、10×4－3＝34（cm）。",
+      "pencil_correction": "下方另写1dm＝10cm、10×2－1＝19（cm）。",
+      "transcription_note": "按用户复核记录批改旁19；照片中19颜色偏灰，执笔者仅凭本图不能完全确定。原答34及等式照录，不将37写成学生订正。"
+    },
+    "verified_correct_answer": "依文字：四张顺次黏合且每处重叠1厘米，长37厘米；依两张图示：长19厘米。原题文字与图示不一致，不能给出无条件唯一答案。",
+    "solution_steps": [
+      "1分米＝10厘米。",
+      "四张纸条总长40厘米，顺次连接有3处重叠，40－3＝37厘米；原算式10×4－3的值不是34。",
+      "按印刷图的两张纸条，20－1＝19厘米，与批改旁19一致。"
+    ],
+    "knowledge_point": "黏合纸条问题：重叠次数与长度单位换算",
+    "question_format_type": "word_problem",
+    "evidence": {
+      "page": 3,
+      "bbox": [
+        85,
+        78,
+        494,
+        381
+      ],
+      "raw_error_marks": {
+        "red_cross": 2,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0,
+        "red_circle_correction": 0
+      },
+      "review_note": "第3页归入paper_24；两个×属于同一道题。保留四张文字、两张印刷图与教师口径的冲突。"
+    },
+    "diagram": {
+      "kind": "paper_strip_overlap",
+      "vertices": [],
+      "description": "印刷图只有两张横放纸条，分别标1分米；中间重叠1厘米。不要补画成四张。"
+    }
+  }
+]

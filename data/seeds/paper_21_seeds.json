@@ -1,0 +1,372 @@
+[
+  {
+    "seed_id": "paper_21_s1_q2(2)",
+    "item_type": "seed",
+    "parent_seed_id": "paper_21_s1_q2(2)",
+    "source_paper_id": "paper_21",
+    "source_paper_title": "三年级第一学期第五单元课堂练习Ⅱ①",
+    "source_image": "upright_images/21_media_1796973247766_5f0f2ed9.jpg",
+    "unit_number": 5,
+    "unit_label": "第五单元",
+    "section_id": "s1",
+    "section_title": "一、填一填。",
+    "question_number": "2(2)",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "单位换算：40 mm＋96 cm＝（ ）dm。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "100",
+      "pencil_correction": "10（空右侧）",
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "10",
+    "solution_steps": [
+      "40 mm＝4 cm。",
+      "4＋96＝100 cm＝10 dm。"
+    ],
+    "knowledge_point": "长度单位换算与相加",
+    "question_format_type": "unit_conversion",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        266,
+        184,
+        492,
+        225
+      ],
+      "raw_error_marks": {
+        "red_circle_correction": 0,
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "audit_21_0.png；横式括号上的两斜臂为一个×。只提取本错误小题。"
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_21_s1_q3",
+    "item_type": "seed",
+    "parent_seed_id": "paper_21_s1_q3",
+    "source_paper_id": "paper_21",
+    "source_paper_title": "三年级第一学期第五单元课堂练习Ⅱ①",
+    "source_image": "upright_images/21_media_1796973247766_5f0f2ed9.jpg",
+    "unit_number": 5,
+    "unit_label": "第五单元",
+    "section_id": "s1",
+    "section_title": "一、填一填。",
+    "question_number": "3",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "要使245×□的积是三位数，□里最大可填（ ）；要使178×□的积是四位数，□里最小可填（ ）。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "第一空4；第二空7。",
+      "pencil_correction": "6（第二空右侧）",
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "4；6",
+    "solution_steps": [
+      "245×4＝980，245×5＝1225，最大填4。",
+      "178×5＝890，178×6＝1068，最小填6。"
+    ],
+    "knowledge_point": "积的位数与乘数取值范围",
+    "question_format_type": "fill_blanks",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        59,
+        219,
+        460,
+        275
+      ],
+      "raw_error_marks": {
+        "red_circle_correction": 0,
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "同一编号任务保留两空；第二空一个×，订正旁一个√，不把订正归为正确题。"
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_21_s1_q4",
+    "item_type": "seed",
+    "parent_seed_id": "paper_21_s1_q4",
+    "source_paper_id": "paper_21",
+    "source_paper_title": "三年级第一学期第五单元课堂练习Ⅱ①",
+    "source_image": "upright_images/21_media_1796973247766_5f0f2ed9.jpg",
+    "unit_number": 5,
+    "unit_label": "第五单元",
+    "section_id": "s1",
+    "section_title": "一、填一填。",
+    "question_number": "4",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "乐乐计算一道除法题时，把除数8错看成6，计算结果是商34余4。正确的计算结果是（ ）。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "原空铅笔字被红叉覆盖，不能可靠辨认。",
+      "pencil_correction": "26（原空右侧）",
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "商26余0（即26）",
+    "solution_steps": [
+      "被除数为6×34＋4＝208。",
+      "208÷8＝26。"
+    ],
+    "knowledge_point": "根据商余关系还原被除数",
+    "question_format_type": "fill_blanks",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        58,
+        274,
+        464,
+        333
+      ],
+      "raw_error_marks": {
+        "red_circle_correction": 0,
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "audit_21_0.png；红笔括号强调铅笔订正26，不另计圈改。"
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_21_s1_q5",
+    "item_type": "seed",
+    "parent_seed_id": "paper_21_s1_q5",
+    "source_paper_id": "paper_21",
+    "source_paper_title": "三年级第一学期第五单元课堂练习Ⅱ①",
+    "source_image": "upright_images/21_media_1796973247766_5f0f2ed9.jpg",
+    "unit_number": 5,
+    "unit_label": "第五单元",
+    "section_id": "s1",
+    "section_title": "一、填一填。",
+    "question_number": "5",
+    "error_mark_type": "red_you_like",
+    "red_teacher_note": "",
+    "printed_stem": "除法算式□23÷4，要使商是三位数且中间有0，□里可以填（ ）；要使商是两位数且末尾有0，□里可以填（ ）。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "两处原空均被红色又形叉遮住，原填数不能可靠辨认。",
+      "pencil_correction": "第一空旁4、8；第二空右侧1、3。",
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "4、8；1、3",
+    "solution_steps": [
+      "商为三位数需□≥4；依次试算，423÷4＝105余3，823÷4＝205余3。",
+      "商为两位数需□＜4；123÷4＝30余3，223÷4＝55余3，323÷4＝80余3。",
+      "两位商末尾为0的是30和80，所以第二空应填1、3。"
+    ],
+    "knowledge_point": "有余数除法与商中0的位置",
+    "question_format_type": "fill_blanks",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        30,
+        327,
+        486,
+        393
+      ],
+      "raw_error_marks": {
+        "red_circle_correction": 0,
+        "red_cross": 0,
+        "red_you_like": 2,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "audit_21_details.png；两处都是有交叉尾笔的又形叉，不是△。"
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_21_s1_q6",
+    "item_type": "seed",
+    "parent_seed_id": "paper_21_s1_q6",
+    "source_paper_id": "paper_21",
+    "source_paper_title": "三年级第一学期第五单元课堂练习Ⅱ①",
+    "source_image": "upright_images/21_media_1796973247766_5f0f2ed9.jpg",
+    "unit_number": 5,
+    "unit_label": "第五单元",
+    "section_id": "s1",
+    "section_title": "一、填一填。",
+    "question_number": "6",
+    "error_mark_type": "red_you_like",
+    "red_teacher_note": "",
+    "printed_stem": "竹子是世界上长得最快的植物之一，我们常用‘雨后春笋’来形容一些事物的快速成长。据欢欢测量，爷爷家后院的竹子2小时长高了7厘米，照这样的生长速度，竹子下午2:00高1米，到晚上6:00高（ ）厘米。在这段时间里，钟表的时针走过的角是（ ）角。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "高度原答被又形叉覆盖；角的原答为‘锐’。",
+      "pencil_correction": "高度旁补三位数，末位不清；下方补写‘钝角’。",
+      "transcription_note": "不根据核验结果倒推被遮原答或订正的末位数字。"
+    },
+    "verified_correct_answer": "114厘米；钝角",
+    "solution_steps": [
+      "下午2时到晚上6时经过4小时，是2小时的2倍。",
+      "1米＝100厘米，100＋7×2＝114厘米。",
+      "时针每小时转30°，4小时转120°，是钝角。"
+    ],
+    "knowledge_point": "经过时间、长度换算与角的分类",
+    "question_format_type": "fill_blanks",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        52,
+        382,
+        483,
+        534
+      ],
+      "raw_error_marks": {
+        "red_circle_correction": 0,
+        "red_cross": 1,
+        "red_you_like": 1,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "audit_21_details.png；高度一处又形叉、角名一处×。"
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_21_s1_q7",
+    "item_type": "seed",
+    "parent_seed_id": "paper_21_s1_q7",
+    "source_paper_id": "paper_21",
+    "source_paper_title": "三年级第一学期第五单元课堂练习Ⅱ①",
+    "source_image": "upright_images/21_media_1796973247766_5f0f2ed9.jpg",
+    "unit_number": 5,
+    "unit_label": "第五单元",
+    "section_id": "s1",
+    "section_title": "一、填一填。",
+    "question_number": "7",
+    "error_mark_type": "red_circle_correction",
+    "red_teacher_note": "红圈圈出4:30～，并在该行下方作订正标记。",
+    "printed_stem": "请用24时记时法表示该餐厅营业时间表。（晚市一行：12时记时法为下午4:30～晚上9:00；24时记时法为________。）",
+    "pencil_student_answer": {
+      "original_wrong_answer": "4:30～21:00",
+      "pencil_correction": "16:30～21:00（表格下方）",
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "16:30～21:00",
+    "solution_steps": [
+      "下午4:30改为24时记时法：4＋12＝16，即16:30。",
+      "晚上9:00为21:00。"
+    ],
+    "knowledge_point": "12时与24时记时法转换",
+    "question_format_type": "table_fill",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        81,
+        511,
+        495,
+        654
+      ],
+      "raw_error_marks": {
+        "red_circle_correction": 1,
+        "red_cross": 0,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "audit_21_1.png；圈、该行相连斜笔与订正提示计一次圈改，不拆成附加×。午市行仅计数，不留题干或答案。"
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_21_s1_q8(1)",
+    "item_type": "seed",
+    "parent_seed_id": "paper_21_s1_q8(1)",
+    "source_paper_id": "paper_21",
+    "source_paper_title": "三年级第一学期第五单元课堂练习Ⅱ①",
+    "source_image": "upright_images/21_media_1796973247766_5f0f2ed9.jpg",
+    "unit_number": 5,
+    "unit_label": "第五单元",
+    "section_id": "s1",
+    "section_title": "一、填一填。",
+    "question_number": "8(1)",
+    "error_mark_type": "red_you_like",
+    "red_teacher_note": "",
+    "printed_stem": "下表是文具店三种文具的存货清单：铅笔208支，橡皮27块，直尺36把。为了吸引顾客，店家决定将10支铅笔、2块橡皮和3把直尺配成一个文具套装进行组合销售。据存货情况，最多可以配成（ ）组套装。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "原空数字被又形叉覆盖，不能可靠辨认。",
+      "pencil_correction": "12（空右侧）",
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "12组",
+    "solution_steps": [
+      "208÷10＝20余8；27÷2＝13余1；36÷3＝12。",
+      "三种文具必须同时够用，最多配12组。"
+    ],
+    "knowledge_point": "配套问题与最少可配组数",
+    "question_format_type": "word_problem",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        560,
+        52,
+        1000,
+        172
+      ],
+      "raw_error_marks": {
+        "red_circle_correction": 0,
+        "red_cross": 0,
+        "red_you_like": 1,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "audit_21_2.png；不是△警示。"
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_21_s1_q8(2)",
+    "item_type": "seed",
+    "parent_seed_id": "paper_21_s1_q8(2)",
+    "source_paper_id": "paper_21",
+    "source_paper_title": "三年级第一学期第五单元课堂练习Ⅱ①",
+    "source_image": "upright_images/21_media_1796973247766_5f0f2ed9.jpg",
+    "unit_number": 5,
+    "unit_label": "第五单元",
+    "section_id": "s1",
+    "section_title": "一、填一填。",
+    "question_number": "8(2)",
+    "error_mark_type": "red_you_like",
+    "red_teacher_note": "",
+    "printed_stem": "下表是文具店三种文具的存货清单：铅笔208支，橡皮27块，直尺36把。为了吸引顾客，店家决定将10支铅笔、2块橡皮和3把直尺配成一个文具套装进行组合销售。配成套装后，还剩（ ）支铅笔。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "原空8；旁补16又被划叉。",
+      "pencil_correction": "88（右侧红括号内）",
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "88支",
+    "solution_steps": [
+      "可配套数为min(20，13，12)＝12组。",
+      "208－10×12＝88支。"
+    ],
+    "knowledge_point": "配套数量与剩余数量",
+    "question_format_type": "word_problem",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        563,
+        54,
+        1000,
+        207
+      ],
+      "raw_error_marks": {
+        "red_circle_correction": 0,
+        "red_cross": 1,
+        "red_you_like": 1,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "原空又形叉、补写16旁×各计一次；88为铅笔字，外括号为红笔。"
+    },
+    "diagram": null
+  }
+]

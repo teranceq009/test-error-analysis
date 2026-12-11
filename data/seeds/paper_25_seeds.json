@@ -1,0 +1,95 @@
+[
+  {
+    "seed_id": "paper_25_s1_q1",
+    "item_type": "seed",
+    "parent_seed_id": "paper_25_s1_q1",
+    "source_paper_id": "paper_25",
+    "source_paper_title": "三年级第一学期第七单元课堂练习Ⅳ①",
+    "source_image": "upright_images/26_media_1796977658604_544413cf.jpg",
+    "unit_number": 7,
+    "unit_label": "第七单元",
+    "section_id": "s1",
+    "section_title": "一、解决问题。",
+    "question_number": "1",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "学校进行课外实践活动，三年级去了398人，比二年级多去了119人。二年级和三年级一共去了多少人？",
+    "pencil_student_answer": {
+      "original_wrong_answer": "398－119＋398＝279＋398＝675（人）；答：二年级和三年级一共去了675人。",
+      "pencil_correction": "279＋398旁另有竖排数字，字迹不清，未据此判为已订正。",
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "677人",
+    "solution_steps": [
+      "二年级去了398－119＝279人。",
+      "两年级共279＋398＝677人。"
+    ],
+    "knowledge_point": "两步加减应用题及进位加法",
+    "question_format_type": "word_problem",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        84,
+        193,
+        469,
+        324
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0,
+        "red_circle_correction": 0
+      },
+      "review_note": "最终675被圈并打×；已认可的中间步骤有一条斜线，圈与×不重复计错误。"
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_25_s1_q5",
+    "item_type": "seed",
+    "parent_seed_id": "paper_25_s1_q5",
+    "source_paper_id": "paper_25",
+    "source_paper_title": "三年级第一学期第七单元课堂练习Ⅳ①",
+    "source_image": "upright_images/26_media_1796977658604_544413cf.jpg",
+    "unit_number": 7,
+    "unit_label": "第七单元",
+    "section_id": "s1",
+    "section_title": "一、解决问题。",
+    "question_number": "5",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "某市出租车起步费是14元（包含3公里），超出3公里后按每公里3元计费，每次还需要加收附加2元燃油费。小海一家去郊游，乘出租车行驶了30公里，他们要付多少元？",
+    "pencil_student_answer": {
+      "original_wrong_answer": "30－3＝27（公里）；27×（3＋2）＝135；17＋135＝152（元）；答：他们要付152元。",
+      "pencil_correction": null,
+      "transcription_note": "第三行首数看作17，末数152；不是将不清晰笔迹替换为印刷起步费14。"
+    },
+    "verified_correct_answer": "97元",
+    "solution_steps": [
+      "超出起步里程30－3＝27公里。",
+      "超出部分收费27×3＝81元。",
+      "起步费和每次只收一次的燃油附加费合计14＋81＋2＝97元。"
+    ],
+    "knowledge_point": "分段计费与一次性附加费",
+    "question_format_type": "word_problem",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        565,
+        252,
+        963,
+        401
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0,
+        "red_circle_correction": 0
+      },
+      "review_note": ""
+    },
+    "diagram": null
+  }
+]

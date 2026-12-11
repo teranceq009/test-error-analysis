@@ -1,0 +1,143 @@
+[
+  {
+    "seed_id": "paper_18_s1_q2",
+    "item_type": "seed",
+    "parent_seed_id": "paper_18_s1_q2",
+    "source_paper_id": "paper_18",
+    "source_paper_title": "三年级第一学期第五单元课堂练习Ⅰ①",
+    "source_image": "upright_images/18_media_1796973243622_8909113f.jpg",
+    "unit_number": 5,
+    "unit_label": "第五单元",
+    "section_id": "s1",
+    "section_title": "一、填空。",
+    "question_number": "2",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "一年中有（ ）个大月，分别是（ ）；一年中有（ ）个小月，分别是（ ）；2月有（ ）天或（ ）天。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "大月7个，列表写1、3、5、7、8、10、12；小月4个，列表写4、6、9、11（末尾被红笔覆盖）；2月写29天或28天。",
+      "pencil_correction": "右侧补写1月、3月、5月、7月、8月、10月、12月；下方补写4月、6月、9月、11月。",
+      "transcription_note": "原列表基本可辨数字；末尾受红叉覆盖，不能由补写的11月反推末位原笔形。"
+    },
+    "verified_correct_answer": "7个大月：1月、3月、5月、7月、8月、10月、12月；4个小月：4月、6月、9月、11月；2月28天或29天。",
+    "solution_steps": [
+      "大月有31天，共7个月。",
+      "小月有30天，共4个月。",
+      "2月平年28天、闰年29天；按月份名称完整书写列表。"
+    ],
+    "knowledge_point": "大小月、二月天数及月份的完整书写",
+    "question_format_type": "fill_blanks",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        81,
+        172,
+        498,
+        269
+      ],
+      "raw_error_marks": {
+        "red_circle_correction": 0,
+        "red_cross": 2,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "放大paper_18_month_lists.png可见两个原列表末端各有一个红叉（长斜笔是叉的一臂），补写列表外有红括号并各有认可斜线。已辨数字基本正确，不臆造月份概念错误；按显式红叉保留。两个原叉不另算正确斜线或圈改。"
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_18_s3_q1",
+    "item_type": "seed",
+    "parent_seed_id": "paper_18_s3_q1",
+    "source_paper_id": "paper_18",
+    "source_paper_title": "三年级第一学期第五单元课堂练习Ⅰ①",
+    "source_image": "upright_images/18_media_1796973243622_8909113f.jpg",
+    "unit_number": 5,
+    "unit_label": "第五单元",
+    "section_id": "s3",
+    "section_title": "三、解决问题。（列综合算式，并用递等式计算）",
+    "question_number": "1",
+    "error_mark_type": "red_circle_correction",
+    "red_teacher_note": "首问下划线并提示补答（红字字形似补：，即题示的少：遗漏订正）；圈出末单位斤，旁加括号。",
+    "printed_stem": "4个茶农在采茶，平均每人采16斤，一共可以采多少斤茶叶？将这些茶叶一盒装2斤，8盒装一箱，可以装多少箱？（列综合算式，并用递等式计算）",
+    "pencil_student_answer": {
+      "original_wrong_answer": "16×4÷2÷8＝64÷2÷8＝32÷8＝4（斤）；答句写可以装4箱；未单列首问的采茶总斤数答句。",
+      "pencil_correction": "补写4×16＝64（斤）及答句；算式单位旁补写箱。",
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "一共64斤茶叶，可以装4箱。",
+    "solution_steps": [
+      "4×16＝64（斤），先回答采茶总量。",
+      "16×4÷2÷8＝64÷2÷8＝32÷8＝4（箱）。",
+      "两个问句分别作答，并对应使用斤、箱。"
+    ],
+    "knowledge_point": "两级包装、完整作答与单位",
+    "question_format_type": "word_problem",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        549,
+        273,
+        966,
+        440
+      ],
+      "raw_error_marks": {
+        "red_circle_correction": 2,
+        "red_cross": 0,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "无独立×/又/?。补答首问为1处行内订正；斤→箱为另一处圈改，共2个red_circle_correction，合为同一编号题的1个Seed、2个答位。两处下划线不另算符号；四条认可斜线分别落在原计算、原答句及补写算式、补答句。"
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_18_s3_q2",
+    "item_type": "seed",
+    "parent_seed_id": "paper_18_s3_q2",
+    "source_paper_id": "paper_18",
+    "source_paper_title": "三年级第一学期第五单元课堂练习Ⅰ①",
+    "source_image": "upright_images/18_media_1796973243622_8909113f.jpg",
+    "unit_number": 5,
+    "unit_label": "第五单元",
+    "section_id": "s3",
+    "section_title": "三、解决问题。（列综合算式，并用递等式计算）",
+    "question_number": "2",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "学校开设乐高课程，商店里有两个套装。王老师带3500元选购5套相同的乐高玩具，他选择的是（ ）套装（写字母）。A套688元/套，B套718元/套。我是这样想的：",
+    "pencil_student_answer": {
+      "original_wrong_answer": "选A；688×5＝3400（元），3400＜3500；718×5＝3590（元），3590＞3500。",
+      "pencil_correction": "页底另算688×5＝3040（元），3040＜3500；此订正仍错且又被红叉标出。",
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "选A；688×5＝3440＜3500，718×5＝3590＞3500。",
+    "solution_steps": [
+      "688×5＝3440（元），3440＜3500，买A套够。",
+      "718×5＝3590（元），3590＞3500，买B套不够。",
+      "选择A套装，购买5套后剩60元。"
+    ],
+    "knowledge_point": "三位数乘一位数、预算比较",
+    "question_format_type": "word_problem",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        550,
+        434,
+        982,
+        720
+      ],
+      "raw_error_marks": {
+        "red_circle_correction": 0,
+        "red_cross": 2,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "选择A与B套的计算比较有认可斜线；A原计算旁1叉、页底再算旁1叉，共2叉。相邻红圈只强调已打叉错误，不另计圈改。印刷盒图仅提供套餐与价格，相关条件已完整写入题干，无需新增diagram kind。"
+    },
+    "diagram": null
+  }
+]

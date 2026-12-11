@@ -1,0 +1,186 @@
+[
+  {
+    "seed_id": "paper_36_s1_q1",
+    "item_type": "seed",
+    "parent_seed_id": "paper_36_s1_q1",
+    "source_paper_id": "paper_36",
+    "source_paper_title": "三年级第一学期数学导学单 (19)-(20) —— 单价、数量、总价① / 单价、数量、总价②",
+    "source_image": "upright_images/27_media_1796977661334_c4bbb599.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s1",
+    "section_title": "导学单(19) ★ 选一选：把正确字母填入括号中。",
+    "question_number": "1",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "学校买了5箱同样的矿泉水，每箱36元。根据已知条件，这题的单价是（ ），总价是（ ）。A. 每瓶3元；B. 每箱36元；C. 5箱180元。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "单价填3，总价填160（第一空字形也可能为字母，受红叉遮挡）。",
+      "pencil_correction": "右侧补写B、C，各有认可斜线。",
+      "transcription_note": "第一空似3/B，第二空可辨160；不把右侧订正当作原答。"
+    },
+    "verified_correct_answer": "B、C；单价每箱36元，总价5箱180元。",
+    "solution_steps": [
+      "本题以一箱为一个计量单位，每箱36元是单价，选B。",
+      "总价36×5＝180（元），选C。"
+    ],
+    "knowledge_point": "单价与总价的含义及按选项字母作答",
+    "question_format_type": "fill_blanks",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        121,
+        289,
+        489,
+        358
+      ],
+      "raw_error_marks": {
+        "red_cross": 2,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0,
+        "red_circle_correction": 0
+      },
+      "review_note": ""
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_36_s3_q1",
+    "item_type": "seed",
+    "parent_seed_id": "paper_36_s3_q1",
+    "source_paper_id": "paper_36",
+    "source_paper_title": "三年级第一学期数学导学单 (19)-(20) —— 单价、数量、总价① / 单价、数量、总价②",
+    "source_image": "upright_images/27_media_1796977661334_c4bbb599.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s3",
+    "section_title": "导学单(20) ★ 填一填。",
+    "question_number": "1",
+    "error_mark_type": "red_triangle_warning",
+    "red_teacher_note": "‘用’与公式首空附近有红△，公式及结果另有认可斜线。",
+    "printed_stem": "买4个保温杯一共92元，每个保温杯多少元？想：要求单价，用（ ）÷（ ）。列式：92÷4＝（ ）（元）。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "填总价、数量，列式92÷4＝23（元）。",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "总价÷数量；92÷4＝23（元）。",
+    "solution_steps": [
+      "单价＝总价÷数量。",
+      "92÷4＝23，所以每个保温杯23元。"
+    ],
+    "knowledge_point": "单价＝总价÷数量",
+    "question_format_type": "fill_blanks",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        588,
+        323,
+        952,
+        382
+      ],
+      "raw_error_marks": {
+        "red_cross": 0,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 1,
+        "red_circle_correction": 0
+      },
+      "review_note": "算式与结果数学上正确，按明确△留作警示Seed；不臆测△具体提醒哪一处书写。"
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_36_s3_q2",
+    "item_type": "seed",
+    "parent_seed_id": "paper_36_s3_q2",
+    "source_paper_id": "paper_36",
+    "source_paper_title": "三年级第一学期数学导学单 (19)-(20) —— 单价、数量、总价① / 单价、数量、总价②",
+    "source_image": "upright_images/27_media_1796977661334_c4bbb599.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s3",
+    "section_title": "导学单(20) ★ 填一填。",
+    "question_number": "2",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "‘可以求’空红叉，旁补‘数量’；结果单位元被红圈并补‘盒’。",
+    "printed_stem": "乐乐带48元买酸奶，每盒酸奶6元。48元是（ ），6元是（ ），可以求：（ ）。列式：________。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "48元填总价，6元填单价；‘可以求’处填价（受叉遮挡），列48÷6＝8元。",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "总价、单价、数量；48÷6＝8（盒）。",
+    "solution_steps": [
+      "48元是总价，每盒6元是单价。",
+      "数量＝总价÷单价，所以48÷6＝8（盒）。"
+    ],
+    "knowledge_point": "由总价和单价求数量及结果单位",
+    "question_format_type": "fill_blanks",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        551,
+        382,
+        963,
+        440
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0,
+        "red_circle_correction": 1
+      },
+      "review_note": "求的量有一处叉，结果单位另有一处圈改，按两次干预记录原始符号，同一小题只建一个Seed。"
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_36_s5_q1",
+    "item_type": "seed",
+    "parent_seed_id": "paper_36_s5_q1",
+    "source_paper_id": "paper_36",
+    "source_paper_title": "三年级第一学期数学导学单 (19)-(20) —— 单价、数量、总价① / 单价、数量、总价②",
+    "source_image": "upright_images/27_media_1796977661334_c4bbb599.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s5",
+    "section_title": "导学单(20) ★★★ 想一想，写一写。",
+    "question_number": "1",
+    "error_mark_type": "red_circle_correction",
+    "red_teacher_note": "教师在原计算下方用红笔写‘比较’，要求补充比较过程。",
+    "printed_stem": "下面4种课外读物，（ ）单价最高、（ ）最低。甲《海洋探秘》2套200元；乙《昆虫记》4套320元；丙《航空之谜》4套288元；丁《恐龙王国》1套200元。写出你的想法。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "填丁最高、丙最低，分别求出甲100元、乙80元、丙72元、丁200元，原说明未写比较关系。",
+      "pencil_correction": "下方补写200＞100＞80＞72，并有认可斜线。",
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "丁最高、丙最低；200＞100＞80＞72（元/套）。",
+    "solution_steps": [
+      "甲200÷2＝100，乙320÷4＝80，丙288÷4＝72，丁200÷1＝200。",
+      "比较单价：200＞100＞80＞72，故丁最高、丙最低。"
+    ],
+    "knowledge_point": "按统一数量求单价并比较、说明理由",
+    "question_format_type": "word_problem",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        579,
+        542,
+        961,
+        729
+      ],
+      "raw_error_marks": {
+        "red_cross": 0,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0,
+        "red_circle_correction": 1
+      },
+      "review_note": "最高/最低选择与四个单价均正确；入库缘由是教师明确要求补写比较关系的行内订正，不将红字‘比较’误记为×。"
+    },
+    "diagram": null
+  }
+]

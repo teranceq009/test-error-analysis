@@ -1,0 +1,93 @@
+[
+  {
+    "seed_id": "paper_06_s1_q1",
+    "item_type": "seed",
+    "parent_seed_id": "paper_06_s1_q1",
+    "source_paper_id": "paper_06",
+    "source_paper_title": "三年级数学第一学期第一单元课堂练习Ⅰ①",
+    "source_image": "upright_images/06_media_1796971230840_8d86a44e.jpg",
+    "unit_number": 1,
+    "unit_label": "第一单元",
+    "section_id": "s1",
+    "section_title": "一、选择（在括号里填序号）。",
+    "question_number": "1",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "在某次丝绸展览会上，宋锦织品有110件，比蜀锦织品少20件。宋锦织品和蜀锦织品一共有多少件？列式正确的是（ ）。①110＋20 ②110－20＋110 ③110＋20＋110 ④110－20",
+    "pencil_student_answer": {
+      "original_wrong_answer": "②",
+      "pencil_correction": "③",
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "③；240件",
+    "solution_steps": [
+      "蜀锦有110＋20＝130（件）。",
+      "总数110＋130＝240（件），选③。"
+    ],
+    "knowledge_point": "比少关系与求总数",
+    "question_format_type": "multiple_choice",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        30,
+        106,
+        501,
+        177
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": ""
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_06_s2_q3",
+    "item_type": "seed",
+    "parent_seed_id": "paper_06_s2_q3",
+    "source_paper_id": "paper_06",
+    "source_paper_title": "三年级数学第一学期第一单元课堂练习Ⅰ①",
+    "source_image": "upright_images/06_media_1796971230840_8d86a44e.jpg",
+    "unit_number": 1,
+    "unit_label": "第一单元",
+    "section_id": "s2",
+    "section_title": "二、解决问题（列综合算式，并用递等式计算）。",
+    "question_number": "3",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "学校一年级有296名学生，二年级有305名学生，三年级有329名学生，学校买来450根蓝色跳绳和370根橘色跳绳，每个学生分一根跳绳，够吗？",
+    "pencil_student_answer": {
+      "original_wrong_answer": "296＋305＋329＝930（人）；450＋370＝820（根）；930－820＝110；答：能每生分一根跳绳，够。",
+      "pencil_correction": "在上方补写930＞820；未见把答句改为不够。",
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "不够，还差110根。",
+    "solution_steps": [
+      "296＋305＋329＝930（人）。",
+      "450＋370＝820（根）。",
+      "930＞820，所以不够；930－820＝110（根）。"
+    ],
+    "knowledge_point": "比较数量并准确作答",
+    "question_format_type": "word_problem",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        51,
+        514,
+        498,
+        688
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "计算处有两条认可斜线，答句仍被圈出并打叉。"
+    },
+    "diagram": null
+  }
+]

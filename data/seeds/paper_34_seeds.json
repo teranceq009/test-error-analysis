@@ -1,0 +1,140 @@
+[
+  {
+    "seed_id": "paper_34_s1_q1",
+    "item_type": "seed",
+    "parent_seed_id": "paper_34_s1_q1",
+    "source_paper_id": "paper_34",
+    "source_paper_title": "三年级第一学期数学导学单 (15)-(16) —— 倍② / 倍③",
+    "source_image": "upright_images/37_media_1796977677011_3db3f59b.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s1",
+    "section_title": "导学单(15) ★ 填一填。",
+    "question_number": "1",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "第一组括号有红叉，上方补写‘5个8’；40旁有认可斜线。",
+    "printed_stem": "8的5倍就是（ ）个（ ）的和，是（ ）。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "第一组括号处写成4个8（首个数受红叉覆盖）；最后填40。",
+      "pencil_correction": null,
+      "transcription_note": "第一个铅笔数形似4，被红笔覆盖，不能完全确读。"
+    },
+    "verified_correct_answer": "5个8的和；40",
+    "solution_steps": [
+      "8的5倍表示5个8相加。",
+      "8×5＝40。"
+    ],
+    "knowledge_point": "倍的意义：几个几",
+    "question_format_type": "fill_blanks",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        86,
+        310,
+        389,
+        368
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0,
+        "red_circle_correction": 0
+      },
+      "review_note": "两个相邻括号共同组成‘几个几’，仍是一道题；红字5个8是同一次红叉订正，不另计圈改。"
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_34_s3_q1",
+    "item_type": "seed",
+    "parent_seed_id": "paper_34_s3_q1",
+    "source_paper_id": "paper_34",
+    "source_paper_title": "三年级第一学期数学导学单 (15)-(16) —— 倍② / 倍③",
+    "source_image": "upright_images/37_media_1796977677011_3db3f59b.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s3",
+    "section_title": "导学单(15) ★★★ 解决问题。",
+    "question_number": "1",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "原乘法结果处红叉，问句有红下划线；后补两步计算及答句有三条认可斜线。",
+    "printed_stem": "果园里有梨树45棵，苹果树的棵数是梨树的6倍。苹果树和梨树一共有多少棵？",
+    "pencil_student_answer": {
+      "original_wrong_answer": "只列45×6＝270，未求两种树的总数。",
+      "pencil_correction": "下方补列45×6＝270（棵），270＋45＝315（棵），并写一共有315棵的答句。",
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "315棵",
+    "solution_steps": [
+      "苹果树有45×6＝270（棵）。",
+      "两种树一共有270＋45＝315（棵）。"
+    ],
+    "knowledge_point": "倍数应用：先求比较量，再求两量和",
+    "question_format_type": "word_problem",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        88,
+        555,
+        465,
+        726
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0,
+        "red_circle_correction": 0
+      },
+      "review_note": ""
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_34_s6_q2",
+    "item_type": "seed",
+    "parent_seed_id": "paper_34_s6_q2",
+    "source_paper_id": "paper_34",
+    "source_paper_title": "三年级第一学期数学导学单 (15)-(16) —— 倍② / 倍③",
+    "source_image": "upright_images/37_media_1796977677011_3db3f59b.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s6",
+    "section_title": "导学单(16) ★★★ 想一想，填一填。",
+    "question_number": "2",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "填数与算式结果各有一个×，算式的6附近另有圈状强调；下方两处订正有认可斜线。",
+    "printed_stem": "水果店里苹果的重量是梨的6倍。如果苹果有96千克，那么梨有（ ）千克。算式：________。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "梨填56千克，算式96÷6＝56（千克）。",
+      "pencil_correction": "下方改填16，并重写96÷6＝16（千克）。",
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "16千克；96÷6＝16（千克）",
+    "solution_steps": [
+      "苹果是梨的6倍，求梨要用苹果重量除以6。",
+      "96÷6＝16，梨有16千克。"
+    ],
+    "knowledge_point": "已知几倍量求一倍量与除法计算",
+    "question_format_type": "fill_blanks",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        550,
+        629,
+        977,
+        735
+      ],
+      "raw_error_marks": {
+        "red_cross": 2,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0,
+        "red_circle_correction": 0
+      },
+      "review_note": "同一小题两处×合为一个Seed，圈出的错误结果用于定位同一叉题，不另计独立圈改。"
+    },
+    "diagram": null
+  }
+]

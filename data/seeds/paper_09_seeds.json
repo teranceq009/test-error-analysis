@@ -1,0 +1,368 @@
+[
+  {
+    "seed_id": "paper_09_s1_q3",
+    "item_type": "seed",
+    "parent_seed_id": "paper_09_s1_q3",
+    "source_paper_id": "paper_09",
+    "source_paper_title": "三年级第一学期第三单元课堂练习Ⅲ①",
+    "source_image": "upright_images/09_media_1796971245535_69a42abc.jpg",
+    "unit_number": 3,
+    "unit_label": "第三单元",
+    "section_id": "s1",
+    "section_title": "一、填空。",
+    "question_number": "3",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "下图中两根铁丝曾经围过正方形和长方形，上面还留有折痕。根据折痕，左边围成的是（ ）形，右边围成的是（ ）形。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "两空均有铅笔字，但关键字被红叉覆盖，无法可靠辨认",
+      "pencil_correction": "正方、长方（写在空旁）",
+      "transcription_note": "题面只印空格后的‘形’，不能误当作学生原答的一部分。"
+    },
+    "verified_correct_answer": "左：正方形；右：长方形",
+    "solution_steps": [
+      "左铁丝的四段等长，对应四条等长边，是正方形。",
+      "右铁丝相邻段长短交替，对应长方形。"
+    ],
+    "knowledge_point": "根据折痕认识正方形和长方形",
+    "question_format_type": "geometry",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        95,
+        237,
+        523,
+        329
+      ],
+      "raw_error_marks": {
+        "red_cross": 2,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": ""
+    },
+    "diagram": {
+      "kind": "wire_folds",
+      "vertices": [],
+      "description": "左铁丝四段等长；右铁丝四段长短交替；各有三处折痕。"
+    }
+  },
+  {
+    "seed_id": "paper_09_s2_q4",
+    "item_type": "seed",
+    "parent_seed_id": "paper_09_s2_q4",
+    "source_paper_id": "paper_09",
+    "source_paper_title": "三年级第一学期第三单元课堂练习Ⅲ①",
+    "source_image": "upright_images/09_media_1796971245535_69a42abc.jpg",
+    "unit_number": 3,
+    "unit_label": "第三单元",
+    "section_id": "s2",
+    "section_title": "二、判断（对的打“√”，错的打“×”）。",
+    "question_number": "4",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "判断：长方形相对的两条边一样长。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "×",
+      "pencil_correction": "√（原括号右侧）",
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "√",
+    "solution_steps": [
+      "长方形的两组对边分别相等。",
+      "题中说的是相对的边，因此判断为√。"
+    ],
+    "knowledge_point": "长方形对边相等",
+    "question_format_type": "true_false",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        94,
+        399,
+        524,
+        466
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": ""
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_09_s5_q1_正方形②",
+    "item_type": "seed",
+    "parent_seed_id": "paper_09_s5_q1_正方形②",
+    "source_paper_id": "paper_09",
+    "source_paper_title": "三年级第一学期第三单元课堂练习Ⅲ①",
+    "source_image": "upright_images/09_media_1796971245535_69a42abc.jpg",
+    "unit_number": 3,
+    "unit_label": "第三单元",
+    "section_id": "s5",
+    "section_title": "五、思维广场。",
+    "question_number": "1(正方形②)",
+    "error_mark_type": "red_triangle_warning",
+    "red_teacher_note": "",
+    "printed_stem": "在图形上剪去一个角（剪一刀），可能剩下几个角呢？画出你的想法。（正方形空白图，本节中第②格。）",
+    "pencil_student_answer": {
+      "original_wrong_answer": "写剩5个角，并在图形内画了一条铅笔线；所画切线与要保留的角数未明确对应。",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "可剩5个角；需按切线位置确定保留的多边形。",
+    "solution_steps": [
+      "切去一个顶角附近的三角形，让切线两端分别落在这个角的两条边上。",
+      "标明保留部分，沿其边界数角，应为5个。"
+    ],
+    "knowledge_point": "一刀剪角后的多边形边界与角数",
+    "question_format_type": "geometry_cut",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        734,
+        518,
+        838,
+        588
+      ],
+      "raw_error_marks": {
+        "red_cross": 0,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 1
+      },
+      "review_note": "△在该图外侧；数字旁有认可斜线，但作图被警示。本格目标角数取自学生的枚举，不是额外的印刷条件。"
+    },
+    "diagram": {
+      "kind": "square",
+      "vertices": [
+        [
+          0.15,
+          0.15
+        ],
+        [
+          0.85,
+          0.15
+        ],
+        [
+          0.85,
+          0.85
+        ],
+        [
+          0.15,
+          0.85
+        ]
+      ],
+      "description": "空白正方形；学生需画切线并标明保留部分。"
+    }
+  },
+  {
+    "seed_id": "paper_09_s5_q1_正方形③",
+    "item_type": "seed",
+    "parent_seed_id": "paper_09_s5_q1_正方形③",
+    "source_paper_id": "paper_09",
+    "source_paper_title": "三年级第一学期第三单元课堂练习Ⅲ①",
+    "source_image": "upright_images/09_media_1796971245535_69a42abc.jpg",
+    "unit_number": 3,
+    "unit_label": "第三单元",
+    "section_id": "s5",
+    "section_title": "五、思维广场。",
+    "question_number": "1(正方形③)",
+    "error_mark_type": "red_triangle_warning",
+    "red_teacher_note": "",
+    "printed_stem": "在图形上剪去一个角（剪一刀），可能剩下几个角呢？画出你的想法。（正方形空白图，本节中第③格。）",
+    "pencil_student_answer": {
+      "original_wrong_answer": "写剩4个角，并在图形内画了一条铅笔线；所画切线与要保留的角数未明确对应。",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "可剩4个角；需按切线位置确定保留的多边形。",
+    "solution_steps": [
+      "切线经过一个原顶点并与一条不相邻边相交，舍去带有另一个角的一块。",
+      "标明保留部分，沿其边界数角，应为4个。"
+    ],
+    "knowledge_point": "一刀剪角后的多边形边界与角数",
+    "question_format_type": "geometry_cut",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        735,
+        588,
+        840,
+        676
+      ],
+      "raw_error_marks": {
+        "red_cross": 0,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 1
+      },
+      "review_note": "△在该图外侧；数字旁有认可斜线，但作图被警示。本格目标角数取自学生的枚举，不是额外的印刷条件。"
+    },
+    "diagram": {
+      "kind": "square",
+      "vertices": [
+        [
+          0.15,
+          0.15
+        ],
+        [
+          0.85,
+          0.15
+        ],
+        [
+          0.85,
+          0.85
+        ],
+        [
+          0.15,
+          0.85
+        ]
+      ],
+      "description": "空白正方形；学生需画切线并标明保留部分。"
+    }
+  },
+  {
+    "seed_id": "paper_09_s5_q1_五边形①",
+    "item_type": "seed",
+    "parent_seed_id": "paper_09_s5_q1_五边形①",
+    "source_paper_id": "paper_09",
+    "source_paper_title": "三年级第一学期第三单元课堂练习Ⅲ①",
+    "source_image": "upright_images/09_media_1796971245535_69a42abc.jpg",
+    "unit_number": 3,
+    "unit_label": "第三单元",
+    "section_id": "s5",
+    "section_title": "五、思维广场。",
+    "question_number": "1(五边形①)",
+    "error_mark_type": "red_triangle_warning",
+    "red_teacher_note": "",
+    "printed_stem": "在图形上剪去一个角（剪一刀），可能剩下几个角呢？画出你的想法。（五边形空白图，本节中第①格。）",
+    "pencil_student_answer": {
+      "original_wrong_answer": "写剩4个角，并在图形内画了一条铅笔线；所画切线与要保留的角数未明确对应。",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "可剩4个角；需按切线位置确定保留的多边形。",
+    "solution_steps": [
+      "用切线连接一个顶点与隔一个顶点，使剪去的一块为三角形，保留四边形。",
+      "标明保留部分，沿其边界数角，应为4个。"
+    ],
+    "knowledge_point": "一刀剪角后的多边形边界与角数",
+    "question_format_type": "geometry_cut",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        871,
+        437,
+        965,
+        524
+      ],
+      "raw_error_marks": {
+        "red_cross": 0,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 1
+      },
+      "review_note": "△在该图外侧；数字旁有认可斜线，但作图被警示。本格目标角数取自学生的枚举，不是额外的印刷条件。"
+    },
+    "diagram": {
+      "kind": "pentagon",
+      "vertices": [
+        [
+          0.5,
+          0.08
+        ],
+        [
+          0.93,
+          0.4
+        ],
+        [
+          0.77,
+          0.9
+        ],
+        [
+          0.23,
+          0.9
+        ],
+        [
+          0.07,
+          0.4
+        ]
+      ],
+      "description": "空白五边形；学生需画切线并标明保留部分。"
+    }
+  },
+  {
+    "seed_id": "paper_09_s5_q1_五边形②",
+    "item_type": "seed",
+    "parent_seed_id": "paper_09_s5_q1_五边形②",
+    "source_paper_id": "paper_09",
+    "source_paper_title": "三年级第一学期第三单元课堂练习Ⅲ①",
+    "source_image": "upright_images/09_media_1796971245535_69a42abc.jpg",
+    "unit_number": 3,
+    "unit_label": "第三单元",
+    "section_id": "s5",
+    "section_title": "五、思维广场。",
+    "question_number": "1(五边形②)",
+    "error_mark_type": "red_triangle_warning",
+    "red_teacher_note": "",
+    "printed_stem": "在图形上剪去一个角（剪一刀），可能剩下几个角呢？画出你的想法。（五边形空白图，本节中第②格。）",
+    "pencil_student_answer": {
+      "original_wrong_answer": "写剩5个角，并在图形内画了一条铅笔线；所画切线与要保留的角数未明确对应。",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "可剩5个角；需按切线位置确定保留的多边形。",
+    "solution_steps": [
+      "切线经过一个原顶点和一条不相邻边内部，剪去含一个原顶角的三角形。",
+      "标明保留部分，沿其边界数角，应为5个。"
+    ],
+    "knowledge_point": "一刀剪角后的多边形边界与角数",
+    "question_format_type": "geometry_cut",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        875,
+        516,
+        972,
+        592
+      ],
+      "raw_error_marks": {
+        "red_cross": 0,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 1
+      },
+      "review_note": "△在该图外侧；数字旁有认可斜线，但作图被警示。本格目标角数取自学生的枚举，不是额外的印刷条件。"
+    },
+    "diagram": {
+      "kind": "pentagon",
+      "vertices": [
+        [
+          0.5,
+          0.08
+        ],
+        [
+          0.93,
+          0.4
+        ],
+        [
+          0.77,
+          0.9
+        ],
+        [
+          0.23,
+          0.9
+        ],
+        [
+          0.07,
+          0.4
+        ]
+      ],
+      "description": "空白五边形；学生需画切线并标明保留部分。"
+    }
+  }
+]
