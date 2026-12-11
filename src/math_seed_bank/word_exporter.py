@@ -178,6 +178,7 @@ def _diagram(item: Seed) -> BytesIO | None:
                 font = ImageFont.truetype(path, 20)
                 break
         description = item.diagram["description"] if font else "Diagram: see the description below."
+        draw.rectangle((4, 4, 595, 205), outline="black", width=2)
         for row, start in enumerate(range(0, min(len(description), 140), 28)):
             draw.text((15, 15 + row * 35), description[start:start+28], fill="black", font=font)
     else:
