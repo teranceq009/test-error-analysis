@@ -59,6 +59,25 @@ $env:PYTHONPATH = (Join-Path (Get-Location).Path 'src')
 
 `export-docx` 默认只输出 Seeds；`--include-variants` 在选中的 Seeds 中寻找适配的算术、长度换算、包装问题父题，最多增加三个示例变式。当前全量导出包含 **146 个 Seeds + 3 个变式 = 149 题**。示例变式不会改变注册表中的题数或 Seeds 数。
 
+### Seed → Variant → 掌握
+
+`generate_variant_for_seed(seed, variant_number=1)` 覆盖全部 **146 个 Seeds**，按原知识点、题型及原答错误生成新数字，并计算核验答案、解析与可重放的算式检查。变式继承全部来源索引；图形题使用条件完整的文字改编，避免沿用旧图中的数字。
+
+每次 `export_docx` / `export-docx` / `next-sheet` 都保存同名的 `.manifest.json`，也可用 `--manifest-out` 指定路径。manifest 按 Word 最终题序记录来源、父题、变式编号、触发标记及初始 `pending` 结果，携带累计掌握状态。DOCX 包内也保存 manifest 副本与逐题来源 JSON。
+
+```powershell
+& $taskPython -m math_seed_bank.cli next-sheet --paper-id paper_01 --output outputs/round1.docx
+# grades.json 内容示例：{"1":"correct","2":"wrong"}；也可用精确 seed_id / variant_id 作键
+& $taskPython -m math_seed_bank.cli grade-sheet --sheet outputs/round1.docx --results grades.json
+& $taskPython -m math_seed_bank.cli next-sheet --paper-id paper_01 --previous-sheet outputs/round1.docx --output outputs/round2.docx
+# 原导出命令同样支持进阶：
+& $taskPython -m math_seed_bank.cli export-docx --paper-id paper_01 --previous-sheet outputs/round1.manifest.json --output outputs/round2.docx
+```
+
+Seed 答对才触发 Variant #1（`variant_option_triggered=True`）；Seed 答错或未评分继续原题。Variant #k 答错生成新数字的 #k+1，未评分则保留 #k，答对将父 Seed 标为 `mastered`，默认不再出题。`--include-mastered` 可纳入已掌握题的下一个变式。未提供历史时从 Seeds 开始。评分可分批提交，未指定题目保留原状态；`grade-sheet --output` 可另存评分副本。
+
+下一轮只需最近一张已评分 manifest；也支持重复 `--previous-sheet`，按从旧到新的顺序重放。继续使用原来的单元、卷号、错误标记筛选参数。进阶模式每个父 Seed 只出一道题；兼容的 `--include-variants` 仍用于无历史的示例导出。所有题都已掌握时会导出空练习说明及保留掌握记录的 manifest。
+
 筛选导出：
 
 ```powershell
@@ -83,9 +102,10 @@ data/papers/*.json + data/seeds/*.json
 | `src/math_seed_bank/schema.py` | `Paper`、`SectionCounts`、`Seed`、`Variant` 数据类及闭合字段验证 |
 | `src/math_seed_bank/image_prep.py` | EXIF 方向归一、显式顺时针旋转、HSV 红墨掩膜、八连通候选框和叠加图 |
 | `src/math_seed_bank/registry.py` | 加载全部卷与 Seeds，验证关联、统计一致性，按单元/卷/标记查询和生成报告 |
-| `src/math_seed_bank/variant_engine.py` | 继承父 Seed 的来源；提供受限整数算式、长度换算、整箱包装变式 |
+| `src/math_seed_bank/variant_engine.py`、`variant_specs.py` | 全部146个 Seeds 的方法适配、新数字生成、精确计算与来源继承；保留原有助手 |
+| `src/math_seed_bank/progression.py` | manifest 持久化、逐题评分、Seed→Variant→mastered 进阶与历史重放 |
 | `src/math_seed_bank/word_exporter.py` | 按源卷与章节分组，输出题干、作答空间、空白几何图、逐题来源标签和包内元数据 |
-| `src/math_seed_bank/cli.py` | `prep-images`、`validate`、`report`、`export-docx` |
+| `src/math_seed_bank/cli.py` | `prep-images`、`validate`、`report`、`export-docx`、`grade-sheet`、`next-sheet` |
 | `src/math_seed_bank/batch_30_ingest.py` | 即将到来的 30 张卷的图像预处理入口，转发到 `prep-images` |
 | `scripts/build_initial_data.py` | 首批 9 张卷的已核验统计与选择性转录，重新生成对应的 18 个 JSON 文件 |
 | `data/papers/` | 每卷一个 JSON 对象，只保存索引、计数、版式 |
@@ -181,7 +201,7 @@ HSV 掩膜只生成候选红墨区域。它会检测印章、文字和跨题长�
 
 ## Seed 与变式的 provenance
 
-Seed 是核验后的永久来源记录。`make_variant_from_seed()` 复制父 Seed 的来源字段，设置 `item_type="variant"`、`parent_seed_id=<原 seed_id>`、`variant_id=<seed_id>_v<number>`，并保存新的题干、答案、步骤、变式编号和 `generation` 参数；不复制学生原答。`Registry.validate_variant()` 检查父 Seed 存在以及来源/章节/题号逐项相等。
+Seed 是核验后的永久来源记录。`make_variant_from_seed()` 复制父 Seed 的来源字段，设置 `item_type="variant"`、`parent_seed_id=<原 seed_id>`、`variant_id=<seed_id>_v<number>`，并保存新的题干、答案、步骤、变式编号和 `generation` 参数。自动生成器在 `generation.target` 中保留父题知识点、题型与原答错误作为适配依据，练习题干不展示原答。`Registry.validate_variant()` 检查模型及父 Seed 存在，并核对来源/章节/题号逐项相等。
 
 ```python
 from math_seed_bank.registry import Registry
@@ -194,7 +214,7 @@ assert variant.parent_seed_id == parent.seed_id
 assert variant.item_type == "variant"
 ```
 
-算术助手采用受限 AST 和精确分数计算，仅允许整数与加减乘除/括号，结果必须为适龄的非负整数。长度助手支持 `mm/cm/dm/m/km` 并要求整数量值结果；包装助手要求正整数参数与整箱结果。父题的知识点适配仍需人工审核。
+算术助手采用受限 AST 和精确分数计算，仅允许整数与加减乘除/括号，结果必须为适龄的非负整数。长度助手支持 `mm/cm/dm/m/km` 并要求整数量值结果；包装助手要求正整数参数与整箱结果。直接调用这些底层助手时仍由调用者选择适配父题；自动生成器使用显式方法映射，遇到尚未配置的新 Seed 会拒绝生成。
 
 每道 Word 题都有可见标签，例如 `[第1单元 | 课堂练习Ⅰ② | Seed]` 或 `[第3单元 | 课堂练习Ⅰ② | 变式 #1]`。包内 `customXml/math-seed-bank.json` 保存完整导出题目对象，并增加从 1 起的 `export_question_number`；记录顺序严格跟随最终显示顺序。DOCX 关系文件与内容类型声明关联该 JSON。可见标签便于查阅，JSON 内的 ID 和父子关系用于精确追溯；其中也保留核验答案、Seed 原答与步骤，不能把隐藏元数据当作答案隔离机制。
 

@@ -16,6 +16,7 @@ from docx.shared import Cm, Pt, RGBColor
 from PIL import Image, ImageDraw, ImageFont
 
 from .schema import Paper, Seed, Variant, require
+from .progression import create_manifest, manifest_path, save_manifest
 
 
 def provenance_tag(item: Seed | Variant):
@@ -206,8 +207,11 @@ def _question(container, item, index, work_cm=1.6):
 
 
 def export_docx(items: list[Seed | Variant], papers: dict[str, Paper], output_path: str | Path,
-                title: str | None = None) -> Path:
-    require(bool(items), "no questions selected")
+                title: str | None = None, *, manifest_out: str | Path | None = None) -> Path:
+    require(bool(items) or hasattr(items, "seed_states"), "no questions selected")
+    path = Path(output_path)
+    manifest_target = Path(manifest_out) if manifest_out is not None else manifest_path(path)
+    require(path.resolve() != manifest_target.resolve(), "manifest cannot overwrite the DOCX")
     seen = set()
     for item in items:
         (Seed if isinstance(item, Seed) else Variant).from_dict(item.to_dict())
@@ -224,6 +228,9 @@ def export_docx(items: list[Seed | Variant], papers: dict[str, Paper], output_pa
         require(identity not in seen, "duplicate export item")
         seen.add(identity)
     doc = Document()
+    if not items:
+        _paragraph(doc, title or "错题练习", 13, True)
+        _paragraph(doc, "本轮没有待练习的题目。")
     normal = doc.styles["Normal"]
     normal.font.name = "宋体"
     normal.font.size = Pt(11)
@@ -305,13 +312,21 @@ def export_docx(items: list[Seed | Variant], papers: dict[str, Paper], output_pa
         footer._p.append(field)
         _font(footer.add_run("页"), 9)
     # Full provenance (including parents) accompanies every visible question.
-    metadata = [dict(export_question_number=n, **item.to_dict()) for n,item in enumerate(rendered_items,1)]
+    metadata = [dict(item.to_dict(), export_question_number=n,
+                     variant_option_triggered=item.variant_option_triggered,
+                     triggered_by_previous_seed_pass=item.triggered_by_previous_seed_pass)
+                for n, item in enumerate(rendered_items, 1)]
+    manifest = create_manifest(rendered_items, seed_states=getattr(items, "seed_states", {}),
+                               previous_worksheet_ids=getattr(items, "previous_worksheet_ids", ()))
     part = Part(PackURI("/customXml/math-seed-bank.json"), "application/json",
                 json.dumps(metadata, ensure_ascii=False, indent=2).encode("utf-8"), doc.part.package)
     doc.part.relate_to(part, "http://schemas.openxmlformats.org/officeDocument/2006/relationships/customXml")
+    manifest_part = Part(PackURI("/customXml/math-seed-bank-manifest.json"), "application/json",
+                         json.dumps(manifest, ensure_ascii=False, indent=2).encode("utf-8"), doc.part.package)
+    doc.part.relate_to(manifest_part, "http://schemas.openxmlformats.org/officeDocument/2006/relationships/customXml")
     doc.core_properties.title = title or "三年级数学错题与变式练习"
     doc.core_properties.subject = "仅错题与警示题，逐题来源索引"
-    path = Path(output_path)
     path.parent.mkdir(parents=True, exist_ok=True)
     doc.save(path)
+    save_manifest(manifest, manifest_target)
     return path
