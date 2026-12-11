@@ -52,7 +52,7 @@ def main(argv=None):
         print(f"Prepared {len(records)} images in {args.output}; manual review required.")
         return 0
     if args.command == "grade-sheet":
-        graded = grade_worksheet(args.manifest, json.loads(args.results.read_text(encoding="utf-8")), args.output)
+        graded = grade_worksheet(args.manifest, json.loads(args.results.read_text(encoding="utf-8-sig")), args.output)
         print(f"Recorded results for {len(graded['items'])} questions.")
         return 0
     registry = Registry.load(args.data)

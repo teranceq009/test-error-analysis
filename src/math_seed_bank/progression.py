@@ -110,7 +110,7 @@ def load_manifest(source):
     if not path.exists() and Path(source).suffix.lower() == ".docx":
         with ZipFile(source) as package:
             return validate_manifest(json.loads(package.read("customXml/math-seed-bank-manifest.json")))
-    return validate_manifest(json.loads(path.read_text(encoding="utf-8")))
+    return validate_manifest(json.loads(path.read_text(encoding="utf-8-sig")))
 
 
 def create_manifest(items, *, seed_states=None, previous_worksheet_ids=None):

@@ -276,7 +276,7 @@ def test_cli_grade_and_next_sheet_in_separate_processes(tmp_path):
     first = tmp_path / "first.docx"
     assert "Exported 4 questions" in cli("next-sheet", "--data",DATA,"--paper-id","paper_01","--output",first)
     grades = tmp_path / "grades.json"
-    grades.write_text('{"1":"correct","2":"wrong"}', encoding="utf-8")
+    grades.write_text('{"1":"correct","2":"wrong"}', encoding="utf-8-sig")
     assert "Recorded results" in cli("grade-sheet","--sheet",first,"--results",grades)
     second = tmp_path / "second.docx"
     cli("next-sheet","--data",DATA,"--paper-id","paper_01","--previous-sheet",first,"--output",second)
