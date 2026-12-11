@@ -1,0 +1,235 @@
+[
+  {
+    "seed_id": "paper_17_s1_q2",
+    "item_type": "seed",
+    "parent_seed_id": "paper_17_s1_q2",
+    "source_paper_id": "paper_17",
+    "source_paper_title": "三年级第一学期第四单元课堂练习Ⅳ①",
+    "source_image": "upright_images/17_media_1796973241882_dfb6d784.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s1",
+    "section_title": "一、根据题目的信息，选出合适的条件编号填入括号内。",
+    "question_number": "2",
+    "error_mark_type": "red_circle_correction",
+    "red_teacher_note": "题干右侧红笔写（1）。",
+    "printed_stem": "下面问题中，可以用368÷8这个算式解决问题的有（ ）个。①学校购买了8张一样的椅子花了368元，每张椅子多少元？②一名电信工人一分钟能背368个号码，8分钟可以背多少个号码？③图书馆购买了368本故事书，故事书是科技书的8倍，科技书有多少本？④水果店购进了一批水果，其中苹果有368千克，西瓜是苹果的8倍，西瓜有多少千克？A.4 B.3 C.2 D.1",
+    "pencil_student_answer": {
+      "original_wrong_answer": "题干括号内填2；D.1上方另写铅笔C。",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "2个，选C（①、③）。",
+    "solution_steps": [
+      "①每张价格为368÷8；③科技书本数为368÷8。",
+      "②、④均求8倍，应使用368×8。",
+      "共2个，选C。"
+    ],
+    "knowledge_point": "除法的平均分与已知几倍数求一倍数",
+    "question_format_type": "choice",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        84,
+        285,
+        490,
+        489
+      ],
+      "raw_error_marks": {
+        "red_circle_correction": 1,
+        "red_cross": 0,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "依据p17_sec1_q2.jpg与原图：原空为铅笔2、D.1上方为铅笔C；选项附近有一条红斜线，右侧另有红笔（1）。红笔改值与数学核验不一致，仍按可见行内订正提取，不能把红笔1当正确答案，也不能因斜线而归为正确题。"
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_17_s2_q1(2)",
+    "item_type": "seed",
+    "parent_seed_id": "paper_17_s2_q1(2)",
+    "source_paper_id": "paper_17",
+    "source_paper_title": "三年级第一学期第四单元课堂练习Ⅳ①",
+    "source_image": "upright_images/17_media_1796973241882_dfb6d784.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s2",
+    "section_title": "二、解决问题。",
+    "question_number": "1(2)",
+    "error_mark_type": "red_circle_correction",
+    "red_teacher_note": "圈出单位袋，旁加红括号。",
+    "printed_stem": "三年级做的藏书票，是五年级的4倍，三年级做了几张？（五年级同学制作了264张藏书票。）",
+    "pencil_student_answer": {
+      "original_wrong_answer": "264×4＝1056（袋）；答：三年级做了1056袋。",
+      "pencil_correction": "张（原单位右侧）",
+      "transcription_note": "红圈圈出袋，张为铅笔补写，括号为红笔。"
+    },
+    "verified_correct_answer": "1056张",
+    "solution_steps": [
+      "264×4＝1056（张）。",
+      "藏书票的计数单位应为张。"
+    ],
+    "knowledge_point": "倍数关系与计数单位",
+    "question_format_type": "word_problem",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        580,
+        246,
+        965,
+        325
+      ],
+      "raw_error_marks": {
+        "red_circle_correction": 1,
+        "red_cross": 0,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "独立的一处单位订正：红圈与旁加括号共同计1个red_circle_correction；张为铅笔补写。没有独立×、又、?或△。"
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_17_s2_q2",
+    "item_type": "seed",
+    "parent_seed_id": "paper_17_s2_q2",
+    "source_paper_id": "paper_17",
+    "source_paper_title": "三年级第一学期第四单元课堂练习Ⅳ①",
+    "source_image": "upright_images/17_media_1796973241882_dfb6d784.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s2",
+    "section_title": "二、解决问题。",
+    "question_number": "2",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "小海买来108粒巧克力，每5粒装一袋，最多能装满几袋？如果每4袋装一盒，要装完这些巧克力，至少需要几个盒子？",
+    "pencil_student_answer": {
+      "original_wrong_answer": "108÷5＝201（袋）……3（粒）；答最多能装满201袋。201÷4＝50（个）……3（袋），50＋1＝51（个）；答至少需要51个盒子。",
+      "pencil_correction": null,
+      "transcription_note": "商处可辨201，后续用201÷4得到50……3，保留两处一致的原写法。"
+    },
+    "verified_correct_answer": "最多装满21袋；至少需要6个盒子。",
+    "solution_steps": [
+      "108÷5＝21……3，最多装满21袋。",
+      "剩余3粒另装1袋，共需22袋。",
+      "22÷4＝5……2，因此至少需要6盒；也可108÷（5×4）＝5……8，向上取整得6盒。"
+    ],
+    "knowledge_point": "有余数除法去尾法、进一法与两级包装",
+    "question_format_type": "word_problem",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        559,
+        331,
+        986,
+        462
+      ],
+      "raw_error_marks": {
+        "red_circle_correction": 0,
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "同一编号题的两个问句合记一题、两个答位；首行计算有勾号，但商201被圈且有一个红叉。"
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_17_s2_q3(1)",
+    "item_type": "seed",
+    "parent_seed_id": "paper_17_s2_q3(1)",
+    "source_paper_id": "paper_17",
+    "source_paper_title": "三年级第一学期第四单元课堂练习Ⅳ①",
+    "source_image": "upright_images/17_media_1796973241882_dfb6d784.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s2",
+    "section_title": "二、解决问题。",
+    "question_number": "3(1)",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "某班要举行一次朗诵比赛，每位学生的朗读时间规定为3分钟。小巧准备了一篇840个字的演讲稿。小巧说：‘赛前试读，我用了5分钟，怎么办？’小巧试读时每分钟讲了几个字？",
+    "pencil_student_answer": {
+      "original_wrong_answer": "840÷5＝90（字）……3（字）；答句也写每分钟讲了90个字（末部较淡）。",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "168字",
+    "solution_steps": [
+      "每分钟字数＝总字数÷试读分钟数。",
+      "840÷5＝168（字）。"
+    ],
+    "knowledge_point": "平均速度与整除计算",
+    "question_format_type": "word_problem",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        560,
+        461,
+        979,
+        583
+      ],
+      "raw_error_marks": {
+        "red_circle_correction": 0,
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "除式有认可勾，末答和余数被圈，答句旁一个红叉；打印思考云中的5分钟是条件。"
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_17_s2_q3(2)",
+    "item_type": "seed",
+    "parent_seed_id": "paper_17_s2_q3(2)",
+    "source_paper_id": "paper_17",
+    "source_paper_title": "三年级第一学期第四单元课堂练习Ⅳ①",
+    "source_image": "upright_images/17_media_1796973241882_dfb6d784.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s2",
+    "section_title": "二、解决问题。",
+    "question_number": "3(2)",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "某班朗诵比赛规定每位学生朗读3分钟。小巧有840个字的演讲稿，赛前试读用了5分钟。按试读的速度，这篇朗诵稿大约要删除多少个字？",
+    "pencil_student_answer": {
+      "original_wrong_answer": "90×3＝270（字）；840－270＝570（字）；答：这篇朗诵稿大约要删除570个字。",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "336个字",
+    "solution_steps": [
+      "试读速度840÷5＝168（字/分钟）。",
+      "3分钟可读168×3＝504（字）。",
+      "840－504＝336（字），也可168×（5－3）＝336（字）。"
+    ],
+    "knowledge_point": "平均速度、规定时间与删减字数",
+    "question_format_type": "word_problem",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        566,
+        581,
+        971,
+        666
+      ],
+      "raw_error_marks": {
+        "red_circle_correction": 0,
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "错误沿用上一小题90字/分钟，末答旁一个红叉。"
+    },
+    "diagram": null
+  }
+]

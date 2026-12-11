@@ -1,0 +1,151 @@
+{
+  "paper_id": "paper_24",
+  "paper_title": "三年级第一学期第七单元课堂练习Ⅲ①",
+  "source_image": "upright_images/24_media_1796973251286_0bad225d.jpg",
+  "unit_number": 7,
+  "unit_label": "第七单元",
+  "counting_policy": "numbered_leaf_tasks_v1",
+  "sections": [
+    {
+      "section_id": "s1",
+      "section_title": "一、填空。",
+      "question_count": 15,
+      "correct_count": 14,
+      "wrong_count": 1,
+      "triangle_warning_count": 0,
+      "answer_slot_count": 20,
+      "raw_mark_counts": {
+        "red_circle_correction": 0,
+        "red_slash": 16,
+        "red_check": 0,
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      }
+    },
+    {
+      "section_id": "s2",
+      "section_title": "二、选择（填正确答案的序号）。",
+      "question_count": 5,
+      "correct_count": 5,
+      "wrong_count": 0,
+      "triangle_warning_count": 0,
+      "answer_slot_count": 5,
+      "raw_mark_counts": {
+        "red_circle_correction": 0,
+        "red_slash": 5,
+        "red_check": 0,
+        "red_cross": 0,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      }
+    },
+    {
+      "section_id": "s3",
+      "section_title": "三、应用题。",
+      "question_count": 3,
+      "correct_count": 1,
+      "wrong_count": 2,
+      "triangle_warning_count": 0,
+      "answer_slot_count": 5,
+      "raw_mark_counts": {
+        "red_circle_correction": 0,
+        "red_slash": 7,
+        "red_check": 0,
+        "red_cross": 2,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      }
+    },
+    {
+      "section_id": "s4",
+      "section_title": "四、思维广场。",
+      "question_count": 1,
+      "correct_count": 0,
+      "wrong_count": 1,
+      "triangle_warning_count": 0,
+      "answer_slot_count": 2,
+      "raw_mark_counts": {
+        "red_slash": 0,
+        "red_check": 0,
+        "red_cross": 2,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0,
+        "red_circle_correction": 0
+      }
+    }
+  ],
+  "layout_format": {
+    "page_mode": "multi_page",
+    "page_size": "A4 portrait",
+    "page_count": 3,
+    "header": {
+      "title": "三年级第一学期第七单元课堂练习Ⅲ①",
+      "completion_time_minutes": 20,
+      "identity_fields": [
+        "班级",
+        "姓名",
+        "学号"
+      ],
+      "title_alignment": "center"
+    },
+    "footer": [
+      "第1页",
+      "第2页",
+      "第3页"
+    ],
+    "sections": [
+      {
+        "section_id": "s1",
+        "page": 1,
+        "continuation_page": null,
+        "columns": 2,
+        "presentation": "fill_blanks",
+        "features": [
+          "inline_boxes"
+        ]
+      },
+      {
+        "section_id": "s2",
+        "page": 1,
+        "continuation_page": 2,
+        "columns": 1,
+        "presentation": "choice",
+        "features": [
+          "geometry_diagrams"
+        ]
+      },
+      {
+        "section_id": "s3",
+        "page": 2,
+        "continuation_page": null,
+        "columns": 1,
+        "presentation": "word_problem",
+        "features": [
+          "route_diagram"
+        ]
+      },
+      {
+        "section_id": "s4",
+        "page": 3,
+        "continuation_page": null,
+        "columns": 1,
+        "presentation": "thinking",
+        "features": [
+          "dashed_box",
+          "smiley",
+          "geometry_diagrams"
+        ]
+      }
+    ]
+  },
+  "page_images": {
+    "1": "upright_images/24_media_1796973251286_0bad225d.jpg",
+    "2": "upright_images/24_media_1796973251286_0bad225d.jpg",
+    "3": "upright_images/25_media_1796977655599_14beb9be.jpg"
+  }
+}

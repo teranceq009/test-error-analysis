@@ -1,0 +1,454 @@
+[
+  {
+    "seed_id": "paper_15_s1_q2",
+    "item_type": "seed",
+    "parent_seed_id": "paper_15_s1_q2",
+    "source_paper_id": "paper_15",
+    "source_paper_title": "三年级第一学期第四单元课堂练习Ⅰ④",
+    "source_image": "upright_images/15_media_1796973238762_965831b9.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s1",
+    "section_title": "一、列竖式计算。（打*的要验算）",
+    "question_number": "2",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "960÷6＝",
+    "pencil_student_answer": {
+      "original_wrong_answer": "横式写160；竖式商160，带下后把36写作末轮被除数，再减36得0。",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "160；竖式先用9÷6商1余3，带下6得36，商6余0；被除数末尾0处商0。",
+    "solution_steps": [
+      "9÷6＝1……3，商的百位写1。",
+      "带下十位6得到36，36÷6＝6。",
+      "个位0÷6＝0，商160；末轮不能再次写36。"
+    ],
+    "knowledge_point": "除法竖式的数位与带下数字",
+    "question_format_type": "vertical_arithmetic",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        227,
+        137,
+        311,
+        240
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "横式数值正确，竖式末轮36及0被圈并打叉；不把核验结果当作铅笔订正。"
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_15_s2_q1",
+    "item_type": "seed",
+    "parent_seed_id": "paper_15_s2_q1",
+    "source_paper_id": "paper_15",
+    "source_paper_title": "三年级第一学期第四单元课堂练习Ⅰ④",
+    "source_image": "upright_images/15_media_1796973238762_965831b9.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s2",
+    "section_title": "二、列式计算。",
+    "question_number": "1",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "58除以一个数，商是8，余数2，这个数是多少？",
+    "pencil_student_answer": {
+      "original_wrong_answer": "58÷8＝7……2",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "7",
+    "solution_steps": [
+      "被除数＝除数×商＋余数。",
+      "（58－2）÷8＝56÷8＝7。"
+    ],
+    "knowledge_point": "有余数除法中求除数",
+    "question_format_type": "word_problem",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        78,
+        259,
+        275,
+        349
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "末尾写7余2，但未用减余数再除商的求除数算式，旁有红叉。"
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_15_s2_q2",
+    "item_type": "seed",
+    "parent_seed_id": "paper_15_s2_q2",
+    "source_paper_id": "paper_15",
+    "source_paper_title": "三年级第一学期第四单元课堂练习Ⅰ④",
+    "source_image": "upright_images/15_media_1796973238762_965831b9.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s2",
+    "section_title": "二、列式计算。",
+    "question_number": "2",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "甲数是120，是乙数的5倍，求两数的差是几？",
+    "pencil_student_answer": {
+      "original_wrong_answer": "120×5＝600；600－120＝480",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "96",
+    "solution_steps": [
+      "乙数120÷5＝24。",
+      "120－24＝96。"
+    ],
+    "knowledge_point": "已知几倍数求一倍数及相差",
+    "question_format_type": "word_problem",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        288,
+        257,
+        468,
+        353
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": ""
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_15_s3_q5(1)",
+    "item_type": "seed",
+    "parent_seed_id": "paper_15_s3_q5(1)",
+    "source_paper_id": "paper_15",
+    "source_paper_title": "三年级第一学期第四单元课堂练习Ⅰ④",
+    "source_image": "upright_images/15_media_1796973238762_965831b9.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s3",
+    "section_title": "三、填空。",
+    "question_number": "5(1)",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "在括号里填上合适的单位：数学课本长约26（ ）。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "mm",
+      "pencil_correction": "26 cm（原空上方）",
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "cm",
+    "solution_steps": [
+      "数学课本长度约二十多厘米。",
+      "填cm，26 mm仅2.6 cm，过短。"
+    ],
+    "knowledge_point": "长度单位与生活估测",
+    "question_format_type": "unit_selection",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        76,
+        511,
+        321,
+        565
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "原mm旁红叉，后补26 cm有红勾；本题仍为原错题。"
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_15_s3_q6(2)",
+    "item_type": "seed",
+    "parent_seed_id": "paper_15_s3_q6(2)",
+    "source_paper_id": "paper_15",
+    "source_paper_title": "三年级第一学期第四单元课堂练习Ⅰ④",
+    "source_image": "upright_images/15_media_1796973238762_965831b9.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s3",
+    "section_title": "三、填空。",
+    "question_number": "6(2)",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "算一算，在括号里填上合适的数。15m＝（ ）cm",
+    "pencil_student_answer": {
+      "original_wrong_answer": "150",
+      "pencil_correction": "1500 cm（原空右侧）",
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "1500",
+    "solution_steps": [
+      "1 m＝100 cm。",
+      "15×100＝1500。"
+    ],
+    "knowledge_point": "米换算厘米",
+    "question_format_type": "unit_conversion",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        269,
+        582,
+        493,
+        623
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": ""
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_15_s3_q6(3)",
+    "item_type": "seed",
+    "parent_seed_id": "paper_15_s3_q6(3)",
+    "source_paper_id": "paper_15",
+    "source_paper_title": "三年级第一学期第四单元课堂练习Ⅰ④",
+    "source_image": "upright_images/15_media_1796973238762_965831b9.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s3",
+    "section_title": "三、填空。",
+    "question_number": "6(3)",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "算一算，在括号里填上合适的数。62m＋180dm＝（ ）m",
+    "pencil_student_answer": {
+      "original_wrong_answer": "70",
+      "pencil_correction": "80 m（原空右侧）",
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "80",
+    "solution_steps": [
+      "180 dm＝18 m。",
+      "62＋18＝80（m）。"
+    ],
+    "knowledge_point": "混合长度单位加法",
+    "question_format_type": "unit_conversion",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        85,
+        610,
+        270,
+        652
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": ""
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_15_s3_q6(4)",
+    "item_type": "seed",
+    "parent_seed_id": "paper_15_s3_q6(4)",
+    "source_paper_id": "paper_15",
+    "source_paper_title": "三年级第一学期第四单元课堂练习Ⅰ④",
+    "source_image": "upright_images/15_media_1796973238762_965831b9.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s3",
+    "section_title": "三、填空。",
+    "question_number": "6(4)",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "算一算，在括号里填上合适的数。460dm＋（ ）m＝780dm",
+    "pencil_student_answer": {
+      "original_wrong_answer": "32（个位附近被红叉覆盖）",
+      "pencil_correction": "32 m（题下方）",
+      "transcription_note": "原空可读作32，红叉覆盖处不确定；后补32 m有红勾。"
+    },
+    "verified_correct_answer": "32",
+    "solution_steps": [
+      "780－460＝320（dm）。",
+      "320 dm＝32 m。"
+    ],
+    "knowledge_point": "长度单位方程与换算",
+    "question_format_type": "unit_conversion",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        274,
+        612,
+        493,
+        696
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "按显式红叉保留；若原填32则数值本身正确，不推断未写出的数学错误。"
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_15_s4_q2",
+    "item_type": "seed",
+    "parent_seed_id": "paper_15_s4_q2",
+    "source_paper_id": "paper_15",
+    "source_paper_title": "三年级第一学期第四单元课堂练习Ⅰ④",
+    "source_image": "upright_images/15_media_1796973238762_965831b9.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s4",
+    "section_title": "四、解决问题。（两步计算列综合算式，并用递等式书写过程）",
+    "question_number": "2",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "文具店有钢笔24支，圆珠笔的支数是钢笔的3倍，水彩笔比圆珠笔多18支，水彩笔有多少支？",
+    "pencil_student_answer": {
+      "original_wrong_answer": "24×3＝628（末位较模糊）；628＋18＝8??；答句数字涂叠。",
+      "pencil_correction": null,
+      "transcription_note": "原乘积清晰部分为62，末笔疑8；加法末答被笔迹重叠，不能可靠辨清。"
+    },
+    "verified_correct_answer": "90支",
+    "solution_steps": [
+      "24×3＝72（支）。",
+      "72＋18＝90（支）；综合式24×3＋18＝90（支）。"
+    ],
+    "knowledge_point": "倍数关系与乘法计算",
+    "question_format_type": "word_problem",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        552,
+        143,
+        984,
+        254
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "乘积被红圈，旁有一个红叉；题号附近圈线不另计错误符号。"
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_15_s4_q3",
+    "item_type": "seed",
+    "parent_seed_id": "paper_15_s4_q3",
+    "source_paper_id": "paper_15",
+    "source_paper_title": "三年级第一学期第四单元课堂练习Ⅰ④",
+    "source_image": "upright_images/15_media_1796973238762_965831b9.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s4",
+    "section_title": "四、解决问题。（两步计算列综合算式，并用递等式书写过程）",
+    "question_number": "3",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "同学们参加植树活动，已经种了128棵，是没有种的棵数的4倍。他们一共要种多少棵？",
+    "pencil_student_answer": {
+      "original_wrong_answer": "128÷4＋128＝22＋128＝150（棵）；答：他们一共要种150棵。",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "160棵",
+    "solution_steps": [
+      "未种128÷4＝32（棵）。",
+      "总数32＋128＝160（棵）。"
+    ],
+    "knowledge_point": "倍数关系、求总数与除法计算",
+    "question_format_type": "word_problem",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        560,
+        261,
+        980,
+        380
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "中间数22被红圈并打叉；圈不另计。"
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_15_s4_q4",
+    "item_type": "seed",
+    "parent_seed_id": "paper_15_s4_q4",
+    "source_paper_id": "paper_15",
+    "source_paper_title": "三年级第一学期第四单元课堂练习Ⅰ④",
+    "source_image": "upright_images/15_media_1796973238762_965831b9.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s4",
+    "section_title": "四、解决问题。（两步计算列综合算式，并用递等式书写过程）",
+    "question_number": "4",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "某影院有两层，楼上有90个座位，是楼下座位的一半。某场电影的票价是每张30元，如果这场的票都卖完了，票房收入是多少元？",
+    "pencil_student_answer": {
+      "original_wrong_answer": "90×3＋90＝270＋90＝360；360×30＝108?；答句票房收入末数亦写108?元。",
+      "pencil_correction": null,
+      "transcription_note": "乘法末答及答句的末尾零不清，原图似108或1080，不能据核验值补写。"
+    },
+    "verified_correct_answer": "8100元",
+    "solution_steps": [
+      "楼下90×2＝180（个）。",
+      "总座位90＋180＝270（个）。",
+      "（90×2＋90）×30＝270×30＝8100（元）。"
+    ],
+    "knowledge_point": "一半关系、总量与票房收入",
+    "question_format_type": "word_problem",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        563,
+        373,
+        982,
+        538
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": ""
+    },
+    "diagram": null
+  }
+]

@@ -1,0 +1,53 @@
+[
+  {
+    "seed_id": "paper_31_s1_q1",
+    "item_type": "seed",
+    "parent_seed_id": "paper_31_s1_q1",
+    "source_paper_id": "paper_31",
+    "source_paper_title": "三年级第一学期数学导学单 (9)-(10) —— 角的初步认识① / 角的初步认识②",
+    "source_image": "upright_images/28_media_1796977663340_1e9adfce.jpg",
+    "unit_number": 3,
+    "unit_label": "第三单元",
+    "section_id": "s1",
+    "section_title": "导学单(9) ★ 在下方空白处画一个角，并标出它的顶点和两条边。",
+    "question_number": "1",
+    "error_mark_type": "red_question",
+    "red_teacher_note": "教师圈出‘并标出它的顶点和两条边’，旁写红色?；作图区另有一条认可斜线。",
+    "printed_stem": "在下方空白处画一个角，并标出它的顶点和两条边。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "画了一个向左张开的角；交会点右侧写‘顶点’，上、下两条线旁分别写‘边’。",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "画两条从同一点出发的直边构成角，在公共端点处明确标注‘顶点’，并分别标注两条‘边’。",
+    "solution_steps": [
+      "先确定一个公共端点。",
+      "从该点向两个不同方向画出直边。",
+      "把‘顶点’明确指向公共端点，并为两条边分别标注‘边’。"
+    ],
+    "knowledge_point": "角的顶点和两条边及图形标注",
+    "question_format_type": "geometry",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        105,
+        341,
+        478,
+        439
+      ],
+      "raw_error_marks": {
+        "red_cross": 0,
+        "red_you_like": 0,
+        "red_question": 1,
+        "red_triangle_warning": 0,
+        "red_circle_correction": 0
+      },
+      "review_note": "即使图中可见顶点、边的铅笔标签，教师问号仍须保留为Seed。问号未附文字说明，不武断认定缺标、边长或张口方向错误；红圈是问号关联的指令强调，不重复计圈改。"
+    },
+    "diagram": {
+      "kind": "angle_figure",
+      "vertices": [],
+      "description": "原学生图的两条边在右侧公共点相交，向左上和左下张开；顶点标签在交点右侧，两条边分别有标签。用于练习时应留白供重新作图与标注。"
+    }
+  }
+]

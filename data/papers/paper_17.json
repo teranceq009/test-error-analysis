@@ -1,0 +1,88 @@
+{
+  "paper_id": "paper_17",
+  "paper_title": "三年级第一学期第四单元课堂练习Ⅳ①",
+  "source_image": "upright_images/17_media_1796973241882_dfb6d784.jpg",
+  "unit_number": 4,
+  "unit_label": "第四单元",
+  "counting_policy": "numbered_leaf_tasks_v1",
+  "sections": [
+    {
+      "section_id": "s1",
+      "section_title": "一、根据题目的信息，选出合适的条件编号填入括号内。",
+      "question_count": 3,
+      "correct_count": 2,
+      "wrong_count": 1,
+      "triangle_warning_count": 0,
+      "answer_slot_count": 3,
+      "raw_mark_counts": {
+        "red_circle_correction": 1,
+        "red_slash": 3,
+        "red_check": 0,
+        "red_cross": 0,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      }
+    },
+    {
+      "section_id": "s2",
+      "section_title": "二、解决问题。",
+      "question_count": 5,
+      "correct_count": 1,
+      "wrong_count": 4,
+      "triangle_warning_count": 0,
+      "answer_slot_count": 7,
+      "raw_mark_counts": {
+        "red_circle_correction": 1,
+        "red_slash": 3,
+        "red_check": 2,
+        "red_cross": 3,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      }
+    }
+  ],
+  "layout_format": {
+    "page_mode": "two_page_spread",
+    "page_size": "A4 portrait",
+    "page_count": 2,
+    "header": {
+      "title": "三年级第一学期第四单元课堂练习Ⅳ①",
+      "completion_time_minutes": 20,
+      "identity_fields": [
+        "班级",
+        "姓名",
+        "学号"
+      ],
+      "title_alignment": "center"
+    },
+    "footer": [
+      "第1页",
+      "第2页"
+    ],
+    "sections": [
+      {
+        "section_id": "s1",
+        "page": 1,
+        "continuation_page": null,
+        "columns": 1,
+        "presentation": "choice",
+        "features": [
+          "table_callout"
+        ]
+      },
+      {
+        "section_id": "s2",
+        "page": 1,
+        "continuation_page": 2,
+        "columns": 1,
+        "presentation": "word_problem",
+        "features": [
+          "geometry_diagrams",
+          "thought_cloud"
+        ]
+      }
+    ]
+  }
+}

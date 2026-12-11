@@ -1,0 +1,235 @@
+[
+  {
+    "seed_id": "paper_12_s1_q1",
+    "item_type": "seed",
+    "parent_seed_id": "paper_12_s1_q1",
+    "source_paper_id": "paper_12",
+    "source_paper_title": "三年级第一学期第四单元课堂练习Ⅰ①",
+    "source_image": "upright_images/12_media_1796973232283_1fb4177e.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s1",
+    "section_title": "一、填一填。",
+    "question_number": "1",
+    "error_mark_type": "red_you_like",
+    "red_teacher_note": "",
+    "printed_stem": "填一填：□□□×4＝□8□。积的个位对应4×1，十位和百位对应的算式分别填在箭头所指方框中（百位框印有100×）。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "上排121，下排484；十位框写2×4，百位100×后原数字被红叉覆盖",
+      "pencil_correction": "20×4；100×4（右旁）",
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "121×4＝484；十位20×4；百位100×4",
+    "solution_steps": [
+      "个位：1×4＝4。",
+      "十位上的2表示20，20×4＝80。",
+      "百位上的1表示100，100×4＝400。",
+      "400＋80＋4＝484。"
+    ],
+    "knowledge_point": "乘法竖式中各数位的实际值",
+    "question_format_type": "vertical_arithmetic",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        111,
+        153,
+        338,
+        294
+      ],
+      "raw_error_marks": {
+        "red_cross": 0,
+        "red_you_like": 2,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "两个表达式各一红叉；整幅竖式为一个任务，方框和两个算式共7个作答槽。"
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_12_s1_q2",
+    "item_type": "seed",
+    "parent_seed_id": "paper_12_s1_q2",
+    "source_paper_id": "paper_12",
+    "source_paper_title": "三年级第一学期第四单元课堂练习Ⅰ①",
+    "source_image": "upright_images/12_media_1796973232283_1fb4177e.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s1",
+    "section_title": "一、填一填。",
+    "question_number": "2",
+    "error_mark_type": "red_you_like",
+    "red_teacher_note": "",
+    "printed_stem": "填一填：93÷4的竖式中，商为（ ）3，中间被减数为（ ），最后余数为（ ）；第一步写8，对应（ ）×（ ）；第二步写12，对应（ ）×（ ）。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "商十位填2，中间13，余数1；8旁写2×4；12旁写3×4",
+      "pencil_correction": "20×4（右下）",
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "商23，余数1；中间13；8表示80＝20×4；12＝3×4",
+    "solution_steps": [
+      "9个十除以4，商2个十，即20。",
+      "第一步的8表示8个十，实际减去20×4＝80。",
+      "13÷4＝3……1，第二步减去3×4＝12。"
+    ],
+    "knowledge_point": "除法竖式中商与乘积的数位意义",
+    "question_format_type": "vertical_arithmetic",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        313,
+        150,
+        484,
+        294
+      ],
+      "raw_error_marks": {
+        "red_cross": 0,
+        "red_you_like": 1,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "第一步乘积说明处红叉提示漏写数位0；不把正确的商23误判为商写错。"
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_12_s4_q1",
+    "item_type": "seed",
+    "parent_seed_id": "paper_12_s4_q1",
+    "source_paper_id": "paper_12",
+    "source_paper_title": "三年级第一学期第四单元课堂练习Ⅰ①",
+    "source_image": "upright_images/12_media_1796973232283_1fb4177e.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s4",
+    "section_title": "四、应用题。",
+    "question_number": "1",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "爸爸、妈妈和依依准备乘长途汽车去旅游，往返车票票价相同，单程票都是119元。他们买往返的汽车票共花多少钱？",
+    "pencil_student_answer": {
+      "original_wrong_answer": "119×2＝238（元）；答：他们买往返的汽车票共238元。",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "714元",
+    "solution_steps": [
+      "共3人，每人往返需2张单程票。",
+      "119×3×2＝714（元）。"
+    ],
+    "knowledge_point": "人数与往返次数的连乘",
+    "question_format_type": "word_problem",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        101,
+        537,
+        480,
+        644
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "教师圈出‘往返’并打叉；只计一个错误符号。"
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_12_s4_q3",
+    "item_type": "seed",
+    "parent_seed_id": "paper_12_s4_q3",
+    "source_paper_id": "paper_12",
+    "source_paper_title": "三年级第一学期第四单元课堂练习Ⅰ①",
+    "source_image": "upright_images/12_media_1796973232283_1fb4177e.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s4",
+    "section_title": "四、应用题。",
+    "question_number": "3",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "在超市买一瓶果汁需25元，买同样的果汁促销装4瓶需92元，那么每瓶促销装果汁比原来便宜了几元？",
+    "pencil_student_answer": {
+      "original_wrong_answer": "25×4＝100（元）；100－92＝8（元）；答语末数字较淡",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "2元",
+    "solution_steps": [
+      "促销装每瓶92÷4＝23（元）。",
+      "25－23＝2（元）。"
+    ],
+    "knowledge_point": "总价与单价、平均每瓶优惠",
+    "question_format_type": "word_problem",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        570,
+        203,
+        1004,
+        323
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": ""
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_12_s5_q1",
+    "item_type": "seed",
+    "parent_seed_id": "paper_12_s5_q1",
+    "source_paper_id": "paper_12",
+    "source_paper_title": "三年级第一学期第四单元课堂练习Ⅰ①",
+    "source_image": "upright_images/12_media_1796973232283_1fb4177e.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s5",
+    "section_title": "五、思维广场。",
+    "question_number": "1",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "如图，地铁线路有6个车站，地铁每站都会停。当地铁到达两端的终点站时，就会改变方向。如果这次从A站出发，那么第26站是（ ）站。（线路从西向东依次A、B、C、D、E、F。）",
+    "pencil_student_answer": {
+      "original_wrong_answer": "原空内字母被红叉覆盖，疑为B",
+      "pencil_correction": "E；26÷10＝2……6（右侧）",
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "E站",
+    "solution_steps": [
+      "从A出发后的到站次序是B、C、D、E、F、E、D、C、B、A，每10站一轮。",
+      "26÷10＝2……6。",
+      "第6个到站是E，因此第26站是E。"
+    ],
+    "knowledge_point": "往返路线的周期计数",
+    "question_format_type": "thinking",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        570,
+        332,
+        1008,
+        576
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": ""
+    },
+    "diagram": {
+      "kind": "subway_line",
+      "vertices": [],
+      "description": "水平地铁路线，西端A、东端F，中间依次B、C、D、E；图中列车在B上方，双向箭头表示往返。"
+    }
+  }
+]

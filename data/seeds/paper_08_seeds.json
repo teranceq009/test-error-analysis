@@ -1,0 +1,185 @@
+[
+  {
+    "seed_id": "paper_08_s3_q2",
+    "item_type": "seed",
+    "parent_seed_id": "paper_08_s3_q2",
+    "source_paper_id": "paper_08",
+    "source_paper_title": "三年级数学第一学期第二单元课堂练习Ⅰ③",
+    "source_image": "upright_images/08_media_1796971240180_2364c232.jpg",
+    "unit_number": 2,
+    "unit_label": "第二单元",
+    "section_id": "s3",
+    "section_title": "三、竖式计算。",
+    "question_number": "2",
+    "error_mark_type": "red_question",
+    "red_teacher_note": "",
+    "printed_stem": "3×806＝",
+    "pencil_student_answer": {
+      "original_wrong_answer": "2448（横式）；竖式个位附近笔迹模糊",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "2418",
+    "solution_steps": [
+      "806×3＝（800＋6）×3",
+      "＝2400＋18",
+      "＝2418"
+    ],
+    "knowledge_point": "中间有零的三位数乘法",
+    "question_format_type": "vertical_arithmetic",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        258,
+        277,
+        378,
+        385
+      ],
+      "raw_error_marks": {
+        "red_cross": 0,
+        "red_you_like": 0,
+        "red_question": 1,
+        "red_triangle_warning": 0
+      },
+      "review_note": "题面上方小红问号；仍有斜线认可部分工作，保留为问号题。"
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_08_s4_q2",
+    "item_type": "seed",
+    "parent_seed_id": "paper_08_s4_q2",
+    "source_paper_id": "paper_08",
+    "source_paper_title": "三年级数学第一学期第二单元课堂练习Ⅰ③",
+    "source_image": "upright_images/08_media_1796971240180_2364c232.jpg",
+    "unit_number": 2,
+    "unit_label": "第二单元",
+    "section_id": "s4",
+    "section_title": "四、递等式计算。（能巧算的要巧算）",
+    "question_number": "2",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "657－（357＋182）",
+    "pencil_student_answer": {
+      "original_wrong_answer": "657－357－182＝300－182＝128",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "118",
+    "solution_steps": [
+      "657－357－182",
+      "＝300－182",
+      "＝118"
+    ],
+    "knowledge_point": "连续减法与退位减法",
+    "question_format_type": "calculation",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        263,
+        407,
+        472,
+        517
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": ""
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_08_s4_q5",
+    "item_type": "seed",
+    "parent_seed_id": "paper_08_s4_q5",
+    "source_paper_id": "paper_08",
+    "source_paper_title": "三年级数学第一学期第二单元课堂练习Ⅰ③",
+    "source_image": "upright_images/08_media_1796971240180_2364c232.jpg",
+    "unit_number": 2,
+    "unit_label": "第二单元",
+    "section_id": "s4",
+    "section_title": "四、递等式计算。（能巧算的要巧算）",
+    "question_number": "5",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "936－245－55－136",
+    "pencil_student_answer": {
+      "original_wrong_answer": "136－936－245－55；800－（245－55）＝800－190＝610",
+      "pencil_correction": null,
+      "transcription_note": "第一行把136和936互换，下一行又写800；保留图上过程的不一致。"
+    },
+    "verified_correct_answer": "500",
+    "solution_steps": [
+      "936－136－（245＋55）",
+      "＝800－300",
+      "＝500"
+    ],
+    "knowledge_point": "减法变形中保留减号",
+    "question_format_type": "calculation",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        265,
+        520,
+        490,
+        600
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": ""
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_08_s6_q3",
+    "item_type": "seed",
+    "parent_seed_id": "paper_08_s6_q3",
+    "source_paper_id": "paper_08",
+    "source_paper_title": "三年级数学第一学期第二单元课堂练习Ⅰ③",
+    "source_image": "upright_images/08_media_1796971240180_2364c232.jpg",
+    "unit_number": 2,
+    "unit_label": "第二单元",
+    "section_id": "s6",
+    "section_title": "六、判断。（对的在括号内打“√”，错的打“×”）",
+    "question_number": "3",
+    "error_mark_type": "red_you_like",
+    "red_teacher_note": "",
+    "printed_stem": "判断：估算结果要比实际结果大一些。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "√",
+      "pencil_correction": "×（原括号右侧淡铅笔）",
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "×",
+    "solution_steps": [
+      "估算结果可以大于实际结果，也可以小于实际结果。",
+      "例如把一个数往小估，估算值就可能偏小，故此说法不成立。"
+    ],
+    "knowledge_point": "估算与实际值的大小关系",
+    "question_format_type": "true_false",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        572,
+        126,
+        997,
+        164
+      ],
+      "raw_error_marks": {
+        "red_cross": 0,
+        "red_you_like": 1,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "教师标记是又形叉；右边长斜线认可订正。"
+    },
+    "diagram": null
+  }
+]

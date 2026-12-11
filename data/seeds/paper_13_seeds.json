@@ -1,0 +1,273 @@
+[
+  {
+    "seed_id": "paper_13_s1_q1",
+    "item_type": "seed",
+    "parent_seed_id": "paper_13_s1_q1",
+    "source_paper_id": "paper_13",
+    "source_paper_title": "三年级第一学期第四单元课堂练习Ⅰ②",
+    "source_image": "upright_images/13_media_1796973234616_4feb1b50.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s1",
+    "section_title": "一、直接写出得数。",
+    "question_number": "1",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "（ ）×3×20＝600",
+    "pencil_student_answer": {
+      "original_wrong_answer": "原空内数字被红叉覆盖，无法可靠辨认",
+      "pencil_correction": "10（空左旁）",
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "10",
+    "solution_steps": [
+      "3×20＝60。",
+      "600÷60＝10。"
+    ],
+    "knowledge_point": "逆运算求因数",
+    "question_format_type": "fill_blanks",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        106,
+        183,
+        261,
+        218
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": ""
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_13_s1_q5",
+    "item_type": "seed",
+    "parent_seed_id": "paper_13_s1_q5",
+    "source_paper_id": "paper_13",
+    "source_paper_title": "三年级第一学期第四单元课堂练习Ⅰ②",
+    "source_image": "upright_images/13_media_1796973234616_4feb1b50.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s1",
+    "section_title": "一、直接写出得数。",
+    "question_number": "5",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "（ ）÷5＝12……3",
+    "pencil_student_answer": {
+      "original_wrong_answer": "疑为2，后续笔迹被红叉覆盖",
+      "pencil_correction": "63（下方）",
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "63",
+    "solution_steps": [
+      "被除数＝除数×商＋余数。",
+      "5×12＋3＝63。"
+    ],
+    "knowledge_point": "有余数除法求被除数",
+    "question_format_type": "fill_blanks",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        214,
+        206,
+        350,
+        256
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": ""
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_13_s4_q1",
+    "item_type": "seed",
+    "parent_seed_id": "paper_13_s4_q1",
+    "source_paper_id": "paper_13",
+    "source_paper_title": "三年级第一学期第四单元课堂练习Ⅰ②",
+    "source_image": "upright_images/13_media_1796973234616_4feb1b50.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s4",
+    "section_title": "四、列综合算式，并用递等式计算。",
+    "question_number": "1",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "一个数除58，商4余2，求这个数。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "58÷4＝14……2",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "14",
+    "solution_steps": [
+      "‘一个数除58’表示58÷这个数。",
+      "除数＝（58－2）÷4＝14。"
+    ],
+    "knowledge_point": "除与除以、有余数除法求除数",
+    "question_format_type": "word_problem",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        96,
+        558,
+        283,
+        625
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "原末答14相同，但列式没有先减余数；依红叉保留过程错误。"
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_13_s4_q2",
+    "item_type": "seed",
+    "parent_seed_id": "paper_13_s4_q2",
+    "source_paper_id": "paper_13",
+    "source_paper_title": "三年级第一学期第四单元课堂练习Ⅰ②",
+    "source_image": "upright_images/13_media_1796973234616_4feb1b50.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s4",
+    "section_title": "四、列综合算式，并用递等式计算。",
+    "question_number": "2",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "5除125与75的差，求商。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "75－125÷5；后续＝75－25＝50",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "10",
+    "solution_steps": [
+      "先求125与75的差：125－75＝50。",
+      "再用5除：50÷5＝10。",
+      "综合式：（125－75）÷5＝10。"
+    ],
+    "knowledge_point": "文字列式的运算顺序及差的顺序",
+    "question_format_type": "word_problem",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        280,
+        560,
+        469,
+        644
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": ""
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_13_s5_q2",
+    "item_type": "seed",
+    "parent_seed_id": "paper_13_s5_q2",
+    "source_paper_id": "paper_13",
+    "source_paper_title": "三年级第一学期第四单元课堂练习Ⅰ②",
+    "source_image": "upright_images/13_media_1796973234616_4feb1b50.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s5",
+    "section_title": "五、填空。",
+    "question_number": "2",
+    "error_mark_type": "red_you_like",
+    "red_teacher_note": "",
+    "printed_stem": "a÷b＝12……5，a最小是（ ）。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "原空内数字被红叉覆盖，无法可靠辨认",
+      "pencil_correction": "77（右侧）",
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "77",
+    "solution_steps": [
+      "余数5小于除数b，所以b最小是6。",
+      "a＝12×6＋5＝77。"
+    ],
+    "knowledge_point": "余数约束下被除数的最小值",
+    "question_format_type": "fill_blanks",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        551,
+        89,
+        905,
+        130
+      ],
+      "raw_error_marks": {
+        "red_cross": 0,
+        "red_you_like": 1,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": ""
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_13_s6_q2",
+    "item_type": "seed",
+    "parent_seed_id": "paper_13_s6_q2",
+    "source_paper_id": "paper_13",
+    "source_paper_title": "三年级第一学期第四单元课堂练习Ⅰ②",
+    "source_image": "upright_images/13_media_1796973234616_4feb1b50.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s6",
+    "section_title": "六、判断（对的打‘√’，错的打‘×’）。",
+    "question_number": "2",
+    "error_mark_type": "red_you_like",
+    "red_teacher_note": "×（右侧红笔给出正确判断）",
+    "printed_stem": "判断：余数比除数大时，要把商改小一些。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "√",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "×",
+    "solution_steps": [
+      "余数比除数大，说明商偏小。",
+      "应把商改大一些，使余数小于除数。"
+    ],
+    "knowledge_point": "试商调整与余数约束",
+    "question_format_type": "true_false",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        552,
+        224,
+        979,
+        260
+      ],
+      "raw_error_marks": {
+        "red_cross": 0,
+        "red_you_like": 1,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "括号上的批改为又形叉；右侧小红×为教师更正答案，不重复计为第二个评分叉。"
+    },
+    "diagram": null
+  }
+]

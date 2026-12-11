@@ -1,0 +1,322 @@
+[
+  {
+    "seed_id": "paper_14_s2_q1",
+    "item_type": "seed",
+    "parent_seed_id": "paper_14_s2_q1",
+    "source_paper_id": "paper_14",
+    "source_paper_title": "三年级第一学期第四单元课堂练习Ⅱ①",
+    "source_image": "upright_images/14_media_1796973236675_617d4d4b.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s2",
+    "section_title": "二、列综合算式，并用递等式计算。",
+    "question_number": "1",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "3个6相乘的积被9除，求商。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "（3×6）÷9＝18÷9＝2",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "24",
+    "solution_steps": [
+      "3个6相乘是6×6×6＝216。",
+      "216÷9＝24。"
+    ],
+    "knowledge_point": "几个数相乘与乘几的区别",
+    "question_format_type": "word_problem",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        87,
+        307,
+        270,
+        399
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": ""
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_14_s2_q2",
+    "item_type": "seed",
+    "parent_seed_id": "paper_14_s2_q2",
+    "source_paper_id": "paper_14",
+    "source_paper_title": "三年级第一学期第四单元课堂练习Ⅱ①",
+    "source_image": "upright_images/14_media_1796973236675_617d4d4b.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s2",
+    "section_title": "二、列综合算式，并用递等式计算。",
+    "question_number": "2",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "一个数除65，商是5，余数是5，这个数是多少？",
+    "pencil_student_answer": {
+      "original_wrong_answer": "65×5＋5＝325＋5＝330",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "12",
+    "solution_steps": [
+      "65＝这个数×5＋5。",
+      "这个数＝（65－5）÷5＝12。"
+    ],
+    "knowledge_point": "有余数除法求除数",
+    "question_format_type": "word_problem",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        278,
+        307,
+        460,
+        413
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": ""
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_14_s3_q1",
+    "item_type": "seed",
+    "parent_seed_id": "paper_14_s3_q1",
+    "source_paper_id": "paper_14",
+    "source_paper_title": "三年级第一学期第四单元课堂练习Ⅱ①",
+    "source_image": "upright_images/14_media_1796973236675_617d4d4b.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s3",
+    "section_title": "三、填空。",
+    "question_number": "1",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "696只气球平均分给5个班，每班分到（ ）只，还剩（ ）只。696÷5＝？先分百：（ ）÷5＝（ ）；再分十：（ ）÷5＝（ ）；最后分个：（ ）÷5＝（ ）；所以696÷5＝（ ）。并把竖式及各步乘法说明填写完整。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "每班139只，余1只；先分百写500÷5＝100，再分十150÷5＝30，最后46÷5＝9……1；竖式第一步说明写1×5，第二步写5×3，末步5×9；竖式最上方被减项方框填1",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "139只，余1只；先分百500÷5＝100；再分十150÷5＝30；最后46÷5＝9……1；第一步100×5＝500，第二步30×5＝150，第三步9×5＝45；696÷5＝139……1",
+    "solution_steps": [
+      "按数位分：先分500，商100，余196。",
+      "再分150，商30，余46。",
+      "46÷5＝9……1，合计139……1。",
+      "竖式首个减数位置写5（表示500）；乘法说明须写实际数值100×5、30×5、9×5。"
+    ],
+    "knowledge_point": "除法竖式数位意义及分步说明",
+    "question_format_type": "vertical_arithmetic",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        84,
+        403,
+        486,
+        587
+      ],
+      "raw_error_marks": {
+        "red_cross": 2,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 2
+      },
+      "review_note": "同一个编号题含两处红叉及‘先分百/再分十’旁两处△；主类记错误，△仅记原始符号，不把一题重复计为错误题和警示题。两处说明均未补数位0。"
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_14_s3_q5",
+    "item_type": "seed",
+    "parent_seed_id": "paper_14_s3_q5",
+    "source_paper_id": "paper_14",
+    "source_paper_title": "三年级第一学期第四单元课堂练习Ⅱ①",
+    "source_image": "upright_images/14_media_1796973236675_617d4d4b.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s3",
+    "section_title": "三、填空。",
+    "question_number": "5",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "要使□80÷6的商末尾一定有‘0’，□里可以填（ ）。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "1、4",
+      "pencil_correction": "1、4、7（上方）",
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "1、4、7",
+    "solution_steps": [
+      "180÷6＝30。",
+      "480÷6＝80；780÷6＝130。",
+      "其余百位数字不能使商的个位为0。"
+    ],
+    "knowledge_point": "商末尾有0的数字填空",
+    "question_format_type": "fill_blanks",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        552,
+        54,
+        981,
+        112
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": ""
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_14_s3_q6",
+    "item_type": "seed",
+    "parent_seed_id": "paper_14_s3_q6",
+    "source_paper_id": "paper_14",
+    "source_paper_title": "三年级第一学期第四单元课堂练习Ⅱ①",
+    "source_image": "upright_images/14_media_1796973236675_617d4d4b.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s3",
+    "section_title": "三、填空。",
+    "question_number": "6",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "一个数被7除，商是22，余数是6，这个数是（ ）。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "疑为178，红叉覆盖部分数字",
+      "pencil_correction": "160（右侧）",
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "160",
+    "solution_steps": [
+      "被除数＝除数×商＋余数。",
+      "7×22＋6＝154＋6＝160。"
+    ],
+    "knowledge_point": "有余数除法求被除数",
+    "question_format_type": "fill_blanks",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        551,
+        106,
+        989,
+        155
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": ""
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_14_s3_q7",
+    "item_type": "seed",
+    "parent_seed_id": "paper_14_s3_q7",
+    "source_paper_id": "paper_14",
+    "source_paper_title": "三年级第一学期第四单元课堂练习Ⅱ①",
+    "source_image": "upright_images/14_media_1796973236675_617d4d4b.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s3",
+    "section_title": "三、填空。",
+    "question_number": "7",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "从6、7、8、50、55中选出四个数，组成一道除法算式：（ ）÷（ ）＝（ ）……（ ）。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "印刷的四个括号内未见明确原答",
+      "pencil_correction": "55÷8＝6……7（右侧）",
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "55÷8＝6……7",
+    "solution_steps": [
+      "55＝8×6＋7。",
+      "余数7小于除数8，且四个数都来自给定数。"
+    ],
+    "knowledge_point": "有余数除法组式与余数约束",
+    "question_format_type": "fill_blanks",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        548,
+        133,
+        1009,
+        198
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "印刷答题行有一个红叉；右侧补写算式另有红勾。"
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_14_s5_q1",
+    "item_type": "seed",
+    "parent_seed_id": "paper_14_s5_q1",
+    "source_paper_id": "paper_14",
+    "source_paper_title": "三年级第一学期第四单元课堂练习Ⅱ①",
+    "source_image": "upright_images/14_media_1796973236675_617d4d4b.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s5",
+    "section_title": "五、思维广场。",
+    "question_number": "1",
+    "error_mark_type": "red_triangle_warning",
+    "red_teacher_note": "",
+    "printed_stem": "把竖式填写完整。小提示：除数＞余数，除数可能是（ ）。竖式：一位数除数□，被除数4□□，两位数商□□；第一次减去□□，接着得到□□，再减去3□，最后余数7。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "提示填8或9；左竖式填8作除数，商54，被除数431，第一减数40，中间39，第二减数32，余7；右旁另画了一组竖式，部分铅笔数字过淡",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "候选除数8或9；三种完整填法：439÷8＝54……7；403÷9＝44……7；493÷9＝54……7。",
+    "solution_steps": [
+      "余数7小于除数，一位数除数只能是8或9。",
+      "除数8时，末次减数3□只能为32，个位商4；32＋7＝39。首轮减40，得到被除数439，商54。",
+      "除数9时，末次减数3□只能为36，个位商4；36＋7＝43。首轮余4，首轮可减36或45，对应被除数403或493。",
+      "逐项核验：43－40＝3，带下9为39，39－32＝7；40－36＝4，带下3为43，43－36＝7；49－45＝4，带下3为43，43－36＝7。"
+    ],
+    "knowledge_point": "数字谜竖式、余数约束与逐位试填",
+    "question_format_type": "thinking",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        547,
+        431,
+        993,
+        663
+      ],
+      "raw_error_marks": {
+        "red_cross": 0,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 1
+      },
+      "review_note": "左边题旁有△，提示与两组铅笔尝试分别有红勾，整题仍属警示。不能因右侧订正被认可而删除警示；核验须遵守印刷的第二减数十位3。"
+    },
+    "diagram": null
+  }
+]

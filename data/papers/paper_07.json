@@ -1,0 +1,163 @@
+{
+  "paper_id": "paper_07",
+  "paper_title": "三年级数学第一学期第二单元课堂练习Ⅰ①",
+  "source_image": "upright_images/07_media_1796971234846_5001ba57.jpg",
+  "unit_number": 2,
+  "unit_label": "第二单元",
+  "counting_policy": "numbered_leaf_tasks_v1",
+  "sections": [
+    {
+      "section_id": "s1",
+      "section_title": "一、在圆圈里填“>”、“<”或“=”符号。",
+      "question_count": 6,
+      "correct_count": 6,
+      "wrong_count": 0,
+      "triangle_warning_count": 0,
+      "answer_slot_count": 6,
+      "raw_mark_counts": {
+        "red_slash": 6,
+        "red_check": 0,
+        "red_cross": 0,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      }
+    },
+    {
+      "section_id": "s2",
+      "section_title": "二、递等式计算（能巧算的要巧算）。",
+      "question_count": 4,
+      "correct_count": 3,
+      "wrong_count": 1,
+      "triangle_warning_count": 0,
+      "answer_slot_count": 4,
+      "raw_mark_counts": {
+        "red_slash": 3,
+        "red_check": 0,
+        "red_cross": 0,
+        "red_you_like": 1,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      }
+    },
+    {
+      "section_id": "s3",
+      "section_title": "三、填空。",
+      "question_count": 3,
+      "correct_count": 3,
+      "wrong_count": 0,
+      "triangle_warning_count": 0,
+      "answer_slot_count": 7,
+      "raw_mark_counts": {
+        "red_slash": 4,
+        "red_check": 0,
+        "red_cross": 0,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      }
+    },
+    {
+      "section_id": "s4",
+      "section_title": "四、解决问题（两步计算列综合算式，并用递等式写出过程）。",
+      "question_count": 3,
+      "correct_count": 3,
+      "wrong_count": 0,
+      "triangle_warning_count": 0,
+      "answer_slot_count": 3,
+      "raw_mark_counts": {
+        "red_slash": 6,
+        "red_check": 0,
+        "red_cross": 0,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      }
+    },
+    {
+      "section_id": "s5",
+      "section_title": "五、思维广场。",
+      "question_count": 1,
+      "correct_count": 1,
+      "wrong_count": 0,
+      "triangle_warning_count": 0,
+      "answer_slot_count": 1,
+      "raw_mark_counts": {
+        "red_slash": 3,
+        "red_check": 0,
+        "red_cross": 0,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      }
+    }
+  ],
+  "layout_format": {
+    "page_mode": "two_page_spread",
+    "page_size": "A4 portrait",
+    "page_count": 2,
+    "header": {
+      "title": "三年级数学第一学期第二单元课堂练习Ⅰ①",
+      "completion_time_minutes": null,
+      "identity_fields": [
+        "班级",
+        "姓名",
+        "学号"
+      ],
+      "title_alignment": "center"
+    },
+    "footer": [
+      "1",
+      "2"
+    ],
+    "sections": [
+      {
+        "section_id": "s1",
+        "page": 1,
+        "continuation_page": null,
+        "columns": 3,
+        "presentation": "fill_blanks",
+        "features": []
+      },
+      {
+        "section_id": "s2",
+        "page": 1,
+        "continuation_page": null,
+        "columns": 2,
+        "presentation": "calculation",
+        "features": []
+      },
+      {
+        "section_id": "s3",
+        "page": 1,
+        "continuation_page": null,
+        "columns": 2,
+        "presentation": "fill_blanks",
+        "features": [
+          "vertical_templates",
+          "inline_boxes"
+        ]
+      },
+      {
+        "section_id": "s4",
+        "page": 1,
+        "continuation_page": 2,
+        "columns": 1,
+        "presentation": "word_problem",
+        "features": []
+      },
+      {
+        "section_id": "s5",
+        "page": 2,
+        "continuation_page": null,
+        "columns": 1,
+        "presentation": "thinking",
+        "features": [
+          "table_callout",
+          "dashed_box",
+          "smiley"
+        ]
+      }
+    ]
+  }
+}

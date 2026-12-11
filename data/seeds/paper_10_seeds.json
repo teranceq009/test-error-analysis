@@ -1,0 +1,453 @@
+[
+  {
+    "seed_id": "paper_10_s1_q2",
+    "item_type": "seed",
+    "parent_seed_id": "paper_10_s1_q2",
+    "source_paper_id": "paper_10",
+    "source_paper_title": "三年级第一学期第四单元课堂练习Ⅱ②",
+    "source_image": "upright_images/10_media_1796973226306_7bf1f211.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s1",
+    "section_title": "一、直接写出得数。",
+    "question_number": "2",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "50×80＝",
+    "pencil_student_answer": {
+      "original_wrong_answer": "400",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "4000",
+    "solution_steps": [
+      "5×8＝40。",
+      "50×80＝4000，两个因数末尾共两个0。"
+    ],
+    "knowledge_point": "整十数相乘",
+    "question_format_type": "arithmetic",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        202,
+        188,
+        299,
+        227
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": ""
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_10_s1_q3",
+    "item_type": "seed",
+    "parent_seed_id": "paper_10_s1_q3",
+    "source_paper_id": "paper_10",
+    "source_paper_title": "三年级第一学期第四单元课堂练习Ⅱ②",
+    "source_image": "upright_images/10_media_1796973226306_7bf1f211.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s1",
+    "section_title": "一、直接写出得数。",
+    "question_number": "3",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "5400÷9÷3＝",
+    "pencil_student_answer": {
+      "original_wrong_answer": "疑为200；末尾数字与红叉重叠",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "200",
+    "solution_steps": [
+      "5400÷9＝600。",
+      "600÷3＝200。"
+    ],
+    "knowledge_point": "连续除法",
+    "question_format_type": "arithmetic",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        280,
+        187,
+        372,
+        225
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "原答看似200，但本格有独立红叉；依显式标记保留，不臆造错误原因。"
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_10_s1_q4",
+    "item_type": "seed",
+    "parent_seed_id": "paper_10_s1_q4",
+    "source_paper_id": "paper_10",
+    "source_paper_title": "三年级第一学期第四单元课堂练习Ⅱ②",
+    "source_image": "upright_images/10_media_1796973226306_7bf1f211.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s1",
+    "section_title": "一、直接写出得数。",
+    "question_number": "4",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "7×4÷4×7＝",
+    "pencil_student_answer": {
+      "original_wrong_answer": "1",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "49",
+    "solution_steps": [
+      "乘除同级，从左往右。",
+      "7×4÷4×7＝28÷4×7＝7×7＝49。"
+    ],
+    "knowledge_point": "乘除混合运算顺序",
+    "question_format_type": "arithmetic",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        353,
+        184,
+        484,
+        221
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": ""
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_10_s1_q8",
+    "item_type": "seed",
+    "parent_seed_id": "paper_10_s1_q8",
+    "source_paper_id": "paper_10",
+    "source_paper_title": "三年级第一学期第四单元课堂练习Ⅱ②",
+    "source_image": "upright_images/10_media_1796973226306_7bf1f211.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s1",
+    "section_title": "一、直接写出得数。",
+    "question_number": "8",
+    "error_mark_type": "red_you_like",
+    "red_teacher_note": "",
+    "printed_stem": "15×6÷6×8＝",
+    "pencil_student_answer": {
+      "original_wrong_answer": "末答被红叉覆盖，无法可靠辨清",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "120",
+    "solution_steps": [
+      "15×6÷6×8＝90÷6×8。",
+      "＝15×8＝120。"
+    ],
+    "knowledge_point": "乘除混合运算顺序",
+    "question_format_type": "arithmetic",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        349,
+        208,
+        483,
+        245
+      ],
+      "raw_error_marks": {
+        "red_cross": 0,
+        "red_you_like": 1,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": ""
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_10_s1_q12",
+    "item_type": "seed",
+    "parent_seed_id": "paper_10_s1_q12",
+    "source_paper_id": "paper_10",
+    "source_paper_title": "三年级第一学期第四单元课堂练习Ⅱ②",
+    "source_image": "upright_images/10_media_1796973226306_7bf1f211.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s1",
+    "section_title": "一、直接写出得数。",
+    "question_number": "12",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "（ ）÷3＋810＝900",
+    "pencil_student_answer": {
+      "original_wrong_answer": "疑为180，后两位有红叉覆盖",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "270",
+    "solution_steps": [
+      "900－810＝90。",
+      "被除数＝90×3＝270。"
+    ],
+    "knowledge_point": "逆运算求被除数",
+    "question_format_type": "fill_blanks",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        105,
+        250,
+        245,
+        292
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": ""
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_10_s1_q14",
+    "item_type": "seed",
+    "parent_seed_id": "paper_10_s1_q14",
+    "source_paper_id": "paper_10",
+    "source_paper_title": "三年级第一学期第四单元课堂练习Ⅱ②",
+    "source_image": "upright_images/10_media_1796973226306_7bf1f211.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s1",
+    "section_title": "一、直接写出得数。",
+    "question_number": "14",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "52÷（ ）＝5……7",
+    "pencil_student_answer": {
+      "original_wrong_answer": "未见可可靠辨认的原答，空内被红叉覆盖",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "9",
+    "solution_steps": [
+      "除数＝（52－7）÷5＝9。",
+      "7＜9，符合余数小于除数。"
+    ],
+    "knowledge_point": "有余数除法求除数",
+    "question_format_type": "fill_blanks",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        344,
+        248,
+        472,
+        287
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": ""
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_10_s2_q3",
+    "item_type": "seed",
+    "parent_seed_id": "paper_10_s2_q3",
+    "source_paper_id": "paper_10",
+    "source_paper_title": "三年级第一学期第四单元课堂练习Ⅱ②",
+    "source_image": "upright_images/10_media_1796973226306_7bf1f211.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s2",
+    "section_title": "二、竖式计算。（打‘*’的要验算）",
+    "question_number": "3",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "*2492÷3＝（要验算）",
+    "pencil_student_answer": {
+      "original_wrong_answer": "830；竖式及验算也按830计算，余数笔迹较淡",
+      "pencil_correction": "832……2（写在题上方）",
+      "transcription_note": "上方订正仍有错误，独立保存；830写在等号后，未把后补余数并入原答。"
+    },
+    "verified_correct_answer": "830……2",
+    "solution_steps": [
+      "2492÷3＝830……2。",
+      "验算：830×3＋2＝2492。"
+    ],
+    "knowledge_point": "有余数除法及验算",
+    "question_format_type": "vertical_arithmetic",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        350,
+        277,
+        496,
+        405
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "教师圈出原末答并打叉；上方订正有认可斜线，但核验商应为830。"
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_10_s3_q5",
+    "item_type": "seed",
+    "parent_seed_id": "paper_10_s3_q5",
+    "source_paper_id": "paper_10",
+    "source_paper_title": "三年级第一学期第四单元课堂练习Ⅱ②",
+    "source_image": "upright_images/10_media_1796973226306_7bf1f211.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s3",
+    "section_title": "三、递等式计算。（能简便的要简便计算）",
+    "question_number": "5",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "932－148－332－252",
+    "pencil_student_answer": {
+      "original_wrong_answer": "空白，未见列式或得数",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "200",
+    "solution_steps": [
+      "932－332－（148＋252）。",
+      "＝600－400＝200。"
+    ],
+    "knowledge_point": "连续减法的简便计算",
+    "question_format_type": "calculation",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        92,
+        577,
+        242,
+        655
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": ""
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_10_s4_q1",
+    "item_type": "seed",
+    "parent_seed_id": "paper_10_s4_q1",
+    "source_paper_id": "paper_10",
+    "source_paper_title": "三年级第一学期第四单元课堂练习Ⅱ②",
+    "source_image": "upright_images/10_media_1796973226306_7bf1f211.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s4",
+    "section_title": "四、列综合算式，并用递等式计算。",
+    "question_number": "1",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "甲数是266，是乙数的7倍，甲、乙两数的和是多少？",
+    "pencil_student_answer": {
+      "original_wrong_answer": "266×7＋266＝1862＋266＝2128",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "304",
+    "solution_steps": [
+      "乙数＝266÷7＝38。",
+      "两数和＝266＋38＝304。"
+    ],
+    "knowledge_point": "已知几倍量求一倍量与和",
+    "question_format_type": "word_problem",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        567,
+        103,
+        913,
+        204
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": ""
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_10_s4_q2",
+    "item_type": "seed",
+    "parent_seed_id": "paper_10_s4_q2",
+    "source_paper_id": "paper_10",
+    "source_paper_title": "三年级第一学期第四单元课堂练习Ⅱ②",
+    "source_image": "upright_images/10_media_1796973226306_7bf1f211.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s4",
+    "section_title": "四、列综合算式，并用递等式计算。",
+    "question_number": "2",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "4除96的商比2个10的积小多少？",
+    "pencil_student_answer": {
+      "original_wrong_answer": "96÷4－（10×2）＝24－20＝4",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "76",
+    "solution_steps": [
+      "2个10的积＝10×10＝100。",
+      "4除96的商＝96÷4＝24。",
+      "100－24＝76。"
+    ],
+    "knowledge_point": "除与除以、几个数的积及相差",
+    "question_format_type": "word_problem",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        567,
+        205,
+        884,
+        329
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "教师圈出把‘2个10的积’误写为10×2的部分；圈不另计错误符号。"
+    },
+    "diagram": null
+  }
+]

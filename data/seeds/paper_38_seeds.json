@@ -1,0 +1,194 @@
+[
+  {
+    "seed_id": "paper_38_s3_q1",
+    "item_type": "seed",
+    "parent_seed_id": "paper_38_s3_q1",
+    "source_paper_id": "paper_38",
+    "source_paper_title": "三年级第一学期数学导学单 (23)-(24) —— 长方形、正方形的周长① / 长方形、正方形的周长②",
+    "source_image": "upright_images/34_media_1796977673231_48e9e0f4.jpg",
+    "unit_number": 6,
+    "unit_label": "第六单元",
+    "section_id": "s3",
+    "section_title": "导学单(23) ★★★ 解决问题。",
+    "question_number": "1",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "30处有红叉，图左侧有红字更正（形似90，受笔迹覆盖）。",
+    "printed_stem": "一个长方形可以分成两个一样大的正方形。已知正方形的边长是15厘米，原来长方形的周长是（ ）厘米。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "30",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "90厘米",
+    "solution_steps": [
+      "两正方形并排组成长方形，长15×2＝30厘米，宽15厘米。",
+      "周长（30＋15）×2＝90厘米。"
+    ],
+    "knowledge_point": "两个相同正方形拼成长方形的周长",
+    "question_format_type": "geometry",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        77,
+        603,
+        445,
+        680
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0,
+        "red_circle_correction": 0
+      },
+      "review_note": ""
+    },
+    "diagram": {
+      "kind": "perimeter_shape",
+      "vertices": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0.5
+        ],
+        [
+          0,
+          0.5
+        ]
+      ],
+      "edge_labels": [
+        {
+          "edge": 1,
+          "text": "15 cm"
+        }
+      ],
+      "internal_segments": [
+        [
+          [
+            0.5,
+            0
+          ],
+          [
+            0.5,
+            0.5
+          ]
+        ]
+      ],
+      "description": "两个边长相同的正方形水平并排，外框为长宽比2:1的长方形，中间竖直虚线为分界；只标正方形边长15厘米，不预标周长答案。"
+    }
+  },
+  {
+    "seed_id": "paper_38_s5_q1",
+    "item_type": "seed",
+    "parent_seed_id": "paper_38_s5_q1",
+    "source_paper_id": "paper_38",
+    "source_paper_title": "三年级第一学期数学导学单 (23)-(24) —— 长方形、正方形的周长① / 长方形、正方形的周长②",
+    "source_image": "upright_images/34_media_1796977673231_48e9e0f4.jpg",
+    "unit_number": 6,
+    "unit_label": "第六单元",
+    "section_id": "s5",
+    "section_title": "导学单(24) ★★ 解决问题。",
+    "question_number": "1",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "右下36与左下分拆算法各有一个红叉，未见认可的最终订正。",
+    "printed_stem": "求右图的周长。（单位：厘米）图形下部是宽12、高6的长方形，中间上凸部分高4，左右台阶的水平长度各为3。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "右下列（12＋6）×2＝36（cm）；左下另列12－（3×2）＝6、（4＋6）×2＝20、（12＋6）×2＝36、36＋20－6＝50（部分笔迹较淡）。",
+      "pencil_correction": null,
+      "transcription_note": "左下部分算式受阴影和淡笔影响，按可辨内容记录；核验答案独立按印刷尺寸计算。"
+    },
+    "verified_correct_answer": "44厘米",
+    "solution_steps": [
+      "图形总高为6＋4＝10厘米。",
+      "横向外边长度合计12×2＝24厘米，纵向外边长度合计10×2＝20厘米。",
+      "周长24＋20＝44厘米，也可列（12＋6＋4）×2＝44（厘米）。"
+    ],
+    "knowledge_point": "阶梯图形周长的平移与外边求和",
+    "question_format_type": "geometry",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        554,
+        606,
+        995,
+        750
+      ],
+      "raw_error_marks": {
+        "red_cross": 2,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0,
+        "red_circle_correction": 0
+      },
+      "review_note": ""
+    },
+    "diagram": {
+      "kind": "perimeter_shape",
+      "vertices": [
+        [
+          0,
+          0.8333333333333334
+        ],
+        [
+          1,
+          0.8333333333333334
+        ],
+        [
+          1,
+          0.3333333333333333
+        ],
+        [
+          0.75,
+          0.3333333333333333
+        ],
+        [
+          0.75,
+          0
+        ],
+        [
+          0.25,
+          0
+        ],
+        [
+          0.25,
+          0.3333333333333333
+        ],
+        [
+          0,
+          0.3333333333333333
+        ]
+      ],
+      "edge_labels": [
+        {
+          "edge": 0,
+          "text": "12"
+        },
+        {
+          "edge": 1,
+          "text": "6"
+        },
+        {
+          "edge": 2,
+          "text": "3"
+        },
+        {
+          "edge": 5,
+          "text": "4"
+        },
+        {
+          "edge": 6,
+          "text": "3"
+        }
+      ],
+      "internal_segments": [],
+      "description": "八边阶梯外框：底边12；左右下部竖边高6；左右水平肩部各3；上凸部分竖边高4。4标在上凸左竖边，不能当成顶端横边。尺寸均为厘米。"
+    }
+  }
+]

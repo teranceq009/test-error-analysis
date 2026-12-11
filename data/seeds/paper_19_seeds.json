@@ -1,0 +1,189 @@
+[
+  {
+    "seed_id": "paper_19_s2_q1",
+    "item_type": "seed",
+    "parent_seed_id": "paper_19_s2_q1",
+    "source_paper_id": "paper_19",
+    "source_paper_title": "三年级第一学期第五单元课堂练习Ⅰ②",
+    "source_image": "upright_images/19_media_1796973245205_90636e93.jpg",
+    "unit_number": 5,
+    "unit_label": "第五单元",
+    "section_id": "s2",
+    "section_title": "二、递等式计算。",
+    "question_number": "1",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "跳步",
+    "printed_stem": "432×8÷4",
+    "pencil_student_answer": {
+      "original_wrong_answer": "432×2＝864",
+      "pencil_correction": "左侧另写432×8÷4＝432÷4×8＝108×8＝864。",
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "864；按原式运算次序展开递等式。",
+    "solution_steps": [
+      "432×8＝3456。",
+      "3456÷4＝864。",
+      "依本题递等式书写要求，写432×8÷4＝3456÷4＝864，避免未说明就跳步改式。"
+    ],
+    "knowledge_point": "乘除混合运算与递等式过程",
+    "question_format_type": "calculation",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        12,
+        238,
+        208,
+        353
+      ],
+      "raw_error_marks": {
+        "red_circle_correction": 0,
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "原结果864在数学上正确，旁有红圈、红叉及跳步批注，仍按批改提取；左侧补写过程有1条认可斜线。圈与文字不另计圈改。"
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_19_s3_q3",
+    "item_type": "seed",
+    "parent_seed_id": "paper_19_s3_q3",
+    "source_paper_id": "paper_19",
+    "source_paper_title": "三年级第一学期第五单元课堂练习Ⅰ②",
+    "source_image": "upright_images/19_media_1796973245205_90636e93.jpg",
+    "unit_number": 5,
+    "unit_label": "第五单元",
+    "section_id": "s3",
+    "section_title": "三、填空。",
+    "question_number": "3",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "每年下半年一定都是（ ）天，上半年的天数可能是（ ）天，也可能是（ ）天。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "原三空均写18开头的三位数，疑为183、184、183，末位分别被红叉覆盖。",
+      "pencil_correction": "题旁依次补184、181、182，均有认可勾。",
+      "transcription_note": "原答末位与红笔相叠，不依据旁边订正数字补全原答。"
+    },
+    "verified_correct_answer": "下半年184天；上半年181天或182天。",
+    "solution_steps": [
+      "下半年：31＋31＋30＋31＋30＋31＝184（天）。",
+      "平年上半年：31＋28＋31＋30＋31＋30＝181（天）。",
+      "闰年二月多1天，上半年182天。"
+    ],
+    "knowledge_point": "平闰年与上下半年天数",
+    "question_format_type": "fill_blanks",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        94,
+        490,
+        506,
+        588
+      ],
+      "raw_error_marks": {
+        "red_circle_correction": 0,
+        "red_cross": 3,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "同一句三空按1题、3答位；每空原答1个红叉，共3叉，三处铅笔订正各有1个红勾。"
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_19_s3_q5",
+    "item_type": "seed",
+    "parent_seed_id": "paper_19_s3_q5",
+    "source_paper_id": "paper_19",
+    "source_paper_title": "三年级第一学期第五单元课堂练习Ⅰ②",
+    "source_image": "upright_images/19_media_1796973245205_90636e93.jpg",
+    "unit_number": 5,
+    "unit_label": "第五单元",
+    "section_id": "s3",
+    "section_title": "三、填空。",
+    "question_number": "5",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "‘恐龙展’从6月28号开幕，共展出28天，在（ ）月（ ）日闭幕。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "月空写7（笔形似1）；日期空被红叉覆盖，疑为26。",
+      "pencil_correction": "题上方补写7月25日闭幕，旁有△和认可勾。",
+      "transcription_note": "日期原空被叉覆盖，26仅为疑读；补写日期清楚。"
+    },
+    "verified_correct_answer": "7月25日",
+    "solution_steps": [
+      "开幕当天也算展出1天，6月28日至30日共3天。",
+      "28－3＝25（天），余下25天在7月。",
+      "7月25日为第28天，故当日闭幕。"
+    ],
+    "knowledge_point": "跨月日期、包含起始日的天数计算",
+    "question_format_type": "fill_blanks",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        580,
+        18,
+        1014,
+        109
+      ],
+      "raw_error_marks": {
+        "red_circle_correction": 0,
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 1
+      },
+      "review_note": "日期处1个红叉，题上订正前另有1个△；主分类red_cross，计1个错误Seed，triangle_warning_count不增加；raw_error_marks同时保留叉1、△1。订正旁的红勾计原始正确符号。"
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_19_s5_q1",
+    "item_type": "seed",
+    "parent_seed_id": "paper_19_s5_q1",
+    "source_paper_id": "paper_19",
+    "source_paper_title": "三年级第一学期第五单元课堂练习Ⅰ②",
+    "source_image": "upright_images/19_media_1796973245205_90636e93.jpg",
+    "unit_number": 5,
+    "unit_label": "第五单元",
+    "section_id": "s5",
+    "section_title": "五、解决问题。（列综合算式，并用递等式计算）",
+    "question_number": "1",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "同学们参加希望工程捐款，一、二、三年级共捐款878元，四、五年级各捐款554元，五个年级共捐款多少元？（列综合算式，并用递等式计算）",
+    "pencil_student_answer": {
+      "original_wrong_answer": "554＋878＝1432（元）；答：五个年级共捐款1432元。",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "1986元",
+    "solution_steps": [
+      "四、五年级各捐554元，两年级共554×2＝1108（元）。",
+      "554×2＋878＝1108＋878＝1986（元）。"
+    ],
+    "knowledge_point": "各的含义与乘加应用题",
+    "question_format_type": "word_problem",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        576,
+        304,
+        984,
+        427
+      ],
+      "raw_error_marks": {
+        "red_circle_correction": 0,
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "打印条件各字被红圈强调，答句处1个红叉；圈不另算圈改。"
+    },
+    "diagram": null
+  }
+]

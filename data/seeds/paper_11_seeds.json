@@ -1,0 +1,187 @@
+[
+  {
+    "seed_id": "paper_11_s3_q2",
+    "item_type": "seed",
+    "parent_seed_id": "paper_11_s3_q2",
+    "source_paper_id": "paper_11",
+    "source_paper_title": "三年级第一学期第四单元课堂练习Ⅰ③",
+    "source_image": "upright_images/11_media_1796973229548_5f3c5e87.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s3",
+    "section_title": "三、填空。",
+    "question_number": "2",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "865÷7，商的最高位在（ ）位，如果要使商中间有1个零，百位上的8可以改成（ ）。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "第一空百；第二空疑为3，原数字与红叉重叠",
+      "pencil_correction": "7（右侧）",
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "百；7",
+    "solution_steps": [
+      "865的百位8≥7，所以商的最高位是百位。",
+      "改成7后，765÷7＝109……2，十位商0。"
+    ],
+    "knowledge_point": "商的位数与商中间有0",
+    "question_format_type": "fill_blanks",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        96,
+        482,
+        476,
+        544
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": ""
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_11_s3_q3",
+    "item_type": "seed",
+    "parent_seed_id": "paper_11_s3_q3",
+    "source_paper_id": "paper_11",
+    "source_paper_title": "三年级第一学期第四单元课堂练习Ⅰ③",
+    "source_image": "upright_images/11_media_1796973229548_5f3c5e87.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s3",
+    "section_title": "三、填空。",
+    "question_number": "3",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "两数相除，商是25，余数是4，除数最小是（ ），这时被除数是（ ）。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "第一空5；第二空原答被红叉覆盖，无法可靠辨认",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "5；129",
+    "solution_steps": [
+      "除数＞4，最小是5。",
+      "被除数＝25×5＋4＝129。"
+    ],
+    "knowledge_point": "余数约束及被除数关系",
+    "question_format_type": "fill_blanks",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        96,
+        536,
+        474,
+        586
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": ""
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_11_s3_q5",
+    "item_type": "seed",
+    "parent_seed_id": "paper_11_s3_q5",
+    "source_paper_id": "paper_11",
+    "source_paper_title": "三年级第一学期第四单元课堂练习Ⅰ③",
+    "source_image": "upright_images/11_media_1796973229548_5f3c5e87.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s3",
+    "section_title": "三、填空。",
+    "question_number": "5",
+    "error_mark_type": "red_question",
+    "red_teacher_note": "",
+    "printed_stem": "（被除数＋除数×商）÷被除数＝（ ）（被除数或除数＞0，且余数为0）。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "括号内空白，未见明确原答",
+      "pencil_correction": "2（题右侧）",
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "2",
+    "solution_steps": [
+      "余数为0时，除数×商＝被除数。",
+      "（被除数＋被除数）÷被除数＝2。"
+    ],
+    "knowledge_point": "除法各部分关系与代换",
+    "question_format_type": "fill_blanks",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        567,
+        62,
+        988,
+        122
+      ],
+      "raw_error_marks": {
+        "red_cross": 0,
+        "red_you_like": 0,
+        "red_question": 1,
+        "red_triangle_warning": 0
+      },
+      "review_note": ""
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_11_s5_q1",
+    "item_type": "seed",
+    "parent_seed_id": "paper_11_s5_q1",
+    "source_paper_id": "paper_11",
+    "source_paper_title": "三年级第一学期第四单元课堂练习Ⅰ③",
+    "source_image": "upright_images/11_media_1796973229548_5f3c5e87.jpg",
+    "unit_number": 4,
+    "unit_label": "第四单元",
+    "section_id": "s5",
+    "section_title": "五、思维广场。",
+    "question_number": "1",
+    "error_mark_type": "red_question",
+    "red_teacher_note": "",
+    "printed_stem": "每个羽毛球的规格如图：总高9厘米，实心头部高2厘米。淘淘每周需要准备3个这样的羽毛球。为了更好地保护羽毛球，他准备自制一个包装盒，把3个羽毛球叠在一起装进去，这个包装盒至少要（ ）厘米高。（包装盒的厚度忽略不计）",
+    "pencil_student_answer": {
+      "original_wrong_answer": "印刷括号内未见原答",
+      "pencil_correction": "13；9＋2×2＝13（cm）（题右下）",
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "13厘米",
+    "solution_steps": [
+      "第一个羽毛球高9厘米。",
+      "每多叠一个，实心头部增加2厘米。",
+      "9＋2×（3－1）＝13（厘米）。"
+    ],
+    "knowledge_point": "套叠物体的高度",
+    "question_format_type": "thinking",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        567,
+        478,
+        1013,
+        714
+      ],
+      "raw_error_marks": {
+        "red_cross": 0,
+        "red_you_like": 0,
+        "red_question": 1,
+        "red_triangle_warning": 0
+      },
+      "review_note": "题干空白附近大红问号为题内标记；右下两处红勾认可后补答案和算式。"
+    },
+    "diagram": {
+      "kind": "shuttlecock_stack",
+      "vertices": [],
+      "description": "单个羽毛球总高9厘米，实心头部高2厘米；右图将3个羽毛球套叠，与包装盒等高，盒高为问号。"
+    }
+  }
+]

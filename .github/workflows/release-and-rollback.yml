@@ -1,0 +1,111 @@
+name: Release and rollback
+
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+    inputs:
+      target:
+        description: Release tag to restore, or full commit SHA to revert
+        required: true
+        type: string
+
+permissions: {}
+
+jobs:
+  release:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      TAG: ${{ github.ref_name }}
+    concurrency:
+      group: release-${{ github.ref }}
+      cancel-in-progress: false
+    steps:
+      - name: Publish release
+        shell: bash
+        run: |
+          [[ "$TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+(-[0-9A-Za-z.-]+)?$ ]]
+          if gh release view "$TAG" >/dev/null 2>&1; then exit 0; fi
+          options=()
+          if [[ "$TAG" == *-* ]]; then options+=(--prerelease); fi
+          gh release create "$TAG" --verify-tag --generate-notes --title "$TAG" "${options[@]}"
+
+  rollback:
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    concurrency:
+      group: rollback-main
+      cancel-in-progress: false
+    env:
+      TARGET: ${{ inputs.target }}
+      BRANCH: hotfix/rollback-${{ github.run_id }}
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Open rollback PR
+        shell: bash
+        run: |
+          existing=$(gh pr list --state all --base main --head "$BRANCH" --json url --jq '.[0].url // empty')
+          if [[ -n "$existing" ]]; then
+            echo "Rollback PR already exists: $existing"
+            exit 0
+          fi
+
+          if [[ "$TARGET" =~ ^[a-fA-F0-9]{40}$ ]]; then
+            mode=revert
+            commit=$(git rev-parse --verify "$TARGET^{commit}")
+          elif [[ "$TARGET" =~ ^v[0-9]+\.[0-9]+\.[0-9]+(-[0-9A-Za-z.-]+)?$ ]]; then
+            mode=restore
+            commit=$(git rev-parse --verify "refs/tags/$TARGET^{commit}")
+          else
+            echo "::error::Enter a version tag or a full 40-character commit SHA."
+            exit 1
+          fi
+
+          # Both modes operate on the first-parent history of main.
+          if ! git rev-list --first-parent HEAD | grep -Fx "$commit" >/dev/null; then
+            echo "::error::The target must be on the first-parent history of main."
+            exit 1
+          fi
+
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          remote_branch=$(git ls-remote --heads origin "refs/heads/$BRANCH")
+          if [[ -z "$remote_branch" ]]; then
+            git switch -c "$BRANCH"
+            if [[ "$mode" == restore ]]; then
+              git restore --source="$commit" --staged --worktree -- :/
+              if git diff --cached --quiet; then
+                echo "::error::main already matches the target tree."
+                exit 1
+              fi
+              git commit -m "Restore repository tree to $TARGET"
+              test "$(git rev-parse 'HEAD^{tree}')" = "$(git rev-parse "$commit^{tree}")"
+            else
+              read -r -a parents <<< "$(git show -s --format=%P "$commit")"
+              options=()
+              if (( ${#parents[@]} > 1 )); then options=(-m 1); fi
+              if ! git revert --no-edit "${options[@]}" "$commit"; then
+                git revert --abort || true
+                echo "::error::Automatic revert failed. Resolve it on a local hotfix branch and open a PR."
+                exit 1
+              fi
+            fi
+            git push origin "HEAD:refs/heads/$BRANCH"
+          fi
+
+          gh pr create --base main --head "$BRANCH" \
+            --title "Rollback: $mode $TARGET" \
+            --body "Target commit: $commit. Mode: $mode. Review the complete diff, verify CI, and coordinate any deployment or migration recovery before merging."

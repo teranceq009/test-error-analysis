@@ -1,0 +1,282 @@
+[
+  {
+    "seed_id": "paper_20_s1_q3(3)",
+    "item_type": "seed",
+    "parent_seed_id": "paper_20_s1_q3(3)",
+    "source_paper_id": "paper_20",
+    "source_paper_title": "三年级第一学期第七单元课堂练习Ⅱ①",
+    "source_image": "upright_images/20_media_1796973246286_cf8ee0e3.jpg",
+    "unit_number": 7,
+    "unit_label": "第七单元",
+    "section_id": "s1",
+    "section_title": "一、直接写出得数。",
+    "question_number": "3(3)",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "35－35÷7＝",
+    "pencil_student_answer": {
+      "original_wrong_answer": "0",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "30",
+    "solution_steps": [
+      "先算35÷7＝5。",
+      "35－5＝30。"
+    ],
+    "knowledge_point": "先除后减的混合运算顺序",
+    "question_format_type": "arithmetic",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        300,
+        224,
+        397,
+        262
+      ],
+      "raw_error_marks": {
+        "red_circle_correction": 0,
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "直接计算区按行、列定位，第三行第三式；0上1个红叉，不将长斜臂计正确符号。"
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_20_s2_q2",
+    "item_type": "seed",
+    "parent_seed_id": "paper_20_s2_q2",
+    "source_paper_id": "paper_20",
+    "source_paper_title": "三年级第一学期第七单元课堂练习Ⅱ①",
+    "source_image": "upright_images/20_media_1796973246286_cf8ee0e3.jpg",
+    "unit_number": 7,
+    "unit_label": "第七单元",
+    "section_id": "s2",
+    "section_title": "二、竖式计算。（打‘*’的要验算）",
+    "question_number": "2",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "6×650＝（竖式计算）",
+    "pencil_student_answer": {
+      "original_wrong_answer": "横式写3900；竖式列650×6，积写3900，乘数6与末尾0所在列被红圈强调。",
+      "pencil_correction": null,
+      "transcription_note": "照片可辨横式、积均为3900；圈内6和0的对齐位置是批改关注处，不能虚构错误乘积。"
+    },
+    "verified_correct_answer": "3900；竖式须按数位对齐。",
+    "solution_steps": [
+      "650×6＝3900。",
+      "常规竖式将6与650的个位0对齐，逐位相乘。",
+      "若简算65×6＝390，则把6对齐65的个位5，最后在积末尾补0；须使计算过程与末尾0的位置一致。"
+    ],
+    "knowledge_point": "末尾有0的乘法竖式与数位对齐",
+    "question_format_type": "vertical_arithmetic",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        214,
+        329,
+        327,
+        421
+      ],
+      "raw_error_marks": {
+        "red_circle_correction": 0,
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "竖式旁1个红叉，横式数值正确仍按显式叉保留。圈属于该叉的强调，不另计圈改；叉的长斜臂不计正确斜线。"
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_20_s3_q3",
+    "item_type": "seed",
+    "parent_seed_id": "paper_20_s3_q3",
+    "source_paper_id": "paper_20",
+    "source_paper_title": "三年级第一学期第七单元课堂练习Ⅱ①",
+    "source_image": "upright_images/20_media_1796973246286_cf8ee0e3.jpg",
+    "unit_number": 7,
+    "unit_label": "第七单元",
+    "section_id": "s3",
+    "section_title": "三、递等式计算。（能简便的要简便计算）",
+    "question_number": "3",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "804－5×104",
+    "pencil_student_answer": {
+      "original_wrong_answer": "804－104×5＝700×5＝3500",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "284",
+    "solution_steps": [
+      "先算5×104＝520。",
+      "804－520＝284。"
+    ],
+    "knowledge_point": "乘减混合运算顺序",
+    "question_format_type": "calculation",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        340,
+        450,
+        477,
+        540
+      ],
+      "raw_error_marks": {
+        "red_circle_correction": 0,
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "首步把804－104先算，整行被圈且旁有1叉；圈不另计，叉的长斜臂不是正确斜线。"
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_20_s3_q5",
+    "item_type": "seed",
+    "parent_seed_id": "paper_20_s3_q5",
+    "source_paper_id": "paper_20",
+    "source_paper_title": "三年级第一学期第七单元课堂练习Ⅱ①",
+    "source_image": "upright_images/20_media_1796973246286_cf8ee0e3.jpg",
+    "unit_number": 7,
+    "unit_label": "第七单元",
+    "section_id": "s3",
+    "section_title": "三、递等式计算。（能简便的要简便计算）",
+    "question_number": "5",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "432＋219＋168＋681",
+    "pencil_student_answer": {
+      "original_wrong_answer": "432＋168＋（219＋681）＝432＋168＋300＝600＋300＝900",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "1500",
+    "solution_steps": [
+      "利用加法交换律、结合律，432＋168＝600。",
+      "219＋681＝900。",
+      "600＋900＝1500。"
+    ],
+    "knowledge_point": "加法简便计算与进位加法",
+    "question_format_type": "calculation",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        181,
+        546,
+        309,
+        646
+      ],
+      "raw_error_marks": {
+        "red_circle_correction": 0,
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "把219＋681算成300被圈出，递等式旁1个红叉；仍仅1个Seed。"
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_20_s4_q1",
+    "item_type": "seed",
+    "parent_seed_id": "paper_20_s4_q1",
+    "source_paper_id": "paper_20",
+    "source_paper_title": "三年级第一学期第七单元课堂练习Ⅱ①",
+    "source_image": "upright_images/20_media_1796973246286_cf8ee0e3.jpg",
+    "unit_number": 7,
+    "unit_label": "第七单元",
+    "section_id": "s4",
+    "section_title": "四、列综合算式计算。",
+    "question_number": "1",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "3个6的和比3个6的积少多少？（列综合算式计算）",
+    "pencil_student_answer": {
+      "original_wrong_answer": "3×6－（3＋6）＝3×6－9＝18－9＝9",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "198",
+    "solution_steps": [
+      "3个6的和为6＋6＋6＝18。",
+      "3个6的积为6×6×6＝216。",
+      "6×6×6－6×3＝216－18＝198。"
+    ],
+    "knowledge_point": "几个数的和与积、相差关系",
+    "question_format_type": "word_problem",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        567,
+        90,
+        871,
+        203
+      ],
+      "raw_error_marks": {
+        "red_circle_correction": 0,
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "结果旁1个红叉，长斜臂不计正确符号。"
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_20_s4_q2",
+    "item_type": "seed",
+    "parent_seed_id": "paper_20_s4_q2",
+    "source_paper_id": "paper_20",
+    "source_paper_title": "三年级第一学期第七单元课堂练习Ⅱ①",
+    "source_image": "upright_images/20_media_1796973246286_cf8ee0e3.jpg",
+    "unit_number": 7,
+    "unit_label": "第七单元",
+    "section_id": "s4",
+    "section_title": "四、列综合算式计算。",
+    "question_number": "2",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "最小的三位数与最大一位数的积比2个9的积大多少？（列综合算式计算）",
+    "pencil_student_answer": {
+      "original_wrong_answer": "100×9－2×9＝100×9－18＝900－18＝882",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "819",
+    "solution_steps": [
+      "最小三位数100，最大一位数9，积为100×9＝900。",
+      "2个9的积为9×9＝81。",
+      "100×9－9×9＝900－81＝819。"
+    ],
+    "knowledge_point": "两个相同因数的积与几倍数的区别",
+    "question_format_type": "word_problem",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        568,
+        211,
+        973,
+        340
+      ],
+      "raw_error_marks": {
+        "red_circle_correction": 0,
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0
+      },
+      "review_note": "2×9被红圈，旁1个红叉；圈是已打叉错误的强调，不另计圈改。"
+    },
+    "diagram": null
+  }
+]

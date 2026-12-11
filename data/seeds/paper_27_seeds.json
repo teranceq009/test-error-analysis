@@ -1,0 +1,190 @@
+[
+  {
+    "seed_id": "paper_27_s2_q3",
+    "item_type": "seed",
+    "parent_seed_id": "paper_27_s2_q3",
+    "source_paper_id": "paper_27",
+    "source_paper_title": "三年级第一学期数学导学单 (1)-(2) —— 一位数乘整十数、整百数 / 一位数乘两位数",
+    "source_image": "upright_images/32_media_1796977670426_36129062.jpg",
+    "unit_number": 2,
+    "unit_label": "第二单元",
+    "section_id": "s2",
+    "section_title": "导学单(1) ★★ 填一填。",
+    "question_number": "3",
+    "error_mark_type": "red_cross",
+    "red_teacher_note": "",
+    "printed_stem": "在方框里填上合适的数：600×□＝4200。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "700",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "7",
+    "solution_steps": [
+      "方框内应填4200÷600＝7。",
+      "检验600×7＝4200。"
+    ],
+    "knowledge_point": "整百数乘一位数的逆运算",
+    "question_format_type": "fill_blanks",
+    "evidence": {
+      "page": 1,
+      "bbox": [
+        359,
+        453,
+        498,
+        490
+      ],
+      "raw_error_marks": {
+        "red_cross": 1,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0,
+        "red_circle_correction": 0
+      },
+      "review_note": ""
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_27_s4_q1",
+    "item_type": "seed",
+    "parent_seed_id": "paper_27_s4_q1",
+    "source_paper_id": "paper_27",
+    "source_paper_title": "三年级第一学期数学导学单 (1)-(2) —— 一位数乘整十数、整百数 / 一位数乘两位数",
+    "source_image": "upright_images/32_media_1796977670426_36129062.jpg",
+    "unit_number": 2,
+    "unit_label": "第二单元",
+    "section_id": "s4",
+    "section_title": "导学单(2) ★ 圈一圈，算一算。",
+    "question_number": "1",
+    "error_mark_type": "red_circle_correction",
+    "red_teacher_note": "红笔圈出说明中的‘第一步’并划线强调该指令；计算部分有认可斜线。",
+    "printed_stem": "圈一圈，算一算：25×3＝□。在左图中圈出计算的第一步。第一步：20×3＝60；第二步：____＝□；____＝□。（左图为3组，每组2捆十根与5根单根小棒。）",
+    "pencil_student_answer": {
+      "original_wrong_answer": "把左图全部成捆小棒圈成一组，全部单根小棒另圈成一组；算式填写25×3＝75、5×3＝15、60＋15＝75。",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "第一步只圈3组各2捆（共6捆十根）；第二步5×3＝15，60＋15＝75。",
+    "solution_steps": [
+      "25分成20和5。",
+      "计算第一步20×3时应圈出6捆十根，单根小棒留给第二步。",
+      "5×3＝15，60＋15＝75。"
+    ],
+    "knowledge_point": "两位数乘一位数的分配计算及图式对应",
+    "question_format_type": "calculation",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        579,
+        232,
+        953,
+        360
+      ],
+      "raw_error_marks": {
+        "red_cross": 0,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 0,
+        "red_circle_correction": 1
+      },
+      "review_note": "两处铅笔大圈与教师重申‘第一步’分层记录。红圈、关联下划线算一次纠正，不把纯计算正确部分单列成错题。"
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_27_s6_q1",
+    "item_type": "seed",
+    "parent_seed_id": "paper_27_s6_q1",
+    "source_paper_id": "paper_27",
+    "source_paper_title": "三年级第一学期数学导学单 (1)-(2) —— 一位数乘整十数、整百数 / 一位数乘两位数",
+    "source_image": "upright_images/32_media_1796977670426_36129062.jpg",
+    "unit_number": 2,
+    "unit_label": "第二单元",
+    "section_id": "s6",
+    "section_title": "导学单(2) ★★★ 填一填。",
+    "question_number": "1",
+    "error_mark_type": "red_triangle_warning",
+    "red_teacher_note": "",
+    "printed_stem": "竖式填一填：4□×7＝□□2。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "填成46×7＝162。",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "46×7＝322；三个方框依次填6、3、2。",
+    "solution_steps": [
+      "个位乘7的积末位是2，个位只能是6。",
+      "6×7＝42，写2进4；4×7＋4＝32。",
+      "所以46×7＝322。"
+    ],
+    "knowledge_point": "乘法竖式进位与数字谜",
+    "question_format_type": "vertical_arithmetic",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        578,
+        523,
+        728,
+        609
+      ],
+      "raw_error_marks": {
+        "red_cross": 0,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 1,
+        "red_circle_correction": 0
+      },
+      "review_note": ""
+    },
+    "diagram": null
+  },
+  {
+    "seed_id": "paper_27_s6_q2",
+    "item_type": "seed",
+    "parent_seed_id": "paper_27_s6_q2",
+    "source_paper_id": "paper_27",
+    "source_paper_title": "三年级第一学期数学导学单 (1)-(2) —— 一位数乘整十数、整百数 / 一位数乘两位数",
+    "source_image": "upright_images/32_media_1796977670426_36129062.jpg",
+    "unit_number": 2,
+    "unit_label": "第二单元",
+    "section_id": "s6",
+    "section_title": "导学单(2) ★★★ 填一填。",
+    "question_number": "2",
+    "error_mark_type": "red_triangle_warning",
+    "red_teacher_note": "",
+    "printed_stem": "竖式填一填：□6×□＝1□2。",
+    "pencil_student_answer": {
+      "original_wrong_answer": "填成46×7＝162。",
+      "pencil_correction": null,
+      "transcription_note": ""
+    },
+    "verified_correct_answer": "共有7组：56×2＝112，66×2＝132，76×2＝152，86×2＝172，96×2＝192，16×7＝112，26×7＝182。",
+    "solution_steps": [
+      "个位6乘一位数末位为2，乘数只能是2或7。",
+      "乘2且积在100至199之间：被乘数可为56、66、76、86、96。",
+      "乘7且积在100至199之间：被乘数可为16、26。",
+      "每组都满足□6×□＝1□2；46×7＝322不符合百位1。"
+    ],
+    "knowledge_point": "有约束的乘法竖式数字谜与多解",
+    "question_format_type": "vertical_arithmetic",
+    "evidence": {
+      "page": 2,
+      "bbox": [
+        745,
+        510,
+        850,
+        607
+      ],
+      "raw_error_marks": {
+        "red_cross": 0,
+        "red_you_like": 0,
+        "red_question": 0,
+        "red_triangle_warning": 1,
+        "red_circle_correction": 0
+      },
+      "review_note": "原印刷是□6×□＝1□2，不强制与左题填相同数字；保留全部合法解。"
+    },
+    "diagram": null
+  }
+]
