@@ -15,8 +15,8 @@ from docx.opc.part import Part
 from docx.shared import Cm, Pt, RGBColor
 from PIL import Image, ImageDraw, ImageFont
 
-from .schema import Paper, Seed, Variant, require
-from .progression import create_manifest, manifest_path, save_manifest
+from .schema import CN, Paper, Seed, Variant, require
+from .progression import FORMAT_TO_BUCKET, SECTION_BUCKETS, create_manifest, manifest_path, save_manifest
 
 
 def provenance_tag(item: Seed | Variant):
@@ -24,6 +24,12 @@ def provenance_tag(item: Seed | Variant):
     title = ("课堂练习" + item.source_paper_title.split("课堂练习", 1)[1]
              if "课堂练习" in item.source_paper_title else item.source_paper_title)
     return f"[第{item.unit_number}单元 | {title} | {kind}]"
+
+
+def inline_provenance_tag(item: Seed | Variant) -> str:
+    """Trailing parenthetical provenance naming source paper, question number, and unit."""
+    suffix = f"，变式 #{item.variant_number}" if item.item_type == "variant" else ""
+    return f"（来源：{item.source_paper_title} {item.section_title} 第{item.question_number}题，{item.unit_label}{suffix}）"
 
 
 def _font(run, size=11, bold=False):
@@ -191,11 +197,16 @@ def _diagram(item: Seed) -> BytesIO | None:
     return stream
 
 
-def _question(container, item, index, work_cm=1.6):
-    _paragraph(container, f"{index}. {item.printed_stem}")
-    p = _paragraph(container, provenance_tag(item), 8)
-    for r in p.runs:
-        r.font.color.rgb = RGBColor.from_string("555555")
+def _question(container, item, index, work_cm=1.6, *, inline_provenance: bool = False):
+    if inline_provenance:
+        p = _paragraph(container, f"{index}. {item.printed_stem}")
+        tag_run = _font(p.add_run(inline_provenance_tag(item)), 9)
+        tag_run.font.color.rgb = RGBColor.from_string("555555")
+    else:
+        _paragraph(container, f"{index}. {item.printed_stem}")
+        p = _paragraph(container, provenance_tag(item), 8)
+        for r in p.runs:
+            r.font.color.rgb = RGBColor.from_string("555555")
     if isinstance(item, Seed) and item.diagram:
         p = container.add_paragraph()
         p.add_run().add_picture(_diagram(item), width=Cm(6.0))
@@ -206,8 +217,83 @@ def _question(container, item, index, work_cm=1.6):
     p.paragraph_format.space_after = Cm(work_cm)
 
 
+def _setup_a4_section(section) -> None:
+    section.page_width, section.page_height = Cm(21), Cm(29.7)
+    section.top_margin, section.bottom_margin = Cm(1.5), Cm(1.5)
+    section.left_margin, section.right_margin = Cm(1.6), Cm(1.6)
+    section.footer_distance = Cm(.7)
+
+
+def _add_page_footer(section) -> None:
+    footer = section.footer.paragraphs[0]
+    footer.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    _font(footer.add_run("第"), 9)
+    field = OxmlElement("w:fldSimple")
+    field.set(qn("w:instr"), "PAGE")
+    r = OxmlElement("w:r")
+    t = OxmlElement("w:t")
+    t.text = "1"
+    r.append(t)
+    field.append(r)
+    footer._p.append(field)
+    _font(footer.add_run("页"), 9)
+
+
+def _render_consolidated_sheet(doc, items, title: str | None) -> list[Seed | Variant]:
+    section = doc.sections[0]
+    _setup_a4_section(section)
+    sheet_title = title or "三年级数学第一学期错题巩固练习（Round 1）"
+    h = _paragraph(doc, sheet_title, 13, True)
+    h.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    p = _paragraph(doc, "完成时间：20 分钟（建议）", 10)
+    p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    p = _paragraph(doc, "班级________    姓名________    学号________", 10)
+    p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+
+    grouped: dict[str, list] = {bucket: [] for bucket, _ in SECTION_BUCKETS}
+    for item in items:
+        grouped[FORMAT_TO_BUCKET[item.question_format_type]].append(item)
+
+    sequence = 0
+    section_num = 0
+    rendered_items = []
+    bucket_columns = {"arithmetic": 2, "vertical_arithmetic": 2, "calculation": 2}
+    for bucket, label in SECTION_BUCKETS:
+        group = grouped[bucket]
+        if not group:
+            continue
+        section_num += 1
+        prefix = CN[section_num] if section_num < len(CN) else str(section_num)
+        heading = _paragraph(doc, f"{prefix}、{label}。", 11, True)
+        heading.paragraph_format.keep_with_next = True
+        is_thinking = bucket == "geometry_and_thinking"
+        cols = min(bucket_columns.get(bucket, 1), len(group))
+        table = doc.add_table(rows=0, cols=cols)
+        table.autofit = False
+        for col in table.columns:
+            col.width = Cm(17.8 / cols)
+        for offset in range(0, len(group), cols):
+            cells = table.add_row().cells
+            table.rows[-1]._tr.get_or_add_trPr().append(OxmlElement("w:cantSplit"))
+            for column, item in enumerate(group[offset:offset + cols]):
+                cell = cells[column]
+                cell.text = ""
+                cell.paragraphs[0].paragraph_format.space_after = Pt(0)
+                if is_thinking:
+                    _border(cell)
+                sequence += 1
+                rendered_items.append(item)
+                _question(cell, item, sequence, .65 if item.question_format_type == "geometry_cut" else 1.1,
+                          inline_provenance=True)
+                if item.question_format_type == "vertical_arithmetic":
+                    _paragraph(cell, "列竖式：", 9).paragraph_format.space_after = Cm(.6)
+    _add_page_footer(section)
+    return rendered_items
+
+
 def export_docx(items: list[Seed | Variant], papers: dict[str, Paper], output_path: str | Path,
-                title: str | None = None, *, manifest_out: str | Path | None = None) -> Path:
+                title: str | None = None, *, manifest_out: str | Path | None = None,
+                consolidated: bool = False) -> Path:
     require(bool(items) or hasattr(items, "seed_states"), "no questions selected")
     path = Path(output_path)
     manifest_target = Path(manifest_out) if manifest_out is not None else manifest_path(path)
@@ -238,79 +324,70 @@ def export_docx(items: list[Seed | Variant], papers: dict[str, Paper], output_pa
     normal.paragraph_format.line_spacing = 1.1
     sequence = 0
     rendered_items = []
-    source_order = list(dict.fromkeys(i.source_paper_id for i in items))
-    for source_index, source_id in enumerate(source_order):
-        paper = papers[source_id]
-        if source_index:
-            section = doc.add_section(WD_SECTION_START.NEW_PAGE)
-            section.footer.is_linked_to_previous = False
-        else:
-            section = doc.sections[0]
-        section.page_width, section.page_height = Cm(21), Cm(29.7)
-        section.top_margin, section.bottom_margin = Cm(1.5), Cm(1.5)
-        section.left_margin, section.right_margin = Cm(1.6), Cm(1.6)
-        section.footer_distance = Cm(.7)
-        h = _paragraph(doc, title or paper.paper_title, 13, True)
-        h.alignment = WD_ALIGN_PARAGRAPH.CENTER
-        minutes = paper.layout_format["header"]["completion_time_minutes"]
-        if minutes is not None or paper.layout_format.get("document_type") != "guide_sheet":
-            p = _paragraph(doc, f"完成时间：{minutes or 20} 分钟" + ("（建议）" if minutes is None else ""), 10)
+    if consolidated and items:
+        rendered_items = _render_consolidated_sheet(doc, items, title)
+    else:
+        source_order = list(dict.fromkeys(i.source_paper_id for i in items))
+        for source_index, source_id in enumerate(source_order):
+            paper = papers[source_id]
+            if source_index:
+                section = doc.add_section(WD_SECTION_START.NEW_PAGE)
+                section.footer.is_linked_to_previous = False
+            else:
+                section = doc.sections[0]
+            _setup_a4_section(section)
+            h = _paragraph(doc, title or paper.paper_title, 13, True)
+            h.alignment = WD_ALIGN_PARAGRAPH.CENTER
+            minutes = paper.layout_format["header"]["completion_time_minutes"]
+            if minutes is not None or paper.layout_format.get("document_type") != "guide_sheet":
+                p = _paragraph(doc, f"完成时间：{minutes or 20} 分钟" + ("（建议）" if minutes is None else ""), 10)
+                p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+            p = _paragraph(doc, "班级________    姓名________    学号________", 10)
             p.alignment = WD_ALIGN_PARAGRAPH.CENTER
-        p = _paragraph(doc, "班级________    姓名________    学号________", 10)
-        p.alignment = WD_ALIGN_PARAGRAPH.CENTER
-        selected = [i for i in items if i.source_paper_id == source_id]
-        for counts, blueprint in zip(paper.sections, paper.layout_format["sections"]):
-            group = [i for i in selected if i.section_id == counts.section_id]
-            if not group:
+            selected = [i for i in items if i.source_paper_id == source_id]
+            for counts, blueprint in zip(paper.sections, paper.layout_format["sections"]):
+                group = [i for i in selected if i.section_id == counts.section_id]
+                if not group:
+                    continue
+                p = _paragraph(doc, counts.section_title, 11, True)
+                p.paragraph_format.keep_with_next = True
+                is_thinking = blueprint["presentation"] == "thinking"
+                if is_thinking:
+                    _paragraph(doc, "☺ 先想一想，再写出你的方法。", 9)
+                columns = min(blueprint["columns"], len(group))
+                if blueprint["presentation"] in {"word_problem", "thinking", "choice", "fill_blanks", "geometry", "true_false"}:
+                    columns = min(columns, 2 if len(group) >= 4 else 1)
+                table = doc.add_table(rows=0, cols=columns)
+                table.autofit = False
+                for col in table.columns:
+                    col.width = Cm(17.8/columns)
+                for offset in range(0, len(group), columns):
+                    cells = table.add_row().cells
+                    # Keep each exercise row intact across a page break.
+                    trpr = table.rows[-1]._tr.get_or_add_trPr()
+                    trpr.append(OxmlElement("w:cantSplit"))
+                    for column, item in enumerate(group[offset:offset+columns]):
+                        cell = cells[column]
+                        cell.text = ""
+                        cell.paragraphs[0].paragraph_format.space_after = Pt(0)
+                        if is_thinking:
+                            _border(cell)
+                        sequence += 1
+                        rendered_items.append(item)
+                        _question(cell, item, sequence, .65 if item.question_format_type == "geometry_cut" else 1.3)
+                        if item.question_format_type == "vertical_arithmetic":
+                            _paragraph(cell, "列竖式：", 9).paragraph_format.space_after = Cm(.6)
+                if "thought_cloud" in blueprint["features"]:
+                    tip = doc.add_table(rows=1, cols=1).cell(0,0)
+                    _border(tip, "dotted")
+                    _paragraph(tip, "想一想：可以借助竖式写一写哦！", 9)
+            footer = section.footer.paragraphs[0]
+            footer.alignment = WD_ALIGN_PARAGRAPH.CENTER
+            if paper.layout_format["footer"] in ([], ["导学单双页"]):
+                if paper.layout_format["footer"]:
+                    _font(footer.add_run("导学单双页"), 9)
                 continue
-            p = _paragraph(doc, counts.section_title, 11, True)
-            p.paragraph_format.keep_with_next = True
-            is_thinking = blueprint["presentation"] == "thinking"
-            if is_thinking:
-                _paragraph(doc, "☺ 先想一想，再写出你的方法。", 9)
-            columns = min(blueprint["columns"], len(group))
-            if blueprint["presentation"] in {"word_problem", "thinking", "choice", "fill_blanks", "geometry", "true_false"}:
-                columns = min(columns, 2 if len(group) >= 4 else 1)
-            table = doc.add_table(rows=0, cols=columns)
-            table.autofit = False
-            for col in table.columns:
-                col.width = Cm(17.8/columns)
-            for offset in range(0, len(group), columns):
-                cells = table.add_row().cells
-                # Keep each exercise row intact across a page break.
-                trpr = table.rows[-1]._tr.get_or_add_trPr()
-                trpr.append(OxmlElement("w:cantSplit"))
-                for column, item in enumerate(group[offset:offset+columns]):
-                    cell = cells[column]
-                    cell.text = ""
-                    cell.paragraphs[0].paragraph_format.space_after = Pt(0)
-                    if is_thinking:
-                        _border(cell)
-                    sequence += 1
-                    rendered_items.append(item)
-                    _question(cell, item, sequence, .65 if item.question_format_type == "geometry_cut" else 1.3)
-                    if item.question_format_type == "vertical_arithmetic":
-                        _paragraph(cell, "列竖式：", 9).paragraph_format.space_after = Cm(.6)
-            if "thought_cloud" in blueprint["features"]:
-                tip = doc.add_table(rows=1, cols=1).cell(0,0)
-                _border(tip, "dotted")
-                _paragraph(tip, "想一想：可以借助竖式写一写哦！", 9)
-        footer = section.footer.paragraphs[0]
-        footer.alignment = WD_ALIGN_PARAGRAPH.CENTER
-        if paper.layout_format["footer"] in ([], ["导学单双页"]):
-            if paper.layout_format["footer"]:
-                _font(footer.add_run("导学单双页"), 9)
-            continue
-        _font(footer.add_run("第"), 9)
-        field = OxmlElement("w:fldSimple")
-        field.set(qn("w:instr"), "PAGE")
-        r = OxmlElement("w:r")
-        t = OxmlElement("w:t")
-        t.text = "1"
-        r.append(t)
-        field.append(r)
-        footer._p.append(field)
-        _font(footer.add_run("页"), 9)
+            _add_page_footer(section)
     # Full provenance (including parents) accompanies every visible question.
     metadata = [dict(item.to_dict(), export_question_number=n,
                      variant_option_triggered=item.variant_option_triggered,

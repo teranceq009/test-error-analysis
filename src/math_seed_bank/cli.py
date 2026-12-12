@@ -7,7 +7,7 @@ from pathlib import Path
 
 from .image_prep import prepare_images
 from .registry import Registry
-from .progression import grade_worksheet, plan_next_worksheet
+from .progression import grade_worksheet, plan_next_worksheet, select_average_round_items
 from .variant_engine import arithmetic_variant, packaging_variant, unit_conversion_variant
 from .word_exporter import export_docx
 
@@ -41,6 +41,9 @@ def parser():
                            help="Graded manifest or DOCX; repeat in chronological order")
             p.add_argument("--manifest-out", type=Path)
             p.add_argument("--include-mastered", action="store_true")
+            p.add_argument("--average-sheet", action="store_true",
+                           help="Select average question count and type proportions into a single consolidated sheet")
+            p.add_argument("--title", help="Optional worksheet title override")
     return root
 
 
@@ -65,10 +68,19 @@ def main(argv=None):
         selected = registry.query(unit_number=args.unit_number, paper_id=args.paper_id, error_mark_type=args.error_mark_type)
         items = list(selected)
         progression_mode = args.command == "next-sheet" or bool(args.previous_sheet)
-        if progression_mode:
+        if args.average_sheet:
+            items = select_average_round_items(
+                registry,
+                args.previous_sheet,
+                include_mastered=args.include_mastered,
+                unit_number=args.unit_number,
+                paper_id=args.paper_id,
+                error_mark_type=args.error_mark_type,
+            )
+        elif progression_mode:
             items = plan_next_worksheet(registry, args.previous_sheet, include_mastered=args.include_mastered,
                                         seed_ids=[s.seed_id for s in selected])
-        if args.include_variants and not progression_mode:
+        if args.include_variants and not progression_mode and not args.average_sheet:
             # Match helper types to reviewed Seed knowledge; preserve lineage.
             helper_seeds = [("arithmetic", arithmetic_variant, ("725＋168－193",)),
                             ("unit_conversion", unit_conversion_variant, (90,"dm","m")),
@@ -78,10 +90,12 @@ def main(argv=None):
                                and (helper is not packaging_variant or "包装" in s.knowledge_point)), None)
                 if parent:
                     items.append(registry.validate_variant(helper(parent, *params)))
-        # Match metadata numbering to the grouped document order.
-        order = list(registry.papers)
-        items.sort(key=lambda item: (order.index(item.source_paper_id), int(item.section_id[1:])))
-        export_docx(items, registry.papers, args.output, manifest_out=args.manifest_out)
+        if not args.average_sheet:
+            # Match metadata numbering to the grouped document order.
+            order = list(registry.papers)
+            items.sort(key=lambda item: (order.index(item.source_paper_id), int(item.section_id[1:])))
+        export_docx(items, registry.papers, args.output, title=args.title,
+                    manifest_out=args.manifest_out, consolidated=args.average_sheet)
         print(f"Exported {len(items)} questions to {args.output}")
     return 0
 

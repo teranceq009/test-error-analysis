@@ -18,12 +18,12 @@ import pytest
 from math_seed_bank.cli import main
 from math_seed_bank.progression import (
     create_manifest, grade_worksheet, load_manifest, manifest_path,
-    plan_next_worksheet, save_manifest,
+    plan_next_worksheet, save_manifest, select_average_round_items,
 )
 from math_seed_bank.registry import Registry
 from math_seed_bank.schema import Seed, Variant, ValidationError
 from math_seed_bank.variant_engine import generate_variant_for_seed
-from math_seed_bank.word_exporter import export_docx, provenance_tag
+from math_seed_bank.word_exporter import export_docx, inline_provenance_tag, provenance_tag
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
@@ -298,3 +298,39 @@ def test_progression_rejects_forged_lineage(registry, field, value):
     manifest["items"][0][field] = value
     with pytest.raises(ValidationError):
         plan_next_worksheet(registry, manifest)
+
+
+def test_average_round1_sheet_without_dependencies_and_inline_parentheses(registry, tmp_path):
+    round1_docx = tmp_path / "round1_avg.docx"
+    assert main(["next-sheet", "--data", str(DATA), "--average-sheet", "--output", str(round1_docx)]) == 0
+    manifest = load_manifest(round1_docx)
+    items = manifest["items"]
+    expected_avg = round(sum(p.counts["question_count"] for p in registry.papers.values()) / len(registry.papers))
+    assert len(items) == expected_avg == 16
+    assert all(r["item_type"] == "seed" and not r["triggered_by_previous_seed_pass"] for r in items)
+    assert len({r["unit_number"] for r in items}) == 7
+
+    with ZipFile(round1_docx) as package:
+        xml = ET.fromstring(package.read("word/document.xml"))
+        visible = "\n".join(xml.itertext())
+        metadata = json.loads(package.read("customXml/math-seed-bank.json"))
+    assert len(metadata) == 16
+    for idx, record in enumerate(metadata, 1):
+        seed = registry.seeds[record["seed_id"]]
+        tag = inline_provenance_tag(seed)
+        assert tag.startswith("（来源：") and tag.endswith("）")
+        assert seed.source_paper_title in tag
+        assert f"第{seed.question_number}题" in tag
+        assert seed.unit_label in tag
+        assert f"{idx}. {seed.printed_stem}" in visible
+        assert tag in visible
+
+    # Grading a Seed correct on Round 1 triggers its Variant on Round 2 average sheet.
+    passed_seed = metadata[0]["seed_id"]
+    grade_worksheet(round1_docx, {passed_seed: "correct"})
+    round2_docx = tmp_path / "round2_avg.docx"
+    assert main(["next-sheet", "--data", str(DATA), "--average-sheet",
+                 "--previous-sheet", str(round1_docx), "--output", str(round2_docx)]) == 0
+    r2_items = {r["parent_seed_id"]: r for r in load_manifest(round2_docx)["items"]}
+    assert r2_items[passed_seed]["item_type"] == "variant"
+    assert r2_items[passed_seed]["triggered_by_previous_seed_pass"] is True

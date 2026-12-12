@@ -234,3 +234,108 @@ def plan_next_worksheet(registry, previous_manifests=(), *, include_mastered=Fal
             item.triggered_by_previous_seed_pass = seed_pass
             items.append(registry.validate_variant(item))
     return WorksheetPlan(items, states, previous_ids)
+
+
+SECTION_BUCKETS = (
+    ("arithmetic", "直接写出得数"),
+    ("vertical_arithmetic", "竖式计算"),
+    ("calculation", "递等式计算（能巧算的要巧算）"),
+    ("fill_and_convert", "填空与单位换算"),
+    ("choice_and_judge", "选择与判断"),
+    ("word_problem", "解决问题"),
+    ("geometry_and_thinking", "图形与思维广场"),
+)
+
+FORMAT_TO_BUCKET = {
+    "arithmetic": "arithmetic",
+    "vertical_arithmetic": "vertical_arithmetic",
+    "calculation": "calculation",
+    "fill_blanks": "fill_and_convert",
+    "unit_conversion": "fill_and_convert",
+    "combined_expression": "fill_and_convert",
+    "table_fill": "fill_and_convert",
+    "ordering": "fill_and_convert",
+    "choice": "choice_and_judge",
+    "multiple_choice": "choice_and_judge",
+    "true_false": "choice_and_judge",
+    "unit_selection": "choice_and_judge",
+    "word_problem": "word_problem",
+    "geometry": "geometry_and_thinking",
+    "geometry_cut": "geometry_and_thinking",
+    "thinking": "geometry_and_thinking",
+}
+
+
+def apportion_counts(counts: dict[str, int], target: int) -> dict[str, int]:
+    """Allocate target slots proportionally using Hamilton largest-remainder."""
+    require(target >= 0, "target count must be nonnegative")
+    total = sum(counts.values())
+    if not target or not total:
+        return {}
+    exact = {key: count * target / total for key, count in counts.items()}
+    floor = {key: int(exact[key]) for key in counts}
+    remainder = target - sum(floor.values())
+    ranked = sorted(counts, key=lambda key: (exact[key] - floor[key], counts[key], key), reverse=True)
+    for key in ranked[:remainder]:
+        floor[key] += 1
+    return {key: value for key, value in floor.items() if value > 0}
+
+
+def select_average_round_items(
+    registry,
+    previous_manifests=(),
+    *,
+    include_mastered: bool = False,
+    target_count: int | None = None,
+    unit_number: int | None = None,
+    paper_id: str | None = None,
+    error_mark_type: str | None = None,
+) -> WorksheetPlan:
+    """Select an average-length, proportionally typed worksheet with broad unit coverage."""
+    papers = list(registry.papers.values())
+    if target_count is None:
+        avg = sum(paper.counts["question_count"] for paper in papers) / len(papers)
+        target_count = max(1, round(avg))
+
+    base_plan = plan_next_worksheet(
+        registry,
+        previous_manifests,
+        include_mastered=include_mastered,
+        unit_number=unit_number,
+        paper_id=paper_id,
+        error_mark_type=error_mark_type,
+    )
+    if len(base_plan) <= target_count:
+        return base_plan
+
+    pool_by_bucket: dict[str, list] = {bucket: [] for bucket, _ in SECTION_BUCKETS}
+    for item in base_plan:
+        bucket = FORMAT_TO_BUCKET[item.question_format_type]
+        pool_by_bucket[bucket].append(item)
+
+    bucket_counts = {bucket: len(items) for bucket, items in pool_by_bucket.items() if items}
+    quotas = apportion_counts(bucket_counts, target_count)
+
+    # Pick round-robin across units so the round stays balanced across the corpus.
+    chosen = []
+    unit_usage: dict[int, int] = {}
+    paper_usage: dict[str, int] = {}
+    for bucket, _ in SECTION_BUCKETS:
+        need = quotas.get(bucket, 0)
+        candidates = list(pool_by_bucket[bucket])
+        for _ in range(need):
+            candidates.sort(
+                key=lambda item: (
+                    unit_usage.get(item.unit_number, 0),
+                    paper_usage.get(item.source_paper_id, 0),
+                    item.unit_number,
+                    item.source_paper_id,
+                    item.section_id,
+                    item.question_number,
+                )
+            )
+            picked = candidates.pop(0)
+            chosen.append(picked)
+            unit_usage[picked.unit_number] = unit_usage.get(picked.unit_number, 0) + 1
+            paper_usage[picked.source_paper_id] = paper_usage.get(picked.source_paper_id, 0) + 1
+    return WorksheetPlan(chosen, base_plan.seed_states, base_plan.previous_worksheet_ids)
