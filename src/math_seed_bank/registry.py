@@ -58,6 +58,7 @@ class Registry:
                 and (error_mark_type is None or s.error_mark_type == error_mark_type)]
 
     def validate_variant(self, item: Variant):
+        Variant.from_dict(item.to_dict())
         require(item.parent_seed_id in self.seeds, "unknown parent Seed")
         parent = self.seeds[item.parent_seed_id]
         for key in ("source_paper_id", "source_paper_title", "source_image", "unit_number", "unit_label", "section_id", "section_title", "question_number"):

@@ -2,9 +2,40 @@
 from __future__ import annotations
 
 import ast
+from copy import deepcopy
 from fractions import Fraction
 
 from .schema import Seed, Variant
+
+
+def generate_variant_for_seed(seed: Seed, variant_number: int = 1) -> Variant:
+    """Generate a fresh, verified exercise using this Seed's reviewed method.
+
+    Deterministic numbering makes manifests reproducible. Unknown methods fail
+    explicitly rather than producing an unrelated generic practice question.
+    """
+    from .variant_specs import build
+
+    if type(variant_number) is not int or variant_number < 1:
+        raise ValueError("variant_number must be a positive integer")
+    Seed.from_dict(seed.to_dict())
+    stem, answer, steps, generation = build(seed.seed_id, variant_number)
+    if stem == seed.printed_stem:
+        raise ValueError("variant must change the problem")
+    generation["target"] = {
+        "knowledge_point": seed.knowledge_point,
+        "question_format_type": seed.question_format_type,
+        "pencil_student_answer": deepcopy(seed.pencil_student_answer),
+    }
+    if seed.diagram:
+        generation["diagram_adaptation"] = {
+            "source_kind": seed.diagram["kind"],
+            "mode": "self_contained_text",
+            "description": stem,
+        }
+    return make_variant_from_seed(seed, printed_stem=stem, verified_correct_answer=answer,
+                                  solution_steps=steps, variant_number=variant_number,
+                                  generation=generation)
 
 
 def make_variant_from_seed(seed: Seed, *, printed_stem: str, verified_correct_answer: str,

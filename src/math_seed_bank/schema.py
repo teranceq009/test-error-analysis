@@ -199,8 +199,14 @@ class Seed:
     question_format_type: str
     evidence: dict
     diagram: dict | None
+    variant_option_triggered: bool = False
+    triggered_by_previous_seed_pass: bool = False
 
     def __post_init__(self):
+        require(type(self.variant_option_triggered) is bool and type(self.triggered_by_previous_seed_pass) is bool,
+                "progression flags must be boolean")
+        require(not self.variant_option_triggered and not self.triggered_by_previous_seed_pass,
+                "Seeds cannot be triggered variants")
         for key in ("seed_id", "parent_seed_id", "source_paper_id", "source_paper_title", "source_image",
                     "section_id", "section_title", "question_number", "printed_stem", "verified_correct_answer",
                     "knowledge_point", "question_format_type"):
@@ -292,11 +298,12 @@ class Seed:
 
     @classmethod
     def from_dict(cls, data):
-        closed(data, {f.name for f in fields(cls)}, "seed")
+        closed(data, {f.name for f in fields(cls)} -
+               ({"variant_option_triggered", "triggered_by_previous_seed_pass"} - set(data)), "seed")
         return cls(**data)
 
     def to_dict(self):
-        return asdict(self)
+        return _progression_dict(self)
 
 
 @dataclass
@@ -319,13 +326,18 @@ class Variant:
     question_format_type: str
     variant_number: int
     generation: dict
+    variant_option_triggered: bool = False
+    triggered_by_previous_seed_pass: bool = False
 
     def __post_init__(self):
+        require(type(self.variant_option_triggered) is bool and type(self.triggered_by_previous_seed_pass) is bool,
+                "progression flags must be boolean")
         require(self.item_type == "variant", "variant item_type")
         unit(self.unit_number, self.unit_label)
         integer(self.variant_number, "variant_number", 1)
         for f in fields(self):
-            if f.name not in {"unit_number", "variant_number", "generation", "solution_steps"}:
+            if f.name not in {"unit_number", "variant_number", "generation", "solution_steps",
+                              "variant_option_triggered", "triggered_by_previous_seed_pass"}:
                 nonempty(getattr(self, f.name), f.name)
         require(isinstance(self.solution_steps, list) and bool(self.solution_steps)
                 and all(isinstance(x, str) and x.strip() for x in self.solution_steps), "variant steps")
@@ -333,8 +345,18 @@ class Variant:
 
     @classmethod
     def from_dict(cls, data):
-        closed(data, {f.name for f in fields(cls)}, "variant")
+        closed(data, {f.name for f in fields(cls)} -
+               ({"variant_option_triggered", "triggered_by_previous_seed_pass"} - set(data)), "variant")
         return cls(**data)
 
     def to_dict(self):
-        return asdict(self)
+        return _progression_dict(self)
+
+
+def _progression_dict(item):
+    """Keep historical Seed/Variant JSON byte-shapes when flags are unset."""
+    result = asdict(item)
+    for key in ("variant_option_triggered", "triggered_by_previous_seed_pass"):
+        if not result[key]:
+            result.pop(key)
+    return result
